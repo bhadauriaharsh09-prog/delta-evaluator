@@ -19,6 +19,7 @@ const PER_IP_DAILY = Number(process.env.PER_IP_DAILY) || 5;     // reports per d
 const REUSE_DAYS = Number(process.env.REUSE_DAYS) || 7;          // reuse a fresh report instead of re-researching
 const TAVILY_BASE = process.env.TAVILY_BASE || 'https://api.tavily.com';
 const GROQ_BASE = process.env.GROQ_BASE || 'https://api.groq.com/openai/v1';
+const YOUTUBE_API_KEY = process.env.YOUTUBE_API_KEY || '';   // optional: exact YouTube counts via the free YouTube Data API
 
 fs.mkdirSync(DATA_DIR, { recursive: true });
 const REPORTS_FILE = path.join(DATA_DIR, 'reports.json');
@@ -94,20 +95,20 @@ async function postJSON(url, body, headers, tries = 3) {
     return JSON.parse(text);
   }
 }
-async function tavilySearch(query, max = 5) {
+async function tavilySearch(query, max = 5, extra = {}) {
   try {
-    const r = await postJSON(TAVILY_BASE + '/search', { query, search_depth: 'basic', max_results: max, include_answer: false, topic: 'general' }, { Authorization: 'Bearer ' + TAVILY_API_KEY });
-    return (r.results || []).map(x => ({ title: String(x.title || '').slice(0, 120), url: String(x.url || ''), text: String(x.content || '').replace(/\s+/g, ' ').slice(0, 260) }));
+    const r = await postJSON(TAVILY_BASE + '/search', { query, search_depth: 'basic', max_results: max, include_answer: false, topic: 'general', ...extra }, { Authorization: 'Bearer ' + TAVILY_API_KEY });
+    return (r.results || []).map(x => ({ title: String(x.title || '').slice(0, 160), url: String(x.url || ''), text: String(x.content || '').replace(/\s+/g, ' ').slice(0, 400) }));
   } catch (e) {
     if (e.status === 432 || e.status === 433) throw new Error('The free monthly search allowance is used up. New reports resume on the 1st of next month.');
     console.error('[tavily search]', query, e.message); return [];
   }
 }
-// Returns {url: raw markdown} for each page that could be read (1 credit per 5 pages).
-async function tavilyExtract(urls) {
+// Returns {url: raw markdown} for each page that could be read (basic: 1 credit per 5 pages, advanced: 2).
+async function tavilyExtract(urls, depth = 'basic') {
   urls = [...new Set(urls)].slice(0, 20); if (!urls.length) return {};
   try {
-    const r = await postJSON(TAVILY_BASE + '/extract', { urls, extract_depth: 'basic', format: 'markdown' }, { Authorization: 'Bearer ' + TAVILY_API_KEY });
+    const r = await postJSON(TAVILY_BASE + '/extract', { urls, extract_depth: depth, format: 'markdown' }, { Authorization: 'Bearer ' + TAVILY_API_KEY });
     const out = {}; for (const x of r.results || []) out[x.url] = String(x.raw_content || ''); return out;
   } catch (e) {
     if (e.status === 432 || e.status === 433) throw new Error('The free monthly search allowance is used up. New reports resume on the 1st of next month.');
@@ -116,26 +117,188 @@ async function tavilyExtract(urls) {
 }
 const squash = (t, n) => String(t || '').replace(/!\[[^\]]*\]\([^)]*\)/g, '').replace(/\s+/g, ' ').slice(0, n);
 
-// Find the platform's own social profile links in its homepage markdown.
-function socialLinks(md) {
-  const links = String(md).match(/https?:\/\/[^\s)"'<>\]]+/g) || [];
-  const pick = re => links.find(l => re.test(l) && !/share|intent|sharer|\/s\/|joinchat\?|\/(watch|shorts|p|reel)\b/i.test(l));
+// ---------- direct page reading (free, no credits) ----------
+const UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36';
+async function getPage(url, headers = {}, ms = 15000) {
+  try {
+    const r = await fetch(url, { headers: { 'User-Agent': UA, 'Accept-Language': 'en-US,en;q=0.9', Accept: 'text/html,application/json;q=0.9,*/*;q=0.8', ...headers }, redirect: 'follow', signal: AbortSignal.timeout(ms) });
+    if (!r.ok) return '';
+    return (await r.text()).slice(0, 4_000_000);
+  } catch { return ''; }
+}
+const decode = s => String(s || '').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#0?39;|&#x27;/g, "'").replace(/&nbsp;| /g, ' ').replace(/\\u0026/g, '&').replace(/\\\//g, '/');
+const htmlText = h => decode(String(h || '').replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<noscript[\s\S]*?<\/noscript>/gi, ' ').replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ').trim();
+function metaOf(html) {
+  const get = re => { const m = String(html).match(re); return m ? decode(m[1]).trim() : ''; };
   return {
-    telegram: pick(/^https?:\/\/(t\.me|telegram\.me)\/[A-Za-z0-9_+]{3,}/i),
-    instagram: pick(/^https?:\/\/(www\.)?instagram\.com\/[A-Za-z0-9_.]{2,}/i),
-    youtube: pick(/^https?:\/\/(www\.)?youtube\.com\/(@|c\/|channel\/|user\/)[^/?#]+/i),
-    twitter: pick(/^https?:\/\/(www\.)?(twitter|x)\.com\/[A-Za-z0-9_]{2,}/i),
-    linkedin: pick(/^https?:\/\/(www\.)?linkedin\.com\/company\/[^/?#]+/i),
+    title: get(/<title[^>]*>([^<]{1,300})<\/title>/i),
+    desc: get(/<meta[^>]+(?:name|property)=["'](?:og:)?description["'][^>]*content=["']([^"']{1,600})/i) || get(/<meta[^>]+content=["']([^"']{1,600})["'][^>]*(?:name|property)=["'](?:og:)?description/i),
   };
 }
-// Pull a follower / subscriber / member count out of a profile page's text, if it shows one.
-function countFrom(text, kind) {
-  const t = String(text || '').replace(/,(?=\d{3})/g, '');
-  const n = '([\\d.]+\\s?[KMkm]?)';
-  const re = { telegram: n + '\\s*(subscribers|members)', instagram: n + '\\s*(followers)', youtube: n + '\\s*(subscribers)' }[kind];
-  if (!re) return null;
-  const m = t.match(new RegExp(re, 'i'));
-  return m ? m[1].replace(/\s/g, '') + ' ' + m[2].toLowerCase() : null;
+function harvestLinks(...texts) {
+  const out = new Set();
+  for (const t of texts) for (const l of decode(t).match(/https?:\/\/[^\s)"'<>\]\\]+/g) || []) out.add(l.replace(/[.,;:]+$/, ''));
+  return [...out];
+}
+
+// ---------- social profile finders ----------
+const PROFILE = {
+  telegram: /^https?:\/\/(?:www\.)?(?:t\.me|telegram\.me)\/(?!s\/|share|addstickers|proxy|iv\b|joinchat\b)(\+[\w-]{8,}|[A-Za-z0-9_]{4,})\/?$/i,
+  instagram: /^https?:\/\/(?:www\.)?instagram\.com\/(?!p\/|reels?\b|explore\b|stories\b|accounts\b|direct\b|tv\/|about\b|legal\b|developer\b)([A-Za-z0-9_.]{2,30})\/?$/i,
+  youtube: /^https?:\/\/(?:www\.|m\.)?youtube\.com\/(@[A-Za-z0-9_.-]{2,}|channel\/UC[\w-]{20,}|c\/[\w.-]+|user\/[\w.-]+)\/?$/i,
+};
+function asProfile(link, kind) {
+  let clean = String(link).split(/[?#]/)[0].replace(/\/+$/, '');
+  if (kind === 'youtube') clean = clean.replace(/\/(videos|featured|about|shorts|streams|playlists|community|posts)$/i, '');
+  if (kind === 'telegram') clean = clean.replace(/\/\/(www\.)?(t\.me|telegram\.me)\/s\//i, '//t.me/');
+  const m = clean.match(PROFILE[kind]); return m ? { url: clean, handle: m[1] } : null;
+}
+function pickProfile(links, kind) { for (const l of links) { const p = asProfile(l, kind); if (p) return p; } return null; }
+const norm = s => String(s || '').toLowerCase().replace(/[^a-z0-9]/g, '');
+const display = (kind, p) => kind === 'telegram' ? 't.me/' + p.handle : kind === 'instagram' ? '@' + p.handle : (p.handle.startsWith('@') ? p.handle : (p.name || p.handle));
+
+// Compact numbers the way the original reports wrote them: 26,121 / 185K / 2.7K / 1.2M
+function compact(n) {
+  n = Number(n); if (!Number.isFinite(n)) return null;
+  if (n < 10000) return n.toLocaleString('en-US');
+  if (n < 1e6) return (Math.round(n / 100) / 10).toString().replace(/\.0$/, '') + 'K';
+  return (Math.round(n / 1e5) / 10).toString().replace(/\.0$/, '') + 'M';
+}
+function numFromText(t) { // "26 121" "1,234" "2.7K" "1.2 million" "220 thousand"
+  const m = String(t).replace(/ /g, ' ').match(/(\d[\d\s,.]*)\s*(K|M|B|thousand|million|billion|lakh|crore)?\b/i);
+  if (!m) return null;
+  let v = Number(m[1].replace(/[\s,]/g, '')); if (!Number.isFinite(v)) return null;
+  const mult = { k: 1e3, thousand: 1e3, m: 1e6, million: 1e6, b: 1e9, billion: 1e9, lakh: 1e5, crore: 1e7 }[String(m[2] || '').toLowerCase()] || 1;
+  return Math.round(v * mult);
+}
+
+async function telegramCount(p) {
+  const html = await getPage('https://t.me/' + p.handle);
+  const extra = html.match(/class="tgme_page_extra"[^>]*>\s*([^<]+)</i);
+  if (extra) {
+    const t = decode(extra[1]).trim(); const kind = /member/i.test(t) ? 'members' : 'subscribers';
+    const n = numFromText(t.split(',')[0]); if (n != null) return { count: n.toLocaleString('en-US') + ' ' + kind, name: metaOf(html).title.replace(/^Telegram:\s*(Contact|Join Group Chat)\s*/i, '') };
+  }
+  const t = htmlText(html).match(/(\d[\d\s,]*)\s+(subscribers|members)/i);
+  return t ? { count: numFromText(t[1]).toLocaleString('en-US') + ' ' + t[2].toLowerCase() } : null;
+}
+async function youtubeCount(p) {
+  if (YOUTUBE_API_KEY) {
+    const q = p.handle.startsWith('@') ? 'forHandle=' + encodeURIComponent(p.handle) : p.handle.startsWith('channel/') ? 'id=' + p.handle.slice(8) : p.handle.startsWith('user/') ? 'forUsername=' + p.handle.slice(5) : '';
+    if (q) {
+      const j = await getPage(`https://www.googleapis.com/youtube/v3/channels?part=statistics,snippet&${q}&key=${YOUTUBE_API_KEY}`);
+      try { const it = JSON.parse(j).items[0]; if (it && !it.statistics.hiddenSubscriberCount) return { count: compact(it.statistics.subscriberCount) + ' subscribers', name: it.snippet.title }; } catch {}
+    }
+  }
+  const html = await getPage(p.url, { Cookie: 'CONSENT=YES+cb.20240101-00-p0.en+FX+000; SOCS=CAI' });
+  const pats = [
+    /"subscriberCountText":\{"accessibility":\{"accessibilityData":\{"label":"([^"]+?)"/,
+    /"subscriberCountText":\{"simpleText":"([^"]+?)"/,
+    /"content":"([\d.,]+\s?[KMB]?\s+subscribers?)"/i,
+    /"label":"([\d.,]+\s?(?:thousand|million|K|M|B)?\s+subscribers?)"/i,
+  ];
+  for (const re of pats) { const m = html.match(re); if (m) { const n = numFromText(decode(m[1])); if (n != null) return { count: compact(n) + ' subscribers', name: metaOf(html).title.replace(/\s*-\s*YouTube$/, '') }; } }
+  return null;
+}
+async function instagramCount(p) {
+  const html = await getPage(`https://www.instagram.com/${p.handle}/`);
+  const d = metaOf(html).desc; const f = d.match(/([\d.,]+\s?[KMB]?)\s+Followers/i);
+  if (f) return { count: compact(numFromText(f[1])) + ' followers' };
+  const j = await getPage(`https://i.instagram.com/api/v1/users/web_profile_info/?username=${encodeURIComponent(p.handle)}`, { 'x-ig-app-id': '936619743392459', Accept: 'application/json' });
+  try { const c = JSON.parse(j).data.user.edge_followed_by.count; if (Number.isFinite(c)) return { count: compact(c) + ' followers' }; } catch {}
+  const r = await tavilySearch(`instagram.com/${p.handle} followers`, 5, { include_domains: ['instagram.com'] });
+  for (const x of r) if (x.url.toLowerCase().includes(p.handle.toLowerCase())) { const m = (x.title + ' ' + x.text).match(/([\d.,]+\s?[KMB]?)\s+Followers/i); if (m) return { count: compact(numFromText(m[1])) + ' followers' }; }
+  return null;
+}
+const COUNTERS = { telegram: telegramCount, youtube: youtubeCount, instagram: instagramCount };
+
+// ---------- profile discovery: several searches, then verification ----------
+const DOMAINS = { telegram: 't.me', instagram: 'instagram.com', youtube: 'youtube.com' };
+const COUNT_WORD = { telegram: '(?:subscribers|members)', instagram: 'followers', youtube: 'subscribers' };
+
+// Run several searches for one platform and collect candidate profiles, scored by how well they match the brand.
+async function discoverCandidates(kind, brand, host) {
+  const domain = DOMAINS[kind], b = norm(brand), h = norm(host);
+  const queries = [
+    [`${brand} ${host}`, { include_domains: [domain] }],
+    [`${brand} official ${kind}`, { include_domains: [domain] }],
+    [`${brand} ${host} ${kind} channel`, {}],                       // open web: blogs, directories, review sites linking the profile
+  ];
+  const cands = new Map();
+  const add = (p, ctx, viaWeb) => {
+    if (!p) return;
+    const key = p.url.toLowerCase();
+    const score = (norm(p.handle).includes(b) ? 3 : 0) + (norm(ctx).includes(b) ? 1 : 0) + (norm(ctx).includes(h) ? 2 : 0) + (viaWeb ? 0 : 1);
+    if (score < 2) return;
+    const prev = cands.get(key); if (!prev || prev.score < score) cands.set(key, { ...p, score, snippet: ctx.slice(0, 400) });
+  };
+  for (const [q, extra] of queries) {
+    const res = await tavilySearch(q, 8, extra);
+    for (const x of res) {
+      const ctx = x.title + ' ' + x.text;
+      add(asProfile(x.url, kind), ctx, !extra.include_domains);
+      for (const l of harvestLinks(x.text)) add(asProfile(l, kind), ctx, true);
+      if (kind === 'youtube' && /youtube\.com\/watch/.test(x.url) && norm(ctx).includes(b)) {
+        const page = await getPage(x.url); const m = page.match(/"canonicalBaseUrl":"\/(@[^"]+)"/);
+        if (m) add({ url: 'https://www.youtube.com/' + m[1], handle: m[1] }, ctx, false);
+      }
+    }
+    const best = [...cands.values()].sort((x, y) => y.score - x.score)[0];
+    if (best && best.score >= 5) break;                              // strong match found, save credits
+  }
+  return [...cands.values()].sort((x, y) => y.score - x.score).slice(0, 3);
+}
+
+// Read a profile's own bio/description, to check it points back to the platform.
+async function profileBio(kind, p) {
+  const url = kind === 'telegram' ? 'https://t.me/' + p.handle : kind === 'instagram' ? `https://www.instagram.com/${p.handle}/` : p.url + '/about';
+  const html = await getPage(url, kind === 'youtube' ? { Cookie: 'CONSENT=YES+cb.20240101-00-p0.en+FX+000; SOCS=CAI' } : {});
+  const tg = html.match(/class="tgme_page_description"[^>]*>([\s\S]*?)<\/div>/i);
+  return decode((tg ? tg[1].replace(/<[^>]+>/g, ' ') : '') + ' ' + metaOf(html).title + ' ' + metaOf(html).desc + ' ' + harvestLinks(html).filter(l => l.toLowerCase().includes(host_of(l))).join(' '));
+}
+const host_of = l => { try { return new URL(l).hostname.replace(/^www\./, ''); } catch { return ''; } };
+
+// Last resort for a number: search snippets about that exact profile.
+async function countFromSearch(kind, p) {
+  const label = kind === 'telegram' ? 't.me/' + p.handle : kind === 'instagram' ? 'instagram.com/' + p.handle : 'youtube.com/' + p.handle;
+  const res = await tavilySearch(`"${label}" ${kind === 'instagram' ? 'followers' : kind === 'youtube' ? 'subscribers' : 'members subscribers'}`, 6);
+  const re = new RegExp('([\\d][\\d.,\\s]*\\s?(?:K|M|thousand|million|lakh)?)\\s+' + COUNT_WORD[kind], 'i');
+  for (const x of res) {
+    const ctx = x.url + ' ' + x.title + ' ' + x.text;
+    if (!ctx.toLowerCase().includes(p.handle.replace(/^@/, '').toLowerCase())) continue;
+    const m = (x.title + ' ' + x.text).match(re);
+    if (m) { const n = numFromText(m[1]); if (n) return { count: (kind === 'telegram' ? n.toLocaleString('en-US') : compact(n)) + ' ' + (kind === 'telegram' ? (/member/i.test(m[0]) ? 'members' : 'subscribers') : COUNT_WORD[kind].replace(/[()?:|]/g, '').split('subscribers')[0] || 'subscribers'), fromSearch: x.url }; }
+  }
+  return null;
+}
+
+async function findSocials(siteLinks, brand, host, dMon) {
+  const out = {};
+  await Promise.all(['telegram', 'instagram', 'youtube'].map(async kind => {
+    const linkedP = pickProfile(siteLinks, kind);
+    const tried = [];
+    const candidates = linkedP ? [{ ...linkedP, linked: true }] : (await discoverCandidates(kind, brand, host)).map(c => ({ ...c, linked: false }));
+    let best = null;
+    for (const p of candidates) {
+      let c = null; try { c = await COUNTERS[kind](p); } catch (e) { console.error('[social]', kind, e.message); }
+      if (!c) { try { c = await countFromSearch(kind, p); } catch {} }
+      let verified = p.linked;
+      if (!verified) { const bio = await profileBio(kind, p); verified = norm(bio).includes(norm(host)) || norm(p.snippet || '').includes(norm(host)); }
+      tried.push(p.url);
+      const r = { p, c, verified };
+      if (!best || (r.c && !best.c) || (r.verified && !best.verified && !!r.c === !!best.c)) best = r;
+      if (r.c && r.verified) break;
+    }
+    if (!best) { out[kind] = { value: 'No channel found (checked website, 3 web searches)', note: `${kind}: nothing linked from the website or found across searches` }; return; }
+    const { p, c, verified } = best;
+    const disp = display(kind, { ...p, name: c && c.name });
+    const how = p.linked ? 'linked from website' : verified ? 'found via search, profile mentions the website' : 'found via search';
+    const tail = verified ? '' : ', unconfirmed same business';
+    out[kind] = c
+      ? { value: `${c.count} (${disp}, ${dMon}${tail})`, note: `${kind}: ${p.url} (${how}), read ${c.count}${c.fromSearch ? ' from a search snippet' : ''}` }
+      : { value: `Profile found (${disp}${tail}), count not visible`, note: `${kind}: ${p.url} (${how}), count could not be read; also tried ${tried.length} candidate(s)` };
+  }));
+  return out;
 }
 
 const RUBRIC = `Scoring guide, calibrated on earlier reports (keep new scores consistent with these):
@@ -146,58 +309,61 @@ const RUBRIC = `Scoring guide, calibrated on earlier reports (keep new scores co
 - Tredye (data/education site, no execution layer, but crypto F&O audience close to Delta's): 5/10, viable, medium.
 - CoinDCX (direct competitor exchange with its own API desk): 4/10, not viable, low.
 - TradeLabAI.in (Indian equities only, no crypto): 3/10, not viable, low.
-viable = a realistic Delta Exchange India collaboration exists (routing order flow, API integration, audience or data partnership).`;
+viable = a realistic Delta Exchange India collaboration exists (routing order flow, API integration, audience or data partnership).
+supports_algo: "yes" if the product builds, backtests or runs automated/algorithmic strategies or bots (for any market); "partial" if only some of that (e.g. backtests or signals without automated execution); "no" only if it has no algo or automation features at all.`;
 
 const SCHEMA = `{"platform":"Name","score":0-10 number,"viable":true|false,"priority":"high|medium|low",
 "tech":{"supports_algo":"yes|partial|no","summary":["4-6 short bullets: what the product does, workflow, pricing"],"delta_fit":["2-5 bullets: fit with Delta Exchange India"],"features_tested":["bullets: what was reviewed (public pages) and what was not tested"]},
 "web":{"google_rating":number or "Not found" or null,"reviews_count":number or null,"sentiment":["1-3 bullets"],"notes":["2-4 bullets: sources, caveats, same-name companies"]},
-"social":{"telegram_members":"'<number> (<handle or t.me link>, <D Mon>)' or null","instagram_followers":"same format or null","youtube_subs":"same format or null","dau_mau":["bullets; 'Not published' if none"]}}`;
+"social":{"dau_mau":["bullets; 'Not published' if none"]}}`;
 
 async function research(url, step) {
   if (!TAVILY_API_KEY || !GROQ_API_KEY) throw new Error('Server is missing TAVILY_API_KEY or GROQ_API_KEY.');
   const host = idFor(url);
   const brand = host.split('.')[0];
-  step('Reading the website');
   const origin = new URL(url).origin;
-  const site = await tavilyExtract([url, origin + '/pricing', origin + '/about']);
-  const links = socialLinks(Object.values(site).join('\n'));
-  const pages = Object.entries(site).map(([u, t]) => `### ${u}\n${squash(t, u === url ? 3000 : 1000)}`).join('\n\n');
+  const date = todayIST();
+  const dMon = new Date(date + 'T12:00:00Z').toLocaleString('en-GB', { day: 'numeric', month: 'short', timeZone: 'UTC' });
+
+  step('Reading the website');
+  const rawHtml = await getPage(url);
+  const meta = metaOf(rawHtml);
+  let site = await tavilyExtract([url, origin + '/pricing', origin + '/about', origin + '/contact', origin + '/community']);
+  const homeLen = () => squash(site[url] || Object.values(site)[0] || '', 99999).length;
+  if (homeLen() < 400) {                         // JavaScript-heavy site: try the deeper reader
+    const adv = await tavilyExtract([url], 'advanced');
+    if (Object.values(adv).join('').length > homeLen()) site = { ...site, ...adv };
+  }
+  const directText = htmlText(rawHtml);
+  const pages = [
+    (meta.title || meta.desc) ? `### Page title and description\n${meta.title}\n${meta.desc}` : '',
+    ...Object.entries(site).map(([u, t]) => `### ${u}\n${squash(t, u === url ? 3000 : 700)}`),
+    !Object.keys(site).length && directText ? `### ${url} (raw)\n${directText.slice(0, 2500)}` : '',
+  ].filter(Boolean).join('\n\n');
+  const readable = squash(pages, 99999).length;
 
   step('Reading their social profiles');
-  const profileUrls = [links.telegram, links.instagram, links.youtube && links.youtube.replace(/\/?$/, '/about')].filter(Boolean);
-  const prof = await tavilyExtract(profileUrls);
-  const found = {};
-  for (const k of ['telegram', 'instagram', 'youtube']) {
-    const l = links[k]; if (!l) continue;
-    const txt = prof[l] || prof[l.replace(/\/?$/, '/about')] || Object.entries(prof).find(([u]) => u.startsWith(l))?.[1] || '';
-    found[k] = { link: l, count: countFrom(txt, k), text: squash(txt, 400) };
-  }
+  const siteLinks = harvestLinks(rawHtml, ...Object.values(site));
+  const socials = await findSocials(siteLinks, brand, host, dMon);
 
   step('Searching features and pricing');
   const product = await tavilySearch(`${brand} ${host} algo trading features pricing`);
+  if (readable < 150 && !product.some(x => norm(x.url + x.title + x.text).includes(norm(brand)))) {
+    throw new Error("Couldn't read this website: it shows almost no text to automated readers and nothing about it was found in search. Nothing was saved. Try its pricing or docs page URL instead.");
+  }
   step('Searching reviews');
   const reviews = await tavilySearch(`"${brand}" ${host} reviews trustpilot google rating`);
   const reddit = await tavilySearch(`${brand} ${host} reddit review`, 3);
   step('Searching social channels');
-  const socialSearch = [];
-  if (!found.telegram?.count) socialSearch.push(...await tavilySearch(`${brand} telegram t.me ${host} members`, 3));
-  if (!found.instagram?.count) socialSearch.push(...await tavilySearch(`${brand} instagram followers ${host}`, 3));
-  if (!found.youtube?.count) socialSearch.push(...await tavilySearch(`${brand} youtube channel subscribers ${host}`, 3));
-  const fmt = (label, arr) => `## ${label}\n` + (arr.length ? arr.map(x => `- ${x.title} | ${x.url}\n  ${x.text}`).join('\n') : '- (no results)');
-  const socialBlock = ['telegram', 'instagram', 'youtube'].map(k => {
-    const f = found[k];
-    if (!f) return `- ${k}: no link found on the platform's own website`;
-    return `- ${k}: linked from the website: ${f.link}` + (f.count ? ` | count read from the profile page: ${f.count}` : ' | count not readable from the profile page') + (f.text ? `\n  profile text: ${f.text}` : '');
-  }).join('\n') + (links.twitter ? `\n- x/twitter: ${links.twitter}` : '') + (links.linkedin ? `\n- linkedin: ${links.linkedin}` : '');
-  const date = todayIST();
-  const dMon = new Date(date + 'T12:00:00Z').toLocaleString('en-GB', { day: 'numeric', month: 'short', timeZone: 'UTC' });
+  const fmt = (label, a) => `## ${label}\n` + (a.length ? a.map(x => `- ${x.title} | ${x.url}\n  ${x.text.slice(0, 260)}`).join('\n') : '- (no results)');
+  const socialBlock = ['telegram', 'instagram', 'youtube'].map(k => '- ' + socials[k].note).join('\n');
 
   const prompt = `You are screening a platform as a possible algo-trading collaboration partner for Delta Exchange India (a crypto futures and options exchange with INR settlement, APIs, a TradingView webhook bot, Algo Builder and Algo Marketplace).
 Platform URL: ${url}
-Today: ${date} (write social dates as "${dMon}").
+Today: ${date}.
 
 Use ONLY the research notes below. Never invent numbers. If something is not in the notes, use null and say "not found" in notes.
-Social numbers: prefer a count read from a profile page linked from the platform's own website; write it as "<count> (<@handle or t.me/handle>, ${dMon})". A count that only appears in a search snippet for a profile NOT linked from the website must end with ", unconfirmed same business". A profile linked from the website but with no readable count: write "Profile found (<handle>), count not visible". No profile at all: null.
+Telegram, Instagram and YouTube numbers are already measured by the system (see "Social profiles"); do not output them. Mention LinkedIn or X follower counts in notes if they appear.
 Search snippets may describe other companies with similar names: ignore those, and mention it in notes. No signup or login was done: say so in features_tested, and list the public pages that were reviewed.
 
 ${RUBRIC}
@@ -209,16 +375,14 @@ ${SCHEMA}
 ## Website pages read
 ${pages || '(the website could not be read)'}
 
-## Social profiles
+## Social profiles (measured)
 ${socialBlock}
 
 ${fmt('Product search', product)}
 
 ${fmt('Review search', reviews)}
 
-${fmt('Reddit search', reddit)}
-
-${fmt('Social search (only for channels without a readable count)', socialSearch)}`;
+${fmt('Reddit search', reddit)}`;
 
   step('Writing the one-pager');
   const body = { model: GROQ_MODEL, temperature: 0.2, max_completion_tokens: 2000, response_format: { type: 'json_object' },
@@ -233,7 +397,12 @@ ${fmt('Social search (only for channels without a readable count)', socialSearch
   const raw = out && out.choices && out.choices[0] && out.choices[0].message && out.choices[0].message.content || '';
   let j;
   try { j = JSON.parse(raw); } catch { const m = raw.match(/\{[\s\S]*\}/); if (!m) throw new Error('The AI reply was not valid JSON.'); j = JSON.parse(m[0]); }
-  return normalize(j, url, date);
+  j.social = { ...(j.social || {}), telegram_members: socials.telegram.value, instagram_followers: socials.instagram.value, youtube_subs: socials.youtube.value };
+  const r = normalize(j, url, date);
+  // Consistency: a product whose own summary describes algo/automation can't be "no".
+  const sum = r.tech.summary.join(' ');
+  if (r.tech.supports_algo === 'no' && /(algo(rithmic)? trading|automat|trading bot|grid bot|dca bot|backtest|strategy builder|no-code builder|copy trad)/i.test(sum) && !/(not an? (trading|algo)|no execution|only reads data|never places)/i.test(sum)) r.tech.supports_algo = 'partial';
+  return r;
 }
 
 // ---------- validation ----------
