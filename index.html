@@ -84,6 +84,11 @@ details p{color:var(--mute);font-size:14px;margin:12px 0 0}
 .tt{font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
 .modal{position:fixed;inset:0;background:#000a;display:none;place-items:center;padding:20px;z-index:9}
 .modal.on{display:grid}.modal .card{max-width:420px;margin:0}
+.modal .card.rd{max-width:760px;max-height:86vh;overflow:auto;line-height:1.55;font-size:14.5px}
+.rd h3{color:var(--or);font-size:13px;letter-spacing:.06em;text-transform:uppercase;margin:20px 0 8px}
+.rd p{margin:6px 0}.rd ul,.rd ol{margin:6px 0;padding-left:20px}.rd li{margin:4px 0}
+.rd .flow{background:#0f131b;border:1px solid var(--line);border-radius:10px;padding:12px 14px;font-size:13.5px}
+.rd .top{display:flex;justify-content:space-between;align-items:center;position:sticky;top:-22px;background:var(--card);padding:4px 0 8px;margin-top:-4px}
 .toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#1d2330;border:1px solid var(--line);padding:10px 16px;border-radius:10px;font-size:14px;display:none;z-index:10}
 header{position:relative}
 .sw{position:absolute;top:0;right:0;display:flex;align-items:center;gap:10px;cursor:pointer;font-size:14px;color:#c9ced6;min-height:44px}
@@ -161,10 +166,63 @@ header{position:relative}
   </div>
 </details>
 </div>
-<div class="foot"><button type="button" class="link" id="adminBtn">Admin</button></div>
+<div class="foot"><button type="button" class="link" id="readmeBtn">README</button><button type="button" class="link" id="adminBtn">Admin</button></div>
 </div>
 
 <div class="modal" id="modal" role="dialog" aria-modal="true"><div class="card"><div id="mTxt" style="margin-bottom:16px"></div><div class="row" style="justify-content:flex-end"><button type="button" id="mNo">Cancel</button><button type="button" class="pri" id="mYes">Delete</button></div></div></div>
+<div class="modal" id="readme" role="dialog" aria-modal="true" aria-labelledby="rdTitle"><div class="card rd">
+<div class="top"><h2 id="rdTitle" style="margin:0">README · How this works</h2><button type="button" id="rdClose">Close</button></div>
+
+<h3>Executive summary</h3>
+<p>Paste any platform URL and get a one-page partner screen for Delta Exchange India in about 2 minutes: a <b>score out of 10</b>, <b>Viable / Not viable</b>, a <b>priority</b>, and three sections (Tech, Web reviews, Marketing &amp; social numbers). Every report is saved to the leaderboard, so the team builds a growing inventory of every platform screened. Reports download as PDF or HTML. Social numbers are then double-checked by Claude on Google every 2 hours during the day.</p>
+
+<h3>The flow, end to end</h3>
+<div class="flow"><ol>
+<li><b>You paste a URL</b> and click Generate. The job joins a queue (one report at a time).</li>
+<li><b>Railway server reads the site</b> (homepage, pricing, about, contact, community pages) and collects its linked Telegram, Instagram and YouTube profiles.</li>
+<li><b>Tavily searches the web</b> for product details, reviews, Reddit threads and social accounts, and reads pages the server can't open directly.</li>
+<li><b>Social finders read the numbers</b>: Telegram members from the t.me page, YouTube subscribers from the channel page, Instagram followers from search snippets. Accounts not linked from the site are marked “unconfirmed same business”.</li>
+<li><b>Groq (AI model) writes the one-pager</b> from that evidence, using a scoring rubric calibrated on the original hand-researched reports (Delta Exchange = 8/high baseline).</li>
+<li><b>Report appears and is saved</b> to the leaderboard, with Download PDF / Download HTML.</li>
+<li><b>Claude checks the social numbers on Google</b> every 2 hours (10 AM–8 PM IST), confirms or corrects them, and the one-pager updates automatically, marked “checked by Claude on Google”.</li>
+</ol></div>
+
+<h3>What each piece does</h3>
+<ul>
+<li><b>Railway</b> (free plan) hosts the app: this page plus a small Node.js server. It holds the queue, the saved reports and the admin settings on a storage volume, and redeploys automatically whenever the GitHub repo changes. Link: delta-evaluator-production.up.railway.app.</li>
+<li><b>Tavily</b> (free tier, ~1,000 searches/month) is the search engine: web search for features, pricing, reviews and social accounts, plus page reading for sites that block simple requests. About 10–15 searches per report.</li>
+<li><b>Groq</b> (free tier) runs the open AI model <i>gpt-oss-120b</i> that turns the evidence into the structured one-pager and score. Numbers it writes for socials are overridden by the measured values, so the AI can't invent follower counts.</li>
+<li><b>GitHub</b> stores the app's code. Any change pushed there redeploys Railway in ~2 minutes. It also holds <b>verified.json</b>, the file of Google-checked social numbers; the server re-reads it every 5 minutes and shows those numbers on top of Tavily's.</li>
+<li><b>Claude</b> runs as a scheduled task 6 times a day (9:52, 11:52, 1:52, 3:52, 5:52, 7:52 IST). It finds new or regenerated reports, searches Google for each platform's Instagram, Telegram and YouTube, confirms the account really belongs to the platform, and saves confirmed numbers to verified.json. If no number is visible anywhere, it leaves the original value rather than guess. Runs use the Claude Pro allowance, no extra cost.</li>
+</ul>
+
+<h3>Why the one-pager is reliable</h3>
+<ul>
+<li>Two independent sources for social numbers: Tavily at generation time, then Google via Claude within ~2 hours.</li>
+<li>Social counts come from the profile pages or search snippets, never from the AI's memory; each value shows its handle and date.</li>
+<li>Accounts are verified as belonging to the brand; founder or same-name accounts are labelled as such.</li>
+<li>If a site can't be read at all, the app refuses to score it instead of guessing.</li>
+<li>Earlier numbers are kept: if a re-run can't read a count, the last known value is reused and labelled “from earlier report”.</li>
+<li>Scoring is calibrated against the original reports so new ones land on the same scale.</li>
+</ul>
+
+<h3>Who can do what</h3>
+<ul>
+<li><b>Anyone with the link</b>: generate reports, view the leaderboard, open and download any one-pager.</li>
+<li><b>Admin</b> (password = the admin token): delete reports, import a report file, and switch the leaderboard between public and private.</li>
+<li>Limits to protect the free tiers: 5 new reports per person and 20 in total per day; a URL done in the last 7 days returns the saved report instantly.</li>
+</ul>
+
+<h3>Limits to know</h3>
+<ul>
+<li>Products behind a signup are reviewed from public pages only; no accounts are created automatically.</li>
+<li>Scores from the free AI can vary by a point between runs; the score is a screen, not a final verdict.</li>
+<li>Instagram hides counts from logged-out visitors, so very small or new accounts may show “count not visible” until Google indexes them.</li>
+</ul>
+
+<h3>Cost</h3>
+<p>₹0. Railway free plan, Tavily and Groq free tiers, and Claude checks from the existing Pro plan.</p>
+</div></div>
 <div class="modal" id="login" role="dialog" aria-modal="true"><form class="card" id="loginForm"><h2>Admin</h2><input type="password" id="pw" placeholder="Admin password" aria-label="Admin password" autocomplete="current-password"><div class="row" style="justify-content:flex-end"><button type="button" id="lNo">Cancel</button><button type="submit" class="pri">Sign in</button></div></form></div>
 <div class="toast" id="toast" role="status"></div>
 
@@ -320,6 +378,7 @@ $('pubToggle').addEventListener('change',async e=>{const v=e.target.checked;try{
 $('modal').addEventListener('keydown',e=>{if(e.key==='Escape')$('mNo').click()});
 
 // ----- admin sign-in -----
+$('readmeBtn').onclick=()=>$('readme').classList.add('on');$('rdClose').onclick=()=>$('readme').classList.remove('on');$('readme').addEventListener('click',e=>{if(e.target.id==='readme')$('readme').classList.remove('on')});
 $('adminBtn').onclick=()=>{if(admin){token='';admin=false;try{localStorage.removeItem('adminToken')}catch{}applyAdmin();load();toast('Signed out');return}$('login').classList.add('on');$('pw').value='';$('pw').focus()};
 $('lNo').onclick=()=>$('login').classList.remove('on');
 $('login').addEventListener('keydown',e=>{if(e.key==='Escape')$('lNo').click()});
