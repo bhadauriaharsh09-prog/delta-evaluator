@@ -11,5 +11,21 @@
   "tradzy.in": {
     "checkedAt": "2026-11-29T19:25:00Z",
     "telegram_members": "No public channel (Telegram is used only for bot alerts, checked by Claude on Google, 30 Nov)"
+  },
+  "tradetron.tech": {
+    "checkedAt": "2026-11-29T19:40:00Z",
+    "instagram_followers": "1.7K (@tradetron_in, official account, checked by Claude on Google, 30 Nov)",
+    "telegram_members": "616 (t.me/tradetron_official, read from the Telegram page, checked by Claude, 30 Nov)",
+    "youtube_subs": "36.6K (Tradetron, checked by Claude, 30 Nov)"
+  },
+  "streak.tech": {
+    "checkedAt": "2026-11-29T19:40:00Z",
+    "instagram_followers": "5,268 (@streak.tech, official account, checked by Claude on Google, 30 Nov)",
+    "telegram_members": "6,626 (t.me/Streaktech, read from the Telegram page, checked by Claude, 30 Nov)",
+    "youtube_subs": "69.9K (@StreakTech, checked by Claude, 30 Nov)"
+  },
+  "coindcx.com": {
+    "checkedAt": "2026-11-29T19:40:00Z",
+    "instagram_followers": "134.4K (@coindcxofficial, official account, checked by Claude on Google, 30 Nov)"
   }
 }
