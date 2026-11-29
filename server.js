@@ -25,6 +25,7 @@ fs.mkdirSync(DATA_DIR, { recursive: true });
 const REPORTS_FILE = path.join(DATA_DIR, 'reports.json');
 const SETTINGS_FILE = path.join(DATA_DIR, 'settings.json');
 const USAGE_FILE = path.join(DATA_DIR, 'usage.json');
+const ARCHIVE_FILE = path.join(DATA_DIR, 'archive.json');   // reports that were deleted, kept for their social numbers
 
 // ---------- storage (JSON files, atomic writes) ----------
 function readJSON(file, fallback) {
@@ -44,6 +45,34 @@ if (!reports) {
 }
 let settings = readJSON(SETTINGS_FILE, { public: true });
 let usage = readJSON(USAGE_FILE, { day: '', total: 0, ips: {} });
+let archive = readJSON(ARCHIVE_FILE, {});
+const SEED = {}; for (const r of readJSON(path.join(__dirname, 'seed.json'), [])) SEED[idFor(r.url || r.platform)] = r;
+
+// ---------- numbers checked by Claude ----------
+// Claude re-checks social numbers with its own web search and writes them to verified.json in the GitHub repo.
+// The server reads that file every 5 minutes and shows those numbers on top of the Tavily ones (no redeploy needed).
+const VERIFIED_URL = process.env.VERIFIED_URL || 'https://raw.githubusercontent.com/bhadauriaharsh09-prog/delta-evaluator/main/verified.json';
+let VERIFIED = readJSON(path.join(__dirname, 'verified.json'), {});
+async function loadVerified() {
+  try {
+    const r = await fetch(VERIFIED_URL + '?t=' + Date.now(), { signal: AbortSignal.timeout(15000) });
+    if (r.ok) { const j = await r.json(); if (j && typeof j === 'object' && !Array.isArray(j)) VERIFIED = j; }
+  } catch {}
+}
+loadVerified(); setInterval(loadVerified, 5 * 60e3);
+const SOCIAL_FIELDS = ['telegram_members', 'instagram_followers', 'youtube_subs'];
+function withVerified(r, id) {
+  const v = VERIFIED[id];
+  if (!v || !r) return r;
+  const newer = !r.evaluatedAt || !v.checkedAt || new Date(v.checkedAt) >= new Date(r.evaluatedAt);
+  const social = { ...(r.social || {}) };
+  let used = false;
+  for (const f of SOCIAL_FIELDS) {
+    if (v[f] == null || v[f] === '') continue;
+    if (newer || !/\d/.test(String(social[f] || '').split('(')[0])) { social[f] = String(v[f]).slice(0, 200); used = true; }
+  }
+  return used ? { ...r, social, verifiedBy: 'Claude', verifiedAt: v.checkedAt || null } : r;
+}
 
 function idFor(u) {
   const h = String(u || 'x').toLowerCase().replace(/^https?:\/\//, '').replace(/^www\./, '').replace(/[/?#].*$/, '');
@@ -208,19 +237,25 @@ async function instagramCount(p) {
   try { const c = JSON.parse(j).data.user.edge_followed_by.count; if (Number.isFinite(c)) return { count: compact(c) + ' followers' }; } catch {}
   const r = await tavilySearch(`instagram.com/${p.handle} followers`, 5, { include_domains: ['instagram.com'] });
   for (const x of r) if (x.url.toLowerCase().includes(p.handle.toLowerCase())) { const m = (x.title + ' ' + x.text).match(/([\d.,]+\s?[KMB]?)\+?\)?\s+Followers/i); if (m) return { count: compact(numFromText(m[1])) + ' followers' }; }
-  // Search the whole web the way a person would ("(@handle) instagram how many followers"), including the search engine's own answer.
-  const w = await tavilyAsk(`(@${p.handle}) instagram how many followers`);
+  // Read the profile through Tavily's page reader (its servers are not blocked the way ours can be).
+  const ex = await tavilyExtract([`https://www.instagram.com/${p.handle}/`]);
+  for (const t of Object.values(ex)) { const m = String(t).match(/([\d][\d.,]*\s?[KMB]?)\+?\)?\s+Followers/i); if (m) { const n = numFromText(m[1]); if (n) return { count: compact(n) + ' followers' }; } }
+  // Search the whole web the way a person would, with several phrasings, including the search engine's own answer.
   const h = p.handle.toLowerCase();
-  for (const t of [w.answer, ...w.results.map(x => x.url + ' ' + x.title + ' ' + x.text)]) {
-    if (!t || !t.toLowerCase().includes(h)) continue;
-    const m = t.match(/([\d][\d.,]*\s?(?:K|M|thousand|million|lakh)?)\+?\)?\s+followers/i);
-    if (m) { const n = numFromText(m[1]); if (n) return { count: compact(n) + ' followers' }; }
+  const asks = [[`(@${p.handle}) instagram how many followers`, 'basic'], [`${p.handle} instagram followers count`, 'advanced'], [`@${p.handle} instagram profile followers following posts`, 'advanced']];
+  for (const [q, depth] of asks) {
+    const w = await tavilyAsk(q, depth);
+    for (const t of [w.answer, ...w.results.map(x => x.url + ' ' + x.title + ' ' + x.text)]) {
+      if (!t || !t.toLowerCase().includes(h)) continue;
+      const m = t.match(/([\d][\d.,]*\s?(?:K|M|thousand|million|lakh)?)\+?\)?\s+followers/i);
+      if (m) { const n = numFromText(m[1]); if (n) return { count: compact(n) + ' followers' }; }
+    }
   }
   return null;
 }
-async function tavilyAsk(query) {
+async function tavilyAsk(query, depth = 'basic') {
   try {
-    const r = await postJSON(TAVILY_BASE + '/search', { query, search_depth: 'basic', max_results: 8, include_answer: 'basic', topic: 'general' }, { Authorization: 'Bearer ' + TAVILY_API_KEY });
+    const r = await postJSON(TAVILY_BASE + '/search', { query, search_depth: depth, max_results: 8, include_answer: 'basic', topic: 'general' }, { Authorization: 'Bearer ' + TAVILY_API_KEY });
     return { answer: String(r.answer || ''), results: (r.results || []).map(x => ({ url: String(x.url || ''), title: String(x.title || ''), text: String(x.content || '').replace(/\s+/g, ' ').slice(0, 600) })) };
   } catch (e) {
     if (e.status === 432 || e.status === 433) throw new Error('The free monthly search allowance is used up. New reports resume on the 1st of next month.');
@@ -423,6 +458,14 @@ ${fmt('Reddit search', reddit)}`;
   const raw = out && out.choices && out.choices[0] && out.choices[0].message && out.choices[0].message.content || '';
   let j;
   try { j = JSON.parse(raw); } catch { const m = raw.match(/\{[\s\S]*\}/); if (!m) throw new Error('The AI reply was not valid JSON.'); j = JSON.parse(m[0]); }
+  // If a channel has no number this time, reuse the number from an earlier report of the same platform (current, deleted or original).
+  const earlier = [VERIFIED[host], reports[host], archive[host], SEED[host]].filter(Boolean).map(r => r.social ? r : { social: r });
+  const hasNum = v => /\d/.test(String(v || '').split('(')[0]);
+  for (const [k, field] of [['telegram', 'telegram_members'], ['instagram', 'instagram_followers'], ['youtube', 'youtube_subs']]) {
+    if (hasNum(socials[k].value)) continue;
+    const prev = earlier.map(r => r.social && r.social[field]).find(hasNum);
+    if (prev) socials[k].value = String(prev) + (/earlier report/.test(prev) ? '' : ' (from earlier report)');
+  }
   j.social = { ...(j.social || {}), telegram_members: socials.telegram.value, instagram_followers: socials.instagram.value, youtube_subs: socials.youtube.value };
   const r = normalize(j, url, date);
   // Consistency: a product whose own summary describes algo/automation can't be "no".
@@ -490,7 +533,7 @@ const server = http.createServer(async (req, res) => {
 
     if (p === '/api/reports' && req.method === 'GET') {
       if (settings.public === false && !isAdmin(req)) return send(res, 200, { private: true, reports: [] });
-      return send(res, 200, { private: false, reports: Object.entries(reports).map(([id, r]) => ({ ...r, _id: id })) });
+      return send(res, 200, { private: false, reports: Object.entries(reports).map(([id, r]) => ({ ...withVerified(r, id), _id: id })) });
     }
 
     if (p === '/api/generate' && req.method === 'POST') {
@@ -520,6 +563,7 @@ const server = http.createServer(async (req, res) => {
     const dm = p.match(/^\/api\/reports\/([a-z0-9.-]{1,120})$/);
     if (dm && req.method === 'DELETE') {
       if (!isAdmin(req)) return send(res, 401, { error: 'Admin password required.' });
+      if (reports[dm[1]]) { archive[dm[1]] = reports[dm[1]]; writeJSON(ARCHIVE_FILE, archive); }
       delete reports[dm[1]]; writeJSON(REPORTS_FILE, reports); return send(res, 200, { ok: true });
     }
     if (p === '/api/import' && req.method === 'POST') {
