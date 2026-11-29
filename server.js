@@ -194,7 +194,7 @@ async function youtubeCount(p) {
   const pats = [
     /"subscriberCountText":\{"accessibility":\{"accessibilityData":\{"label":"([^"]+?)"/,
     /"subscriberCountText":\{"simpleText":"([^"]+?)"/,
-    /"content":"([\d.,]+\s?[KMB]?\s+subscribers?)"/i,
+    /"content":"([\d.,]+\s?[KMB]?\+?\s+subscribers?)"/i,
     /"label":"([\d.,]+\s?(?:thousand|million|K|M|B)?\s+subscribers?)"/i,
   ];
   for (const re of pats) { const m = html.match(re); if (m) { const n = numFromText(decode(m[1])); if (n != null) return { count: compact(n) + ' subscribers', name: metaOf(html).title.replace(/\s*-\s*YouTube$/, '') }; } }
@@ -202,13 +202,30 @@ async function youtubeCount(p) {
 }
 async function instagramCount(p) {
   const html = await getPage(`https://www.instagram.com/${p.handle}/`);
-  const d = metaOf(html).desc; const f = d.match(/([\d.,]+\s?[KMB]?)\s+Followers/i);
+  const d = metaOf(html).desc; const f = d.match(/([\d.,]+\s?[KMB]?)\+?\)?\s+Followers/i);
   if (f) return { count: compact(numFromText(f[1])) + ' followers' };
   const j = await getPage(`https://i.instagram.com/api/v1/users/web_profile_info/?username=${encodeURIComponent(p.handle)}`, { 'x-ig-app-id': '936619743392459', Accept: 'application/json' });
   try { const c = JSON.parse(j).data.user.edge_followed_by.count; if (Number.isFinite(c)) return { count: compact(c) + ' followers' }; } catch {}
   const r = await tavilySearch(`instagram.com/${p.handle} followers`, 5, { include_domains: ['instagram.com'] });
-  for (const x of r) if (x.url.toLowerCase().includes(p.handle.toLowerCase())) { const m = (x.title + ' ' + x.text).match(/([\d.,]+\s?[KMB]?)\s+Followers/i); if (m) return { count: compact(numFromText(m[1])) + ' followers' }; }
+  for (const x of r) if (x.url.toLowerCase().includes(p.handle.toLowerCase())) { const m = (x.title + ' ' + x.text).match(/([\d.,]+\s?[KMB]?)\+?\)?\s+Followers/i); if (m) return { count: compact(numFromText(m[1])) + ' followers' }; }
+  // Search the whole web the way a person would ("(@handle) instagram how many followers"), including the search engine's own answer.
+  const w = await tavilyAsk(`(@${p.handle}) instagram how many followers`);
+  const h = p.handle.toLowerCase();
+  for (const t of [w.answer, ...w.results.map(x => x.url + ' ' + x.title + ' ' + x.text)]) {
+    if (!t || !t.toLowerCase().includes(h)) continue;
+    const m = t.match(/([\d][\d.,]*\s?(?:K|M|thousand|million|lakh)?)\+?\)?\s+followers/i);
+    if (m) { const n = numFromText(m[1]); if (n) return { count: compact(n) + ' followers' }; }
+  }
   return null;
+}
+async function tavilyAsk(query) {
+  try {
+    const r = await postJSON(TAVILY_BASE + '/search', { query, search_depth: 'basic', max_results: 8, include_answer: 'basic', topic: 'general' }, { Authorization: 'Bearer ' + TAVILY_API_KEY });
+    return { answer: String(r.answer || ''), results: (r.results || []).map(x => ({ url: String(x.url || ''), title: String(x.title || ''), text: String(x.content || '').replace(/\s+/g, ' ').slice(0, 600) })) };
+  } catch (e) {
+    if (e.status === 432 || e.status === 433) throw new Error('The free monthly search allowance is used up. New reports resume on the 1st of next month.');
+    return { answer: '', results: [] };
+  }
 }
 const COUNTERS = { telegram: telegramCount, youtube: youtubeCount, instagram: instagramCount };
 
@@ -262,12 +279,21 @@ const host_of = l => { try { return new URL(l).hostname.replace(/^www\./, ''); }
 async function countFromSearch(kind, p) {
   const label = kind === 'telegram' ? 't.me/' + p.handle : kind === 'instagram' ? 'instagram.com/' + p.handle : 'youtube.com/' + p.handle;
   const res = await tavilySearch(`"${label}" ${kind === 'instagram' ? 'followers' : kind === 'youtube' ? 'subscribers' : 'members subscribers'}`, 6);
-  const re = new RegExp('([\\d][\\d.,\\s]*\\s?(?:K|M|thousand|million|lakh)?)\\s+' + COUNT_WORD[kind], 'i');
+  const re = new RegExp('([\\d][\\d.,\\s]*\\s?(?:K|M|thousand|million|lakh)?)\\+?\\)?\\s+' + COUNT_WORD[kind], 'i');
   for (const x of res) {
     const ctx = x.url + ' ' + x.title + ' ' + x.text;
     if (!ctx.toLowerCase().includes(p.handle.replace(/^@/, '').toLowerCase())) continue;
     const m = (x.title + ' ' + x.text).match(re);
     if (m) { const n = numFromText(m[1]); if (n) return { count: (kind === 'telegram' ? n.toLocaleString('en-US') : compact(n)) + ' ' + (kind === 'telegram' ? (/member/i.test(m[0]) ? 'members' : 'subscribers') : COUNT_WORD[kind].replace(/[()?:|]/g, '').split('subscribers')[0] || 'subscribers'), fromSearch: x.url }; }
+  }
+  if (kind !== 'instagram') {           // ask the web directly, like a person would
+    const w = await tavilyAsk(`(${label}) ${kind} how many ${kind === 'telegram' ? 'members' : 'subscribers'}`);
+    const h = p.handle.replace(/^@/, '').toLowerCase();
+    for (const t of [w.answer, ...w.results.map(x => x.url + ' ' + x.title + ' ' + x.text)]) {
+      if (!t || !t.toLowerCase().includes(h)) continue;
+      const m = t.match(re);
+      if (m) { const n = numFromText(m[1]); if (n) return { count: (kind === 'telegram' ? n.toLocaleString('en-US') + (/member/i.test(m[0]) ? ' members' : ' subscribers') : compact(n) + ' subscribers'), fromSearch: 'web answer' }; }
+    }
   }
   return null;
 }
