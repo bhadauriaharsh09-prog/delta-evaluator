@@ -1,0 +1,13 @@
+{
+  "name": "delta-evaluator",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Delta Exchange India platform evaluator: one-pager research with Tavily + Groq",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

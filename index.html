@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Delta Exchange | Platform Evaluator</title>
+<link rel="icon" href="/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: internal partnerships screener, calm and dense
+   IDEA: a strict copy of the original Delta evaluator console
+   PICTURE: the leaderboard and one-pager themselves
+   COLOUR and TYPE: near-black ground, Delta orange accent, Inter
+   LAYOUT: stacked cards, report in three columns, stacks on phones */
+:root{color-scheme:dark;--bg:#0b0e14;--card:#121620;--card2:#171c27;--line:#232a36;--ink:#e8ebf0;--mute:#8b93a1;--or:#f7860f;--gr:#22c55e;--ye:#eab308;--re:#ef4444}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:28px 20px 60px}
+header{margin-bottom:22px}
+.logo{display:flex;align-items:center;gap:10px}
+.logo b{display:block;font-size:15px;line-height:1;font-weight:700}
+.logo span{font-size:15px;line-height:1.1}
+.logo span i{font-style:normal;font-weight:600;border-left:1px solid #fff;padding-left:4px;margin-left:2px}
+.sub{color:var(--mute);font-size:18px;margin-top:8px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 20px;margin-bottom:20px}
+h2{margin:0 0 16px;font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:#a5acb8;font-weight:700}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+input[type=text],textarea{background:var(--card2);border:1px solid var(--line);border-radius:10px;color:var(--ink);font:inherit;font-size:16px;padding:11px 14px}
+input[type=text]{flex:1 1 280px}
+textarea{width:100%;min-height:130px;font:13px/1.5 ui-monospace,Menlo,monospace;margin:10px 0}
+button{font:inherit;font-weight:600;border-radius:10px;padding:11px 20px;cursor:pointer;border:1px solid var(--line);background:var(--card2);color:#c9ced6;min-height:44px}
+button:hover{border-color:#3a4352}
+button:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible{outline:2px solid var(--or);outline-offset:2px}
+.pri{background:var(--or);border-color:var(--or);color:#fff}
+.pri:hover{filter:brightness(1.08);border-color:var(--or)}
+.del{color:#f08080;border-color:#5a2a2e;background:transparent;padding:6px 12px;min-height:34px;font-size:13px}
+.status{margin-top:14px;font-size:14px;color:var(--mute)}
+.q{display:flex;justify-content:space-between;gap:10px;border-top:1px dashed var(--line);padding:8px 0;font-size:14px}
+.q a{color:var(--ink)}
+.tag{font-size:11px;font-weight:700;padding:3px 10px;border-radius:999px;text-transform:uppercase;letter-spacing:.04em;white-space:nowrap}
+.t-queued{background:#2a2412;color:var(--ye)}.t-researching{background:#2d1d0b;color:var(--or)}.t-done{background:#10281a;color:var(--gr)}.t-failed{background:#2f1517;color:var(--re)}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#a5acb8;font-weight:700;padding:10px 8px;border-bottom:1px solid var(--line)}
+td{padding:12px 8px;border-bottom:1px solid var(--line);text-align:center}
+tbody tr{cursor:pointer}tbody tr:hover{background:#151a24}
+.pn{font-weight:700}.pu{color:var(--mute);font-size:13px}
+.bar{width:120px;height:7px;border-radius:9px;background:#1e2430;margin:0 auto 6px;overflow:hidden}.bar i{display:block;height:100%;background:var(--or);border-radius:9px}
+.sc{color:var(--mute);font-size:13px}
+.prio{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;padding:6px 12px;border-radius:999px;border:1px solid}
+.p-high{color:var(--or);border-color:var(--or);background:#2a1a0a}.p-medium{color:var(--ye);border-color:#5b4a12;background:#2c2510}.p-low{color:#9aa3b0;border-color:#2c3340;background:#1a1f29}
+.v-yes{color:var(--gr);font-weight:600}.v-no{color:var(--re);font-weight:600}
+.al{font-size:12px;font-weight:600;padding:3px 10px;border-radius:999px}
+.a-yes{background:#10281a;color:var(--gr)}.a-partial{background:#2c2510;color:var(--ye)}.a-no{background:#2f1517;color:#f08080}
+.empty{color:var(--mute);text-align:center;padding:22px 0}
+.tools{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap;margin-top:14px}
+details summary{cursor:pointer;font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:#a5acb8;font-weight:700;list-style:none}
+details summary::before{content:"▸ ";}details[open] summary::before{content:"▾ "}
+details p{color:var(--mute);font-size:14px;margin:12px 0 0}
+/* report */
+.rh{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:18px}
+.rh h1{margin:0;font-size:28px;line-height:1.15}
+.rh a{color:var(--or);font-size:14px;text-decoration:none;overflow-wrap:anywhere}
+.rh small{display:block;color:var(--mute);font-size:13px;margin-top:4px}
+.sum{display:flex;align-items:center;gap:22px;background:var(--card2);border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin-bottom:18px;flex-wrap:wrap}
+.ring{width:86px;height:86px;border-radius:50%;display:grid;place-items:center;flex:none}
+.ring div{width:64px;height:64px;border-radius:50%;background:transparent;display:grid;place-items:center;text-align:center}
+.ring b{font-size:22px;line-height:1;text-shadow:0 1px 3px #000a}.ring small{font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:#c9ced6}
+.verd{font-size:16px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:7px 16px;border-radius:8px;border:1px solid}
+.vd-yes{color:var(--gr);background:#10281a;border-color:#1d5a35}.vd-no{color:var(--re);background:#3a1416;border-color:#6a2226}
+.chips{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.rec{color:var(--mute);font-size:13px;margin-top:8px}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.col{background:var(--card2);border:1px solid var(--line);border-radius:14px;padding:16px}
+.col h3{margin:0 0 12px;color:var(--or);font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+.f{border-bottom:1px dashed var(--line);padding:9px 0;font-size:14px}.f:last-child{border:0}
+.f.inl{display:flex;justify-content:space-between;gap:10px}
+.fl{color:var(--mute)}
+.f ul{margin:6px 0 0;padding-left:18px}.f li{margin:3px 0}
+.chk{list-style:none;padding:0!important}.chk li{padding-left:22px;position:relative}.chk li::before{content:"✓";position:absolute;left:2px;color:var(--gr)}
+.tt{font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+.modal{position:fixed;inset:0;background:#000a;display:none;place-items:center;padding:20px;z-index:9}
+.modal.on{display:grid}.modal .card{max-width:420px;margin:0}
+.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#1d2330;border:1px solid var(--line);padding:10px 16px;border-radius:10px;font-size:14px;display:none;z-index:10}
+header{position:relative}
+.sw{position:absolute;top:0;right:0;display:flex;align-items:center;gap:10px;cursor:pointer;font-size:14px;color:#c9ced6;min-height:44px}
+.sw input{position:absolute;opacity:0;width:1px;height:1px}
+.sw span{width:44px;height:24px;border-radius:99px;background:#2c3340;position:relative;transition:background .2s}
+.sw span::after{content:"";position:absolute;top:3px;left:3px;width:18px;height:18px;border-radius:50%;background:#fff;transition:transform .2s}
+.sw input:checked+span{background:var(--gr)}.sw input:checked+span::after{transform:translateX(20px)}
+.sw input:focus-visible+span{outline:2px solid var(--or);outline-offset:2px}
+.sw em{font-style:normal}
+@media(max-width:600px){.sw{position:static;margin-top:10px}}
+@media(prefers-reduced-motion:reduce){.sw span,.sw span::after{transition:none}}
+.ro .del,.ro th:last-child,.ro td:last-child{display:none}
+@media(max-width:800px){.cols{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--mute);font-size:12px}.bar{margin:4px 0}}
+
+.logo img{display:block;width:158px;height:34px}
+.prog{margin-top:14px;background:var(--card2);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.prog b{display:block;margin-bottom:6px}
+.pbar{height:6px;border-radius:9px;background:#1e2430;overflow:hidden;margin:10px 0 6px}.pbar i{display:block;height:100%;width:0;background:var(--or);transition:width .6s}
+.foot{display:flex;justify-content:flex-end;margin-top:6px}
+.link{background:none;border:0;color:var(--mute);font-weight:500;font-size:13px;min-height:36px;padding:6px 8px;text-decoration:underline}
+.modal input{width:100%;margin-bottom:14px}
+@media(prefers-reduced-motion:reduce){.pbar i{transition:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="logo"><img src="/logo.png" alt="Delta Exchange India" width="158" height="34"></div>
+  <div class="sub">India | Algo Partnerships</div>
+  <label class="sw" id="sw" hidden><input type="checkbox" id="pubToggle" role="switch"><span></span><em id="swTxt">Public view</em></label>
+</header>
+<section class="card" id="privNote" hidden><h2>Private</h2><p style="margin:0;color:var(--mute)">This leaderboard is private right now.</p></section>
+<div id="main">
+<section class="card" id="evalCard">
+  <h2>Evaluate a platform</h2>
+  <form class="row" id="evalForm">
+    <input type="text" id="urlIn" placeholder="Paste platform URL, e.g. https://xaulab.in" aria-label="Platform URL" autocomplete="off">
+    <button class="pri" type="submit" id="genBtn">Generate One-Pager</button>
+  </form>
+  <div id="prog"></div>
+</section>
+
+<section class="card" id="report" hidden></section>
+
+<section class="card">
+  <h2>Leaderboard - all evaluated platforms</h2>
+  <div class="scroll">
+  <table class="stack">
+    <thead><tr><th>#</th><th>Platform</th><th>Score /10</th><th>Priority</th><th>Verdict</th><th>Date</th><th>Algo readiness</th><th></th></tr></thead>
+    <tbody id="lb"></tbody>
+  </table>
+  </div>
+  <div class="empty" id="empty">Loading leaderboard…</div>
+  <div class="tools">
+    <button type="button" id="expBtn">Export database</button>
+    <button type="button" id="impBtn" class="adm">Import database</button>
+    <button type="button" id="sampleBtn" class="adm">Remove sample entries</button>
+    <input type="file" id="impFile" accept=".json,application/json" hidden>
+  </div>
+</section>
+
+<details class="card adm" id="manual">
+  <summary>Manual report import</summary>
+  <p>Reports appear automatically when ready and save to the leaderboard. Manual fallback: paste a report block below or import a .json file.</p>
+  <textarea id="manualTxt" placeholder='Paste the report block here, shaped like:
+{"platform":"XauLab","url":"https://xaulab.in","date":"2026-11-29","score":7.5,"viable":true,"priority":"high",
+ "tech":{"summary":"...","supports_algo":"yes","delta_fit":"...","features_tested":["..."]},
+ "web":{"google_rating":4.2,"reviews_count":120,"sentiment":"...","notes":"..."},
+ "social":{"telegram_members":5200,"instagram_followers":3100,"youtube_subs":1200,"dau_mau":"..."}}'></textarea>
+  <div class="row">
+    <button type="button" class="pri" id="manBtn">Import &amp; Render</button>
+    <button type="button" id="manFileBtn">Import .json file</button>
+    <input type="file" id="manFile" accept=".json,application/json" hidden>
+  </div>
+</details>
+</div>
+<div class="foot"><button type="button" class="link" id="adminBtn">Admin</button></div>
+</div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true"><div class="card"><div id="mTxt" style="margin-bottom:16px"></div><div class="row" style="justify-content:flex-end"><button type="button" id="mNo">Cancel</button><button type="button" class="pri" id="mYes">Delete</button></div></div></div>
+<div class="modal" id="login" role="dialog" aria-modal="true"><form class="card" id="loginForm"><h2>Admin</h2><input type="password" id="pw" placeholder="Admin password" aria-label="Admin password" autocomplete="current-password"><div class="row" style="justify-content:flex-end"><button type="button" id="lNo">Cancel</button><button type="submit" class="pri">Sign in</button></div></form></div>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeUrl=u=>/^https?:\/\//i.test(String(u||''))?String(u):'';
+const arr=v=>v==null||v===''?[]:Array.isArray(v)?v.filter(x=>x!==''&&x!=null):[v];
+const num=v=>typeof v==='number'?v.toLocaleString('en-IN'):v;
+let reports=[],openId=null,admin=false,pub=true;
+let token='';try{token=localStorage.getItem('adminToken')||''}catch{}
+
+function toast(t){const e=$('toast');e.textContent=t;e.style.display='block';clearTimeout(toast.t);toast.t=setTimeout(()=>e.style.display='none',3600)}
+async function api(path,opts={}){
+  const h={'Content-Type':'application/json'};if(token)h['X-Admin-Token']=token;
+  const r=await fetch(path,{...opts,headers:{...h,...(opts.headers||{})}});
+  let j={};try{j=await r.json()}catch{}
+  if(!r.ok){const e=new Error(j.error||('Request failed ('+r.status+')'));e.status=r.status;throw e}
+  return j;
+}
+function fmtDate(r){const d=new Date(r.evaluatedAt||r.date);if(isNaN(d))return esc(r.date||'');return d.toLocaleString('en-CA',{timeZone:'Asia/Kolkata',year:'numeric',month:'2-digit',day:'2-digit'})+', '+d.toLocaleString('en-US',{timeZone:'Asia/Kolkata',hour:'numeric',minute:'2-digit'})+' IST'}
+function dayOnly(r){return esc(String(r.date||r.evaluatedAt||'').slice(0,10))}
+function ringCol(s){return s>=7?'var(--gr)':s>=4?'var(--ye)':'var(--re)'}
+function algo(r){return String(r.tech?.supports_algo??'no').toLowerCase()}
+function sorted(){return [...reports].sort((a,b)=>b.score-a.score||String(a.evaluatedAt).localeCompare(String(b.evaluatedAt)))}
+
+function renderLB(){
+  const rows=sorted();
+  $('empty').style.display=rows.length?'none':'block';
+  if(!rows.length)$('empty').textContent='No platforms saved yet. Generate a one-pager above to add one.';
+  $('sampleBtn').style.display=admin&&rows.some(r=>r.sample)?'':'none';
+  $('lb').innerHTML=rows.map((r,i)=>{const a=algo(r);return `<tr data-id="${esc(r._id)}" tabindex="0">
+  <td>${i+1}</td>
+  <td><div class="pn">${esc(r.platform)}</div><div class="pu">${esc(r.url)}</div></td>
+  <td><div class="bar"><i style="width:${Math.max(0,Math.min(100,Number(r.score)*10))}%"></i></div><div class="sc">${esc(r.score)}/10</div></td>
+  <td><span class="prio p-${esc(r.priority)}">${esc(r.priority)}</span></td>
+  <td class="${r.viable?'v-yes':'v-no'}">${r.viable?'Viable':'Not viable'}</td>
+  <td class="pu">${fmtDate(r)}</td>
+  <td><span class="al a-${['yes','partial'].includes(a)?a:'no'}">${esc(a)}</span></td>
+  <td><button type="button" class="del" data-del="${esc(r._id)}">Delete</button></td></tr>`}).join('');
+}
+function list(items,cls){const a=arr(items);return a.length?`<ul${cls?` class="${cls}"`:''}>${a.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:'<ul><li>—</li></ul>'}
+function val(v,none){return v==null||v===''?esc(none):esc(num(v))}
+function rating(v){return v==null||v===''?'—':'★ '+esc(v)+' / 5'}
+function reportHTML(r,forFile){
+  const s=Number(r.score)||0,deg=Math.max(0,Math.min(10,s))*36,a=algo(r);r.tech=r.tech||{};r.web=r.web||{};r.social=r.social||{};
+  return `<div class="rh"><div><h1>${esc(r.platform)}</h1>${safeUrl(r.url)?`<a href="${esc(safeUrl(r.url))}" target="_blank" rel="noopener">${esc(r.url)}</a>`:esc(r.url)}<small>Evaluated ${dayOnly(r)}</small></div>
+  ${forFile?'':`<div class="row"><button type="button" class="pri" id="pdfBtn">Download PDF</button><button type="button" id="htmlBtn">Download HTML</button><button type="button" id="closeBtn">Close report</button></div>`}</div>
+  <div class="sum"><div class="ring" style="background:conic-gradient(${ringCol(s)} ${deg}deg,#0d1118 0)"><div><span><b>${esc(s)}/10</b><br><small>score</small></span></div></div>
+  <div><div class="chips"><span class="verd ${r.viable?'vd-yes':'vd-no'}">${r.viable?'Viable':'Not viable'}</span><span class="prio p-${esc(r.priority)}">Priority: ${esc(r.priority)}</span></div>
+  <div class="rec">${r.viable?'Recommended for Delta algo-collab outreach.':'Do not pursue for Delta integration now.'}</div></div></div>
+  <div class="cols">
+   <div class="col"><h3>1 · Platform value for tech</h3>
+    <div class="f inl"><span class="fl">Algo trading</span><span class="al a-${['yes','partial'].includes(a)?a:'no'}">${esc(a)}</span></div>
+    <div class="f"><div class="fl">Workflow evidence</div>${list(r.tech.summary)}</div>
+    <div class="f"><div class="fl">Fit for Delta</div>${list(r.tech.delta_fit)}</div>
+    <div class="f"><div class="tt">Tested via temp-email signup (free / paper trade)</div>${list(r.tech.features_tested,'chk')}</div></div>
+   <div class="col"><h3>2 · Web view</h3>
+    <div class="f inl"><span class="fl">Google rating</span><span>${rating(r.web.google_rating)}</span></div>
+    <div class="f inl"><span class="fl">Reviews</span><span>${val(r.web.reviews_count,'—')}</span></div>
+    <div class="f"><div class="fl">Wider sentiment</div>${list(r.web.sentiment)}</div>
+    <div class="f"><div class="fl">Notes</div>${list(r.web.notes)}</div></div>
+   <div class="col"><h3>3 · Marketing &amp; social numbers</h3>
+    ${[['Telegram','telegram_members'],['Instagram','instagram_followers'],['YouTube','youtube_subs']].map(([l,k])=>{const v=r.social[k];const s2=v==null||v===''?'None found':num(v);return String(s2).length>14?`<div class="f"><div class="fl">${l}</div><div>${esc(s2)}</div></div>`:`<div class="f inl"><span class="fl">${l}</span><span>${esc(s2)}</span></div>`}).join('')}
+    <div class="f"><div class="fl">DAU / MAU signal</div>${list(r.social.dau_mau)}</div></div>
+  </div>`;
+}
+function openReport(id,quiet){
+  const r=reports.find(x=>x._id===id);if(!r)return;openId=id;
+  const el=$('report');el.innerHTML=reportHTML(r,false);el.hidden=false;
+  $('closeBtn').onclick=()=>{el.hidden=true;openId=null};
+  $('htmlBtn').onclick=()=>dlHTML(r);$('pdfBtn').onclick=()=>dlPDF(r);
+  if(!quiet)el.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
+}
+function fileName(r,ext){return 'one-pager-'+String(r.platform).replace(/[^a-z0-9]+/gi,'-').replace(/^-|-$/g,'').toLowerCase()+'-'+dayOnly(r)+'.'+ext}
+function standalone(r){const css=document.querySelector('style').textContent;return `<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${esc(r.platform)} | Delta one-pager</title><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet"><style>${css}</style></head><body><div class="wrap"><section class="card">${reportHTML(r,true)}</section></div></body></html>`}
+function save(name,blob){const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},1000)}
+function dlHTML(r){save(fileName(r,'html'),new Blob([standalone(r)],{type:'text/html'}))}
+let pdfLib=null;
+function loadPdf(){return pdfLib||(pdfLib=new Promise((ok,no)=>{const s=document.createElement('script');s.src='https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js';s.onload=()=>ok(window.html2pdf);s.onerror=()=>{pdfLib=null;no(new Error('PDF library failed to load'))};document.head.appendChild(s)}))}
+async function dlPDF(r){
+  toast('Preparing PDF…');
+  try{const h2p=await loadPdf();const box=document.createElement('div');box.className='card';box.style.cssText='width:1000px;position:fixed;left:-2000px;top:0;background:#121620';box.innerHTML=reportHTML(r,true);document.body.appendChild(box);
+  const blob=await h2p().set({margin:6,html2canvas:{scale:2,backgroundColor:'#0b0e14'},jsPDF:{unit:'mm',format:'a4',orientation:'portrait'},pagebreak:{mode:['avoid-all']}}).from(box).outputPdf('blob');box.remove();
+  save(fileName(r,'pdf'),blob)}catch(e){toast('PDF failed: '+e.message)}
+}
+function ask(text){return new Promise(ok=>{$('mTxt').textContent=text;$('modal').classList.add('on');$('mYes').focus();const done=v=>{$('modal').classList.remove('on');$('mYes').onclick=$('mNo').onclick=null;ok(v)};$('mYes').onclick=()=>done(true);$('mNo').onclick=()=>done(false)})}
+
+async function load(quiet){
+  try{const j=await api('/api/reports');
+    pub=!j.private||admin;
+    if(j.private&&!admin){$('main').hidden=true;$('privNote').hidden=false;return}
+    $('main').hidden=false;$('privNote').hidden=true;
+    reports=j.reports||[];renderLB();
+    if(openId){if(reports.some(r=>r._id===openId))openReport(openId,true);else{$('report').hidden=true;openId=null}}
+  }catch(e){if(!quiet)$('empty').textContent='Could not load the leaderboard: '+e.message}
+}
+function applyAdmin(){
+  document.body.classList.toggle('ro',!admin);
+  document.querySelectorAll('.adm').forEach(e=>e.hidden=!admin);
+  $('sw').hidden=!admin;$('adminBtn').textContent=admin?'Sign out of admin':'Admin';
+  renderLB();
+}
+async function checkMe(){try{const m=await api('/api/me');admin=m.admin;if(token&&!admin){token='';try{localStorage.removeItem('adminToken')}catch{}}
+  $('pubToggle').checked=m.public;$('swTxt').textContent=m.public?'Public view: on':'Public view: off (only you)'}catch{}applyAdmin()}
+
+$('lb').addEventListener('click',async e=>{
+  const d=e.target.closest('[data-del]');
+  if(d){e.stopPropagation();const r=reports.find(x=>x._id===d.dataset.del);if(!r)return;
+    if(await ask(`Delete ${r.platform} from the leaderboard? This cannot be undone.`)){try{await api('/api/reports/'+encodeURIComponent(r._id),{method:'DELETE'});if(openId===r._id){$('report').hidden=true;openId=null}toast('Deleted '+r.platform);load()}catch(err){toast(err.message)}}return}
+  const tr=e.target.closest('tr[data-id]');if(tr)openReport(tr.dataset.id);
+});
+$('lb').addEventListener('keydown',e=>{if(e.key==='Enter'){const tr=e.target.closest('tr[data-id]');if(tr&&!e.target.closest('button'))openReport(tr.dataset.id)}});
+
+// ----- generate -----
+const STEPS=['Waiting in line','Reading the website','Reading their social profiles','Searching features and pricing','Searching reviews','Searching social channels','Writing the one-pager','Done'];
+let polling=null;
+function showProg(j){
+  const i=Math.max(0,STEPS.indexOf(j.step));const pct=j.status==='done'?100:Math.round(i/(STEPS.length-1)*100);
+  const head=j.status==='queued'?(j.position>0?`In line: ${j.position} report${j.position===1?'':'s'} ahead of you`:'Starting…'):j.status==='researching'?'Researching '+j.url:j.status==='done'?'Ready':'Could not finish';
+  $('prog').innerHTML=`<div class="prog" role="status"><b>${esc(head)}</b><span class="pu">${esc(j.status==='failed'?(j.error||'Something went wrong.'):j.step||'')}</span><div class="pbar"><i style="width:${pct}%"></i></div><span class="pu">${j.status==='done'||j.status==='failed'?'':'Usually 1–3 minutes. You can leave this page open; the report opens by itself.'}</span></div>`;
+}
+async function poll(id){
+  clearTimeout(polling);
+  try{const {job}=await api('/api/jobs/'+id);showProg(job);
+    if(job.status==='done'){$('genBtn').disabled=false;try{localStorage.removeItem('lastJob')}catch{}await load();openReport(job.reportId);toast('One-pager ready');setTimeout(()=>{$('prog').innerHTML=''},4000);return}
+    if(job.status==='failed'){$('genBtn').disabled=false;try{localStorage.removeItem('lastJob')}catch{}return}
+    polling=setTimeout(()=>poll(id),4000);
+  }catch(e){$('genBtn').disabled=false;$('prog').innerHTML=`<div class="prog"><b>Lost track of this request</b><span class="pu">${esc(e.message)}</span></div>`;try{localStorage.removeItem('lastJob')}catch{}}
+}
+$('evalForm').addEventListener('submit',async e=>{
+  e.preventDefault();let u=$('urlIn').value.trim();if(!u){toast('Paste a platform URL first.');return}
+  $('genBtn').disabled=true;
+  try{const j=await api('/api/generate',{method:'POST',body:JSON.stringify({url:u})});
+    $('urlIn').value='';
+    if(j.reused){$('genBtn').disabled=false;await load();openReport(j.reportId);toast('Already evaluated recently, showing the saved one-pager.');return}
+    try{localStorage.setItem('lastJob',j.job.id)}catch{}
+    showProg(j.job);poll(j.job.id);
+  }catch(err){$('genBtn').disabled=false;$('prog').innerHTML=`<div class="prog"><b>Could not start</b><span class="pu">${esc(err.message)}</span></div>`}
+});
+
+// ----- tools -----
+$('expBtn').onclick=()=>save('delta-evaluator-database-'+new Date().toISOString().slice(0,10)+'.json',new Blob([JSON.stringify(sorted().map(({_id,...r})=>r),null,2)],{type:'application/json'}));
+async function importText(txt){let data;try{data=JSON.parse(txt)}catch{throw new Error('That is not valid JSON.')}const j=await api('/api/import',{method:'POST',body:JSON.stringify(data)});await load();return j.imported}
+$('impBtn').onclick=()=>$('impFile').click();
+$('impFile').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;try{const n=await importText(await f.text());toast(`Imported ${n} report${n===1?'':'s'}.`)}catch(err){toast(err.message)}};
+$('sampleBtn').onclick=async()=>{if(!await ask('Remove all sample entries?'))return;try{const j=await api('/api/remove-samples',{method:'POST'});toast(`Removed ${j.removed}.`);load()}catch(err){toast(err.message)}};
+$('manBtn').onclick=async()=>{try{const txt=$('manualTxt').value.trim();const n=await importText(txt);$('manualTxt').value='';toast(`Imported ${n} report${n===1?'':'s'}.`);try{const o=JSON.parse(txt);const it=Array.isArray(o)?o[o.length-1]:o;const id=String(it.url||it.platform).toLowerCase().replace(/^https?:\/\//,'').replace(/^www\./,'').replace(/[/?#].*$/,'').replace(/[^a-z0-9.-]/g,'-');openReport(id)}catch{}}catch(err){toast(err.message)}};
+$('manFileBtn').onclick=()=>$('manFile').click();
+$('manFile').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;try{const n=await importText(await f.text());toast(`Imported ${n}.`)}catch(err){toast(err.message)}};
+$('pubToggle').addEventListener('change',async e=>{const v=e.target.checked;try{await api('/api/settings',{method:'POST',body:JSON.stringify({public:v})});$('swTxt').textContent=v?'Public view: on':'Public view: off (only you)';toast(v?'Everyone with the link can use the evaluator.':'Evaluator is now visible to you only.')}catch(err){e.target.checked=!v;toast(err.message)}});
+$('modal').addEventListener('keydown',e=>{if(e.key==='Escape')$('mNo').click()});
+
+// ----- admin sign-in -----
+$('adminBtn').onclick=()=>{if(admin){token='';admin=false;try{localStorage.removeItem('adminToken')}catch{}applyAdmin();load();toast('Signed out');return}$('login').classList.add('on');$('pw').value='';$('pw').focus()};
+$('lNo').onclick=()=>$('login').classList.remove('on');
+$('login').addEventListener('keydown',e=>{if(e.key==='Escape')$('lNo').click()});
+$('loginForm').addEventListener('submit',async e=>{e.preventDefault();token=$('pw').value;try{const m=await api('/api/me');if(!m.admin)throw new Error('Wrong password.');admin=true;try{localStorage.setItem('adminToken',token)}catch{}$('login').classList.remove('on');applyAdmin();checkMe();load();toast('Signed in as admin')}catch(err){token='';toast(err.message)}});
+
+applyAdmin();
+checkMe().then(()=>load());
+setInterval(()=>load(true),30000);
+try{const last=localStorage.getItem('lastJob');if(last){$('genBtn').disabled=true;poll(last)}}catch{}
+}
+</script>
+</body>
+</html>
