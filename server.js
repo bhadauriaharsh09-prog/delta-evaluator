@@ -257,7 +257,10 @@ function normalize(j, url, date) {
 }
 
 // ---------- http ----------
-const STATIC = path.join(__dirname, 'public');
+// Page files live in ./public, or at the top level if they were uploaded there (only these two are served from the top level).
+const HAS_PUBLIC = fs.existsSync(path.join(__dirname, 'public', 'index.html'));
+const STATIC = HAS_PUBLIC ? path.join(__dirname, 'public') : __dirname;
+const ROOT_ALLOW = new Set(['index.html', 'logo.png']);
 const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.svg': 'image/svg+xml', '.png': 'image/png', '.ico': 'image/x-icon' };
 function send(res, code, obj, extra) {
   res.writeHead(code, { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store', ...extra });
@@ -347,6 +350,7 @@ const server = http.createServer(async (req, res) => {
     if (req.method === 'GET') {
       const file = path.normalize(path.join(STATIC, p === '/' ? 'index.html' : p));
       if (!file.startsWith(STATIC)) return send(res, 404, { error: 'not found' });
+      if (!HAS_PUBLIC && !ROOT_ALLOW.has(path.relative(STATIC, file))) return send(res, 404, { error: 'not found' });
       fs.readFile(file, (err, buf) => {
         if (err) return send(res, 404, { error: 'not found' });
         res.writeHead(200, { 'Content-Type': TYPES[path.extname(file)] || 'application/octet-stream', 'Cache-Control': 'no-cache' });
