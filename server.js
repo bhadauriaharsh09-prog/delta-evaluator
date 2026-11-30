@@ -14,6 +14,8 @@ const TAVILY_API_KEY = process.env.TAVILY_API_KEY || '';
 const GROQ_API_KEY = process.env.GROQ_API_KEY || '';
 const GROQ_MODEL = process.env.GROQ_MODEL || 'openai/gpt-oss-120b';
 const ADMIN_TOKEN = process.env.ADMIN_TOKEN || '';
+// Extra admins: ADMIN_TOKENS = comma-separated passwords (each admin gets their own; remove one to revoke it).
+const ADMIN_LIST = [ADMIN_TOKEN, ...String(process.env.ADMIN_TOKENS || '').split(',')].map(x => x.trim()).filter(x => x.length >= 6);
 const DAILY_LIMIT = Number(process.env.DAILY_LIMIT) || 20;      // reports per day, everyone together
 const PER_IP_DAILY = Number(process.env.PER_IP_DAILY) || 5;     // reports per day, per visitor
 const REUSE_DAYS = Number(process.env.REUSE_DAYS) || 7;          // reuse a fresh report instead of re-researching
@@ -524,10 +526,9 @@ function readBody(req, limit = 2_000_000) {
 }
 function clientIp(req) { return String(req.headers['x-forwarded-for'] || req.socket.remoteAddress || '').split(',')[0].trim(); }
 function isAdmin(req) {
-  if (!ADMIN_TOKEN) return false;
-  const t = String(req.headers['x-admin-token'] || '');
-  const a = Buffer.from(t), b = Buffer.from(ADMIN_TOKEN);
-  return a.length === b.length && crypto.timingSafeEqual(a, b);
+  const a = Buffer.from(String(req.headers['x-admin-token'] || ''));
+  if (!a.length) return false;
+  return ADMIN_LIST.some(tok => { const b = Buffer.from(tok); return a.length === b.length && crypto.timingSafeEqual(a, b); });
 }
 function validUrl(u) {
   try { const x = new URL(/^https?:\/\//i.test(u) ? u : 'https://' + u);
