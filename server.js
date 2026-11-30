@@ -226,7 +226,19 @@ async function youtubeCount(p) {
     /"content":"([\d.,]+\s?[KMB]?\+?\s+subscribers?)"/i,
     /"label":"([\d.,]+\s?(?:thousand|million|K|M|B)?\s+subscribers?)"/i,
   ];
-  for (const re of pats) { const m = html.match(re); if (m) { const n = numFromText(decode(m[1])); if (n != null) return { count: compact(n) + ' subscribers', name: metaOf(html).title.replace(/\s*-\s*YouTube$/, '') }; } }
+  const name = metaOf(html).title.replace(/\s*-\s*YouTube$/, '');
+  const hit = t => { const n = t == null ? null : numFromText(decode(t)); return n != null ? { count: compact(n) + ' subscribers', name } : null; };
+  // 1) Older layout: the channel's own subscriber field.
+  for (const re of pats.slice(0, 2)) { const m = html.match(re); const r = m && hit(m[1]); if (r) return r; }
+  // 2) New layout: the count right after the channel's own @handle in the header (never a "Related channels" card).
+  const own = html.match(/"pageHeaderViewModel"[\s\S]{0,6000}?"content":"([\d.,]+\s?[KMB]?\+?\s+subscribers?)"/i);
+  if (own) { const r = hit(own[1]); if (r) return r; }
+  if (p.handle.startsWith('@')) {
+    const i = html.toLowerCase().indexOf('"content":"' + p.handle.toLowerCase() + '"');
+    if (i >= 0) { const m = html.slice(i, i + 800).match(/"content":"([\d.,]+\s?[KMB]?\+?\s+subscribers?)"/i); const r = m && hit(m[1]); if (r) return r; }
+  }
+  // 3) Generic patterns only when the page shows a single distinct count (otherwise it may be a related channel).
+  for (const re of pats.slice(2)) { const all = [...new Set([...html.matchAll(new RegExp(re.source, 'gi'))].map(m => m[1]))]; if (all.length === 1) { const r = hit(all[0]); if (r) return r; } }
   return null;
 }
 async function instagramCount(p) {
