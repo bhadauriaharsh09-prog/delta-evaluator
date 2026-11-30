@@ -23,12 +23,44 @@
     "telegram_members": "6,626 (t.me/Streaktech, read from the Telegram page, checked by Claude, 30 Nov)"
   },
   "coindcx.com": {
-    "checkedAt": "2026-11-29T19:40:00Z",
-    "instagram_followers": "134.4K (@coindcxofficial, official account, checked by Claude on Google, 30 Nov)"
+    "checkedAt": "2026-11-30T10:48:04Z",
+    "instagram_followers": "134.4K (@coindcxofficial, official account, checked by Claude on Google, 30 Nov)",
+    "telegram_members": "19,206 (t.me/CoinDCX, CoinDCX Pro Community group, verified; announcements channel t.me/coindcx_announcements has 183,594 subscribers, checked by Claude, 30 Nov)",
+    "note": "YouTube @CoinDCX confirmed as official (linked from coindcx.com) but subscriber count could not be read; Instagram search snippets showed no fresh count, earlier check kept"
   },
   "delta.exchange": {
     "checkedAt": "2026-11-30T06:46:36Z",
     "telegram_members": "26,103 (t.me/DeltaExchangeIndia, official India group, read from the Telegram page, checked by Claude, 30 Nov)",
     "youtube_subs": "220K (@deltaexchange, verified channel, read from YouTube, checked by Claude, 30 Nov)"
+  },
+  "coinswitch.co": {
+    "checkedAt": "2026-11-30T10:48:04Z",
+    "telegram_members": "28,743 (t.me/coinswitch_updates, verified channel linked from coinswitch.co, checked by Claude, 30 Nov)",
+    "note": "YouTube and Instagram counts could not be read (no browser; search snippets had no count)"
+  },
+  "sharphaven.in": {
+    "checkedAt": "2026-11-30T10:48:04Z",
+    "youtube_subs": "No public channel (sharphaven.in links no YouTube; @Atikgamers01 is an unrelated gaming channel, checked by Claude, 30 Nov)",
+    "note": "Instagram @sharphavenindia confirmed as official (linked from site) but count could not be read"
+  },
+  "algoraider.online": {
+    "checkedAt": "2026-11-30T10:48:04Z",
+    "note": "YouTube @Algotheta_ai confirmed as AlgoRaider's channel (links algoraider.online) but count not readable; no browser available this run"
+  },
+  "myalgomate.com": {
+    "checkedAt": "2026-11-30T10:48:04Z",
+    "note": "t.me/myalgomate, @myalgomate (IG, YouTube) confirmed official via website links, but no counts readable; no browser available this run"
+  },
+  "traderizz.com": {
+    "checkedAt": "2026-11-30T10:48:04Z",
+    "note": "Instagram @traderizzz confirmed official via website link, count not readable; no Telegram/YouTube links on site"
+  },
+  "apexlive.in": {
+    "checkedAt": "2026-11-30T10:48:04Z",
+    "note": "Website returned no body to confirm socials; counts not readable; no browser available this run"
+  },
+  "algoverve.com": {
+    "checkedAt": "2026-11-30T10:48:04Z",
+    "note": "Instagram @algo_verve and YouTube @Algo_verve confirmed official via website links, counts not readable; no Telegram link on site"
   }
 }
