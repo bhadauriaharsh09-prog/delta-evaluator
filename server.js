@@ -15,7 +15,7 @@ const GROQ_API_KEY = process.env.GROQ_API_KEY || '';
 const GROQ_MODEL = process.env.GROQ_MODEL || 'openai/gpt-oss-120b';
 const ADMIN_TOKEN = process.env.ADMIN_TOKEN || '';
 // Extra admins: ADMIN_TOKENS = comma-separated passwords (each admin gets their own; remove one to revoke it).
-const ADMIN_LIST = [ADMIN_TOKEN, ...String(process.env.ADMIN_TOKENS || '').split(',')].map(x => x.trim()).filter(x => x.length >= 6);
+const ADMIN_LIST = [ADMIN_TOKEN, ...String(process.env.ADMIN_TOKENS || '').split(',')].map(x => x.trim()).filter(Boolean);
 const DAILY_LIMIT = Number(process.env.DAILY_LIMIT) || 20;      // reports per day, everyone together
 const PER_IP_DAILY = Number(process.env.PER_IP_DAILY) || 5;     // reports per day, per visitor
 const REUSE_DAYS = Number(process.env.REUSE_DAYS) || 7;          // reuse a fresh report instead of re-researching
