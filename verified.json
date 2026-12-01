@@ -63,5 +63,11 @@
   "algoverve.com": {
     "checkedAt": "2026-11-30T10:48:04Z",
     "note": "Instagram @algo_verve and YouTube @Algo_verve confirmed official via website links, counts not readable; no Telegram link on site"
+  },
+  "tradecanify.com": {
+    "checkedAt": "2026-12-01T04:04:35Z",
+    "telegram_members": "No public channel (tradecanify.com links no Telegram; t.me/tradecanify shows no channel, checked by Claude, 1 Dec)",
+    "youtube_subs": "Not confirmed (@TradeCanify exists but is not linked from tradecanify.com and its count could not be read; the 2.8M figure could not be verified, checked by Claude, 1 Dec)",
+    "note": "tradecanify.com links only LinkedIn. Instagram @trade_canify (52) not linked from site and no search snippet confirmed it; app value kept"
   }
 }
