@@ -69,5 +69,9 @@
     "telegram_members": "No public channel (tradecanify.com links no Telegram; t.me/tradecanify shows no channel, checked by Claude, 1 Dec)",
     "youtube_subs": "Not confirmed (@TradeCanify exists but is not linked from tradecanify.com and its count could not be read; the 2.8M figure could not be verified, checked by Claude, 1 Dec)",
     "note": "tradecanify.com links only LinkedIn. Instagram @trade_canify (52) not linked from site and no search snippet confirmed it; app value kept"
+  },
+  "algoclear.in": {
+    "checkedAt": "2026-12-02T04:34:30Z",
+    "note": "Nothing confirmed: algoclear.in, t.me/algoclear and youtube.com/@ProgreenUk could not be fetched (page access not granted in the unattended run); web searches found no Algoclear Telegram, Instagram or YouTube account or counts. @ProgreenUk (728) not shown to belong to Algoclear. App values kept."
   }
 }
