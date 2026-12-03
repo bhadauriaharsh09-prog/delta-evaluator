@@ -694,9 +694,9 @@
       }
     },
     {
-      "_id": "tradzy.com",
+      "_id": "tradzy.in",
       "date": "2026-12-03",
-      "evaluatedAt": "2026-12-03T07:57:17.335Z",
+      "evaluatedAt": "2026-12-03T08:09:24.702Z",
       "platform": "Tradzy",
       "priority": "medium",
       "score": 6,
@@ -704,45 +704,45 @@
         "dau_mau": [
           "Not published"
         ],
-        "instagram_followers": "2M followers (@vestiaireco, 3 Dec)",
-        "telegram_members": "No channel found (checked website, 3 web searches)",
-        "youtube_subs": "12K subscribers (Vestiaire Collective, 3 Dec)"
+        "instagram_followers": "743 followers (@tradzy.in, 3 Dec)",
+        "telegram_members": "111,736 subscribers (t.me/theforexbulls, 3 Dec, unconfirmed same business)",
+        "youtube_subs": "550 subscribers (Tradzy, 3 Dec)"
       },
       "source": "auto",
       "tech": {
         "delta_fit": [
-          "Direct API key integration enables order routing to Delta Exchange India.",
-          "Crypto‑focused bots match Delta's futures and options product set.",
-          "Backtesting and performance analytics complement Delta's Algo Builder.",
-          "Pricing is low‑cost, encouraging Delta users to adopt the platform."
+          "Direct integration with Delta Exchange via API keys.",
+          "Paper‑trade feature mirrors Delta order rules.",
+          "Grid bots can be executed live on Delta with GST fee calc.",
+          "Targeted at Indian crypto traders, matching Delta’s audience."
         ],
         "features_tested": [
-          "Home page, pricing page, product feature pages on tradzy.net and tradzy.online.",
-          "Public documentation of API key connection to Delta Exchange India.",
-          "No private dashboard or account‑only features were accessed."
+          "Home page, Tools, Product, Workflow, Pricing sections.",
+          "Blog overview of grid bot mechanics.",
+          "Public console sample (no login).",
+          "No signup or login performed; live execution not tested."
         ],
         "summary": [
-          "Provides a crypto futures and options console with grid and DCA bots.",
-          "Allows backtesting of strategies with historical data.",
-          "Integrates with Delta Exchange India via API keys for live trading.",
-          "Offers free tier with limited reads and paid Pro plan ($34.99/yr).",
-          "No signup/login was performed; only public pages were reviewed."
+          "Crypto algo console with grid and DCA bots.",
+          "Backtest grids locally; live backtests cost 2 Z‑Coins.",
+          "Paper trade on Delta, CoinDCX or CoinSwitch before live.",
+          "No‑code UI; input pair, grids, spacing, qty, stop‑loss.",
+          "Pricing page listed; trial available."
         ],
         "supports_algo": "yes"
       },
-      "url": "https://tradzy.com/",
+      "url": "https://tradzy.in/",
       "viable": true,
       "web": {
         "google_rating": "Not found",
         "notes": [
-          "Sources include tradzy.net, tradzy.online, and blog posts; no login required.",
-          "Some search results refer to similarly named companies (e.g., Vestiaire Collective) – ignored.",
-          "No official Google rating or aggregated review count found."
+          "Sources: tradzy.in site pages, blog, pricing, workflow sections.",
+          "Same‑name companies (tradzy.net, tradzy.online) are unrelated; noted in search results."
         ],
         "reviews_count": null,
         "sentiment": [
-          "User testimonials highlight win‑rate improvements and workflow simplification.",
-          "Trustpilot and Reddit mentions are mixed but generally positive."
+          "Positive mentions of backtesting speed and ease of use.",
+          "User testimonials highlight improved win rates."
         ]
       }
     }
