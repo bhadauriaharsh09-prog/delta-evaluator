@@ -1,0 +1,697 @@
+{
+  "private": false,
+  "reports": [
+    {
+      "_id": "delta.exchange",
+      "date": "2026-11-30",
+      "evaluatedAt": "2026-11-30T06:42:48.556Z",
+      "platform": "Delta Exchange",
+      "priority": "high",
+      "score": 8,
+      "social": {
+        "dau_mau": [
+          "Not published"
+        ],
+        "instagram_followers": "185.4K followers (@delta.exchange, 30 Nov)",
+        "telegram_members": "26,103 (t.me/DeltaExchangeIndia, official India group, read from the Telegram page, checked by Claude, 30 Nov)",
+        "youtube_subs": "220K (@deltaexchange, verified channel, read from YouTube, checked by Claude, 30 Nov)"
+      },
+      "source": "auto",
+      "tech": {
+        "delta_fit": [
+          "Full crypto futures & options suite with INR settlement matches Delta India product line.",
+          "API key generation and documentation are already available for integration.",
+          "Algo Marketplace can route order flow to Delta India’s exchange.",
+          "TradingView webhook bot enables signal‑to‑order automation for Delta users."
+        ],
+        "features_tested": [
+          "Home page (https://delta.exchange/)",
+          "API info page (https://www.delta.exchange/algo/delta-exchange-apis)",
+          "Algo Marketplace support page",
+          "TradingView webhook discussion thread",
+          "FAQ section mentioning APIs"
+        ],
+        "summary": [
+          "Provides fast, free APIs for algorithmic crypto F&O trading.",
+          "Offers an Algo Marketplace with ready‑made strategies charging per‑trade fees.",
+          "Includes a TradingView webhook bot and AI‑assisted API Copilot.",
+          "Supports demo trading with virtual funds.",
+          "Provides a Strategy Builder and basket order features."
+        ],
+        "supports_algo": "yes"
+      },
+      "url": "https://delta.exchange/",
+      "verifiedAt": "2026-11-30T06:46:36Z",
+      "verifiedBy": "Claude",
+      "viable": true,
+      "web": {
+        "google_rating": "Not found",
+        "notes": [
+          "Data sourced from Trustpilot, RFP.wiki and PissedConsumer reviews.",
+          "No separate company with same name found in notes."
+        ],
+        "reviews_count": null,
+        "sentiment": [
+          "Trustpilot rating low (1.5‑2.1/5) indicating poor customer satisfaction.",
+          "User comments cite withdrawal delays and inactive‑account fees."
+        ]
+      }
+    },
+    {
+      "_id": "coindcx.com",
+      "date": "2026-11-30",
+      "evaluatedAt": "2026-11-30T06:48:18.517Z",
+      "platform": "CoinDCX",
+      "priority": "low",
+      "score": 4,
+      "social": {
+        "dau_mau": [
+          "Not published"
+        ],
+        "instagram_followers": "134.4K (@coindcxofficial, official account, checked by Claude on Google, 30 Nov)",
+        "telegram_members": "19,206 (t.me/CoinDCX, CoinDCX Pro Community group, verified; announcements channel t.me/coindcx_announcements has 183,594 subscribers, checked by Claude, 30 Nov)",
+        "youtube_subs": "210K subscribers (@CoinDCX, 30 Nov)"
+      },
+      "source": "auto",
+      "tech": {
+        "delta_fit": [
+          "Direct competitor to Delta Exchange India; same market segment.",
+          "Own API desk limits need for external integration.",
+          "Focus on Indian rupee settlement aligns with Delta's audience.",
+          "Lacks a dedicated algo‑builder or marketplace for Delta partnership."
+        ],
+        "features_tested": [
+          "Reviewed public pricing and fee pages.",
+          "Read Trustpilot and review site snippets.",
+          "Viewed YouTube video on CoinDCX‑Tradetron integration.",
+          "No signup or login performed; private account features not tested."
+        ],
+        "summary": [
+          "Crypto exchange offering spot, margin and futures trading in INR.",
+          "Provides a trade‑only API key for programmatic access.",
+          "Fees follow a maker/taker model; futures maker starts at 0.02%.",
+          "No built‑in no‑code bot builder or marketplace.",
+          "Pricing is pay‑as‑you‑go; no subscription for API usage."
+        ],
+        "supports_algo": "partial"
+      },
+      "url": "https://coindcx.com/",
+      "verifiedAt": "2026-11-30T10:48:04Z",
+      "verifiedBy": "Claude",
+      "viable": false,
+      "web": {
+        "google_rating": "Not found",
+        "notes": [
+          "Sources include Bitdegree review, AlgoPulse blog, Trustpilot pages, and YouTube.",
+          "Multiple Trustpilot URLs show consistent low rating.",
+          "No Google rating data found.",
+          "Search results include similarly named sites (e.g., coindcv.com) – noted as unrelated."
+        ],
+        "reviews_count": null,
+        "sentiment": [
+          "Trustpilot rating 1.4/5 indicates poor user satisfaction.",
+          "Common complaints about withdrawals and account restrictions."
+        ]
+      }
+    },
+    {
+      "_id": "myalgomate.com",
+      "date": "2026-11-30",
+      "evaluatedAt": "2026-11-30T07:03:27.509Z",
+      "platform": "MyAlgoMate",
+      "priority": "medium",
+      "score": 6,
+      "social": {
+        "dau_mau": [
+          "Not published"
+        ],
+        "instagram_followers": "350 followers (@myalgomate, 30 Nov)",
+        "telegram_members": "1,785 subscribers (t.me/myalgomate, 30 Nov)",
+        "youtube_subs": "2,980 subscribers (@myalgomate, 30 Nov)"
+      },
+      "source": "auto",
+      "tech": {
+        "delta_fit": [
+          "Supports crypto brokers, enabling integration with Delta Exchange India's API.",
+          "Provides a no‑code automation layer that can complement Delta's Algo Builder and Marketplace.",
+          "Allows white‑labeling, opening a potential partnership for Delta-branded algo services.",
+          "Indian‑focused, SEBI‑compliant infrastructure aligns with Delta's regulatory environment."
+        ],
+        "features_tested": [
+          "Home page, About page, Pricing page, Contact page, product overview pages (copy‑trading, TradeMate, custom strategy).",
+          "No signup or login was performed; only public pages were reviewed."
+        ],
+        "summary": [
+          "No‑code algo trading software that connects to 150+ Indian brokers via their APIs.",
+          "Runs on user‑owned Windows PC or cloud machine; no shared execution environment.",
+          "Offers custom strategy automation, copy‑trading, multi‑expiry option chain tool (TradeMate).",
+          "Pricing per month in INR, with lower rates for quarterly/annual plans; custom builds quoted separately.",
+          "White‑label solution for businesses to launch branded algo platforms."
+        ],
+        "supports_algo": "yes"
+      },
+      "url": "https://www.myalgomate.com/",
+      "viable": true,
+      "web": {
+        "google_rating": "Not found",
+        "notes": [
+          "Information sourced from MyAlgoMate website pages and review page showing 60‑62 reviews.",
+          "LinkedIn profile shows 206 followers for the company and 6 followers for the brand page.",
+          "No unrelated companies with similar names found in the provided snippets."
+        ],
+        "reviews_count": 62,
+        "sentiment": [
+          "User reviews praise execution speed and support responsiveness.",
+          "Some feedback mentions limited free trial (7‑day) and need for technical setup."
+        ]
+      }
+    },
+    {
+      "_id": "traderizz.com",
+      "date": "2026-11-30",
+      "evaluatedAt": "2026-11-30T07:03:58.033Z",
+      "platform": "Traderizz",
+      "priority": "low",
+      "score": 3,
+      "social": {
+        "dau_mau": [
+          "Not published"
+        ],
+        "instagram_followers": "15K followers (@traderizzz, 30 Nov)",
+        "telegram_members": "No channel found (checked website, 3 web searches)",
+        "youtube_subs": "No channel found (checked website, 3 web searches)"
+      },
+      "source": "auto",
+      "tech": {
+        "delta_fit": [
+          "Only a backtesting/journal tool; cannot route orders to Delta Exchange India.",
+          "Supports import of Delta Exchange data for review, but no live integration.",
+          "Audience of traders interested in strategy review could be a secondary data source."
+        ],
+        "features_tested": [
+          "Home page, About page, Pricing page, Contact page, Guides section reviewed publicly.",
+          "No signup or login was performed; execution features not tested."
+        ],
+        "summary": [
+          "Free backtesting software with unlimited bar‑replay trades.",
+          "Provides a trading journal that records live P&L, SL/TP and R‑multiples.",
+          "Offers analytics, strategy tagging and performance metrics.",
+          "Runs as a PWA; sign‑in with Google, no credit‑card required.",
+          "No execution layer or API for live order routing."
+        ],
+        "supports_algo": "partial"
+      },
+      "url": "https://traderizz.com/",
+      "viable": false,
+      "web": {
+        "google_rating": "Not found",
+        "notes": [
+          "All information sourced from traderizz.com pages.",
+          "No Trustpilot or similar reviews located for Traderizz.",
+          "Search results included unrelated companies (e.g., Kraken, CoinMarketCap) – ignored."
+        ],
+        "reviews_count": null,
+        "sentiment": [
+          "No public reviews found for Traderizz itself.",
+          "Guides describe the product as free and useful for practice, not predictive."
+        ]
+      }
+    },
+    {
+      "_id": "apexlive.in",
+      "date": "2026-11-30",
+      "evaluatedAt": "2026-11-30T07:04:53.601Z",
+      "platform": "Apex Live",
+      "priority": "high",
+      "score": 7,
+      "social": {
+        "dau_mau": [
+          "Not published"
+        ],
+        "instagram_followers": "13 followers (@apex.live.ofc, 30 Nov, unconfirmed same business)",
+        "telegram_members": "No channel found (checked website, 3 web searches)",
+        "youtube_subs": "66 subscribers (@Apexlive0, 30 Nov, unconfirmed same business)"
+      },
+      "source": "auto",
+      "tech": {
+        "delta_fit": [
+          "Built exclusively for Delta Exchange India.",
+          "Integrates directly with Delta account via API for balance and order routing.",
+          "Offers forward‑testing on live Delta market data.",
+          "Provides margin and risk tools aligned with Delta's futures/options contracts."
+        ],
+        "features_tested": [
+          "Reviewed public homepage, hero section, pricing, features list, and dashboard screenshots.",
+          "Checked About, Support, Privacy pages.",
+          "Did not log in; no private or account‑specific pages were accessed."
+        ],
+        "summary": [
+          "Deploys backtested crypto strategies on Delta Exchange India.",
+          "Forward‑testing mode runs live signals with zero capital risk.",
+          "Auto‑syncs trades to a real‑time journal.",
+          "Real‑time wallet monitor and margin calculator for BTC, ETH, options.",
+          "Risk controls include isolated margin, stop‑losses and duplicate‑position checks."
+        ],
+        "supports_algo": "yes"
+      },
+      "url": "https://apexlive.in/",
+      "viable": true,
+      "web": {
+        "google_rating": "Not found",
+        "notes": [
+          "All information sourced from the Apex Live website and public search snippets.",
+          "Multiple unrelated Apex‑named entities (Apex Trader Funding, Apex Live UK) appear in results; they are not this platform."
+        ],
+        "reviews_count": null,
+        "sentiment": [
+          "No public review data located for Apex Live.",
+          "Search results mixed with unrelated Apex Trader Funding and UK event company."
+        ]
+      }
+    },
+    {
+      "_id": "algoverve.com",
+      "date": "2026-11-30",
+      "evaluatedAt": "2026-11-30T07:05:27.555Z",
+      "platform": "Algoverve",
+      "priority": "medium",
+      "score": 6,
+      "social": {
+        "dau_mau": [
+          "Not published"
+        ],
+        "instagram_followers": "195.8K followers (@algo_verve, 30 Nov)",
+        "telegram_members": "No channel found (checked website, 3 web searches)",
+        "youtube_subs": "788 subscribers (@Algo_verve, 30 Nov)"
+      },
+      "source": "auto",
+      "tech": {
+        "delta_fit": [
+          "Offers API‑free, no‑code automation that could route orders to Delta Exchange India.",
+          "Supports options strategies, aligning with Delta's crypto options offering.",
+          "Broker‑agnostic model lets Delta become a supported broker for users.",
+          "Paper‑trading and monitoring features complement Delta's TradingView webhook bot."
+        ],
+        "features_tested": [
+          "Home page, pricing page, contact page, product/strategy‑builder page reviewed publicly.",
+          "No signup or login performed; broker integration flow not tested."
+        ],
+        "summary": [
+          "No‑code visual builder for options strategies.",
+          "Backtest against historical data and forward‑test on live market data.",
+          "Paper‑trading mode runs strategies with no capital at risk.",
+          "Live execution via broker integration (user connects own broker).",
+          "Trading journal tracks P&L, exposure, and trade notes."
+        ],
+        "supports_algo": "yes"
+      },
+      "url": "https://algoverve.com/",
+      "viable": true,
+      "web": {
+        "google_rating": "Not found",
+        "notes": [
+          "Information sourced from website pages and LinkedIn profile.",
+          "LinkedIn shows only 30 followers; low corporate footprint.",
+          "No unrelated companies with similar names identified."
+        ],
+        "reviews_count": null,
+        "sentiment": [
+          "Site emphasizes ease of use and risk visualization.",
+          "No independent user reviews found; trust signals limited."
+        ]
+      }
+    },
+    {
+      "_id": "coinswitch.co",
+      "date": "2026-11-30",
+      "evaluatedAt": "2026-11-30T07:23:47.419Z",
+      "platform": "CoinSwitch",
+      "priority": "medium",
+      "score": 5,
+      "social": {
+        "dau_mau": [
+          "Not published"
+        ],
+        "instagram_followers": "161K followers (@coinswitch_co, 30 Nov)",
+        "telegram_members": "28,743 (t.me/coinswitch_updates, verified channel linked from coinswitch.co, checked by Claude, 30 Nov)",
+        "youtube_subs": "4,860 subscribers (CoinSwitch, 30 Nov)"
+      },
+      "source": "auto",
+      "tech": {
+        "delta_fit": [
+          "API access could be integrated with Delta Exchange India.",
+          "INR‑settled futures and options align with Delta's product set.",
+          "SmartInvest strategies may complement Delta's Algo Marketplace.",
+          "No native no‑code bot builder; would need additional development."
+        ],
+        "features_tested": [
+          "Home page, product overview, API trading page, SmartInvest page.",
+          "No signup or login performed; private account features not tested."
+        ],
+        "summary": [
+          "Offers spot, futures, options and Web3 trading.",
+          "Provides API trading with zero fees for 30 days.",
+          "SmartInvest section offers pre‑built strategies for users.",
+          "TradingView‑powered charting and execution on the web app.",
+          "Pricing tiers include usage‑based API access."
+        ],
+        "supports_algo": "partial"
+      },
+      "url": "https://coinswitch.co/",
+      "verifiedAt": "2026-11-30T10:48:04Z",
+      "verifiedBy": "Claude",
+      "viable": true,
+      "web": {
+        "google_rating": "Not found",
+        "notes": [
+          "Sources: Trustpilot, TradingFinder, Bitdegree, Akta.pro.",
+          "No separate company with same name identified."
+        ],
+        "reviews_count": 779,
+        "sentiment": [
+          "Trustpilot score ~1.2‑1.5/5 indicates poor user sentiment.",
+          "Reviews highlight high fees and customer‑service issues."
+        ]
+      }
+    },
+    {
+      "_id": "sharphaven.in",
+      "date": "2026-11-30",
+      "evaluatedAt": "2026-11-30T09:20:17.753Z",
+      "platform": "SharpHaven",
+      "priority": "low",
+      "score": 3,
+      "social": {
+        "dau_mau": [
+          "Not published"
+        ],
+        "instagram_followers": "4,700 followers (@sharphavenindia, 30 Nov)",
+        "telegram_members": "No channel found (checked website, 3 web searches)",
+        "youtube_subs": "No public channel (sharphaven.in links no YouTube; @Atikgamers01 is an unrelated gaming channel, checked by Claude, 30 Nov)"
+      },
+      "source": "auto",
+      "tech": {
+        "delta_fit": [
+          "Focuses on NSE/BSE index options, not crypto futures/options.",
+          "No public API or automated execution layer for crypto markets.",
+          "Audience is traders seeking education, not algorithmic crypto developers."
+        ],
+        "features_tested": [
+          "Reviewed home page, programme description, and curriculum details.",
+          "No signup or login performed; public pages only."
+        ],
+        "summary": [
+          "Educational hub for stock trading and investing.",
+          "Proprietary trading desk focused on systematic intraday index options.",
+          "Offers professional options trading and prop desk programmes.",
+          "Curriculum includes algorithmic trading theory but no execution platform.",
+          "Provides mentorship and live market pulse charts."
+        ],
+        "supports_algo": "partial"
+      },
+      "url": "https://www.sharphaven.in/",
+      "verifiedAt": "2026-11-30T10:48:04Z",
+      "verifiedBy": "Claude",
+      "viable": false,
+      "web": {
+        "google_rating": null,
+        "notes": [
+          "Information sourced from SharpHaven website and public pages.",
+          "Trustpilot entries refer to Sharpify and Sharp‑ax, not SharpHaven.",
+          "No direct customer review data for SharpHaven."
+        ],
+        "reviews_count": null,
+        "sentiment": [
+          "No Google or Trustpilot reviews directly linked to SharpHaven found.",
+          "Search results show similarly named companies (Sharpify, Sharp‑ax) with unrelated ratings."
+        ]
+      }
+    },
+    {
+      "_id": "tradecanify.com",
+      "date": "2026-12-01",
+      "evaluatedAt": "2026-12-01T04:03:19.669Z",
+      "platform": "Trade Canify",
+      "priority": "medium",
+      "score": 7,
+      "social": {
+        "dau_mau": [
+          "Not published"
+        ],
+        "instagram_followers": "52 followers (@trade_canify, 1 Dec, unconfirmed same business)",
+        "telegram_members": "No public channel (tradecanify.com links no Telegram; t.me/tradecanify shows no channel, checked by Claude, 1 Dec)",
+        "youtube_subs": "Not confirmed (@TradeCanify exists but is not linked from tradecanify.com and its count could not be read; the 2.8M figure could not be verified, checked by Claude, 1 Dec)"
+      },
+      "source": "auto",
+      "tech": {
+        "delta_fit": [
+          "Focus on crypto futures aligns with Delta Exchange India's product set.",
+          "No‑code builder complements Delta's Algo Builder and Marketplace.",
+          "Live execution via user‑provided exchange API can integrate Delta's API keys.",
+          "Backtesting on real exchange data useful for Delta's INR‑settled futures."
+        ],
+        "features_tested": [
+          "Home page description and workflow details.",
+          "AI strategy builder feature list.",
+          "Backtesting, paper‑trade and live‑run explanations.",
+          "No signup or login performed; only public pages reviewed."
+        ],
+        "summary": [
+          "AI‑driven strategy builder for crypto futures.",
+          "User describes idea in plain language; AI converts to rule set.",
+          "Charts show entries/exits; backtest on real exchange data.",
+          "Paper‑trade mode with virtual balance.",
+          "Live execution on user's exchange 24/7 via API.",
+          "14‑day free trial, no credit card required."
+        ],
+        "supports_algo": "yes"
+      },
+      "url": "https://tradecanify.com/",
+      "verifiedAt": "2026-12-01T04:04:35Z",
+      "verifiedBy": "Claude",
+      "viable": true,
+      "web": {
+        "google_rating": "Not found",
+        "notes": [
+          "Company listed on Tavily as Trade Canify Pvt Ltd, 30 LinkedIn followers.",
+          "Founded 2025; industry listed as Desktop Computing Software Products.",
+          "Search snippets include other firms (Tradeify, Trade Nation) – not the same entity."
+        ],
+        "reviews_count": null,
+        "sentiment": [
+          "No public reviews located on Google or Trustpilot for Trade Canify.",
+          "Search results show unrelated Trustpilot entries for similarly named companies."
+        ]
+      }
+    },
+    {
+      "_id": "algoclear.in",
+      "date": "2026-12-01",
+      "evaluatedAt": "2026-12-01T11:20:09.152Z",
+      "platform": "Algoclear",
+      "priority": "high",
+      "score": 7,
+      "social": {
+        "dau_mau": [
+          "Not published"
+        ],
+        "instagram_followers": "No channel found (checked website, 3 web searches)",
+        "telegram_members": "No channel found (checked website, 3 web searches)",
+        "youtube_subs": "728 subscribers (@ProgreenUk, 1 Dec, unconfirmed same business)"
+      },
+      "source": "auto",
+      "tech": {
+        "delta_fit": [
+          "Made specifically for Delta Exchange India.",
+          "Uses Delta trade‑only API key that cannot withdraw funds.",
+          "Offers 10% fee discount on Delta via referral code.",
+          "Focuses on the same instruments (BTC, ETH, Gold options)."
+        ],
+        "features_tested": [
+          "Home page (algoclear.in) – product description and workflow.",
+          "Pricing page – subscription details and fees.",
+          "Learn article on Delta option fees – example of content.",
+          "No signup or login was performed; private dashboard not reviewed."
+        ],
+        "summary": [
+          "Build BTC, ETH and Gold options strategies without code.",
+          "Engine enters, exits and adjusts trades 24/7 via trade‑only API key.",
+          "One subscription plan includes all features and Algo Store.",
+          "Charges are subscription only; exchange fees are paid to Delta."
+        ],
+        "supports_algo": "yes"
+      },
+      "url": "https://algoclear.in/",
+      "viable": true,
+      "web": {
+        "google_rating": "Not found",
+        "notes": [
+          "Search results also returned cleaning product companies named AlgoClear; ignored as unrelated.",
+          "No Google rating or public review count found for the crypto platform."
+        ],
+        "reviews_count": null,
+        "sentiment": []
+      }
+    },
+    {
+      "_id": "tradetron.tech",
+      "date": "2026-12-01",
+      "evaluatedAt": "2026-12-01T11:28:09.821Z",
+      "platform": "Tradetron",
+      "priority": "low",
+      "score": 5,
+      "social": {
+        "dau_mau": [
+          "Not published"
+        ],
+        "instagram_followers": "1,700 followers (@tradetron_in, 1 Dec)",
+        "telegram_members": "624 members (t.me/tradetron_official, 1 Dec)",
+        "youtube_subs": "36.6K subscribers (Tradetron, 1 Dec)"
+      },
+      "source": "auto",
+      "tech": {
+        "delta_fit": [
+          "Platform focuses on Indian equity/futures markets, not crypto.",
+          "No native support for crypto futures or options trading.",
+          "Integration would require custom API bridge to Delta Exchange India."
+        ],
+        "features_tested": [
+          "Home page, pricing page, community page, strategy builder overview.",
+          "No sign‑up or login performed; broker integration not tested."
+        ],
+        "summary": [
+          "No‑code strategy builder for Indian equities, futures and options.",
+          "Backtesting on NSE, BSE and MCX historical data.",
+          "Paper‑trading (Live Offline) free for life.",
+          "Live deployment requires a SEBI‑registered broker account.",
+          "Marketplace to subscribe to creator strategies."
+        ],
+        "supports_algo": "yes"
+      },
+      "url": "https://tradetron.tech/",
+      "viable": false,
+      "web": {
+        "google_rating": "Not found",
+        "notes": [
+          "Sources include official site, Softwaresuggest, Google Play store, and review aggregators.",
+          "Some review snippets refer to unrelated companies with similar names; ignored."
+        ],
+        "reviews_count": null,
+        "sentiment": [
+          "Mixed reviews; 4.0/5 rating on some sites, complaints about lack of limit orders.",
+          "Positive notes on community support and UI."
+        ]
+      }
+    },
+    {
+      "_id": "tredye.com",
+      "date": "2026-12-01",
+      "evaluatedAt": "2026-12-01T11:30:01.793Z",
+      "platform": "Tredye",
+      "priority": "medium",
+      "score": 5,
+      "social": {
+        "dau_mau": [
+          "Not published"
+        ],
+        "instagram_followers": "48.4K followers (@_abcd_ai, 1 Dec)",
+        "telegram_members": "5,939 subscribers (t.me/ABCD_AI_community, 1 Dec)",
+        "youtube_subs": "2,170 subscribers (@ai-basedcreationdiscovery, 1 Dec)"
+      },
+      "source": "auto",
+      "tech": {
+        "delta_fit": [
+          "Provides crypto F&O style analytics that match Delta's futures and options products.",
+          "Audience of Indian traders interested in crypto derivatives aligns with Delta's target market.",
+          "Potential data partnership for live market insights.",
+          "No direct execution layer, so integration would be limited to data sharing."
+        ],
+        "features_tested": [
+          "Home page dashboard overview.",
+          "About page for company info.",
+          "Contact page for support details.",
+          "Broker connection description page.",
+          "Public data feed descriptions."
+        ],
+        "summary": [
+          "Free educational market analytics dashboards for crypto, gold and Indian F&O.",
+          "Displays live public exchange data: order flow, liquidations, order book, funding rates.",
+          "Connects to broker APIs (Upstox, Angel One, FYERS, Dhan, Kite) for NSE data only.",
+          "No trade execution; purely informational and educational.",
+          "Funded by ads and community content; no subscription fees."
+        ],
+        "supports_algo": "partial"
+      },
+      "url": "https://tredye.com/",
+      "viable": true,
+      "web": {
+        "google_rating": "Not found",
+        "notes": [
+          "Information sourced from website pages and social media snippets.",
+          "Scamadviser listing checked but no rating provided.",
+          "No other companies with the same name found in notes."
+        ],
+        "reviews_count": null,
+        "sentiment": [
+          "Site is described as free and educational.",
+          "Disclaims not being a SEBI‑registered adviser.",
+          "Community feedback appears positive on social posts."
+        ]
+      }
+    },
+    {
+      "_id": "xaulab.in",
+      "date": "2026-12-02",
+      "evaluatedAt": "2026-12-02T16:59:09.953Z",
+      "platform": "XauLab",
+      "priority": "low",
+      "score": 3,
+      "social": {
+        "dau_mau": [
+          "Not published"
+        ],
+        "instagram_followers": "19.4K followers (@xaulab, 2 Dec)",
+        "telegram_members": "200,000 members (t.me/XAULAB1, 2 Dec)",
+        "youtube_subs": "157 subscribers (@xaulabin, 2 Dec)"
+      },
+      "source": "auto",
+      "tech": {
+        "delta_fit": [
+          "Focuses exclusively on gold (XAU/USD), not crypto futures or options.",
+          "Execution limited to MT5, no API for crypto exchange integration.",
+          "No INR settlement or Delta‑specific features such as TradingView webhook.",
+          "Potential data partnership limited to gold market, not relevant to Delta's crypto audience."
+        ],
+        "features_tested": [
+          "Home page (https://xaulab.in/)",
+          "Pricing page (https://www.xaulab.in/pricing)",
+          "Terms of Use page (https://www.xaulab.in/terms)",
+          "No login or account creation was performed."
+        ],
+        "summary": [
+          "Build and generate gold (XAU/USD) trading strategies without code.",
+          "Backtest strategies on historical broker candles with robustness checks.",
+          "Deploy approved strategies to a connected MetaTrader 5 (MT5) account.",
+          "One‑time credit bundles for backtests, strategy generator and deployment.",
+          "Free 100‑credit demo trial available."
+        ],
+        "supports_algo": "partial"
+      },
+      "url": "https://xaulab.in/",
+      "viable": false,
+      "web": {
+        "google_rating": null,
+        "notes": [
+          "Sources: website pages, Trustpilot snippet, pricing info.",
+          "No Google rating found.",
+          "Company name similar to XAU.pro; Trustpilot entry may refer to a different entity."
+        ],
+        "reviews_count": null,
+        "sentiment": [
+          "Trustpilot rating 3.2/5 (average).",
+          "Reviews mention technology but no specific crypto relevance."
+        ]
+      }
+    }
+  ]
+}
