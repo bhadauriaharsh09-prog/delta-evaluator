@@ -73,5 +73,11 @@
   "algoclear.in": {
     "checkedAt": "2026-12-02T04:34:30Z",
     "note": "Nothing confirmed: algoclear.in, t.me/algoclear and youtube.com/@ProgreenUk could not be fetched (page access not granted in the unattended run); web searches found no Algoclear Telegram, Instagram or YouTube account or counts. @ProgreenUk (728) not shown to belong to Algoclear. App values kept."
+  },
+  "tradzy.com": {
+    "checkedAt": "2026-12-03T08:06:52Z",
+    "instagram_followers": "Not verified (wrong account removed: @vestiaireco is Vestiaire Collective, checked by Claude, 3 Dec)",
+    "youtube_subs": "Not verified (wrong channel removed: Vestiaire Collective, checked by Claude, 3 Dec)",
+    "note": "tradzy.com redirects to vestiairecollective.com, so the earlier count was Vestiaire Collective's, not Tradzy's. Tradzy's real algo product is tradzy.in; its own Instagram/YouTube couldn't be read in this session."
   }
 }
