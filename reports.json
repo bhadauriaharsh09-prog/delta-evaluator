@@ -692,6 +692,59 @@
           "Reviews mention technology but no specific crypto relevance."
         ]
       }
+    },
+    {
+      "_id": "tradzy.com",
+      "date": "2026-12-03",
+      "evaluatedAt": "2026-12-03T07:57:17.335Z",
+      "platform": "Tradzy",
+      "priority": "medium",
+      "score": 6,
+      "social": {
+        "dau_mau": [
+          "Not published"
+        ],
+        "instagram_followers": "2M followers (@vestiaireco, 3 Dec)",
+        "telegram_members": "No channel found (checked website, 3 web searches)",
+        "youtube_subs": "12K subscribers (Vestiaire Collective, 3 Dec)"
+      },
+      "source": "auto",
+      "tech": {
+        "delta_fit": [
+          "Direct API key integration enables order routing to Delta Exchange India.",
+          "Crypto‑focused bots match Delta's futures and options product set.",
+          "Backtesting and performance analytics complement Delta's Algo Builder.",
+          "Pricing is low‑cost, encouraging Delta users to adopt the platform."
+        ],
+        "features_tested": [
+          "Home page, pricing page, product feature pages on tradzy.net and tradzy.online.",
+          "Public documentation of API key connection to Delta Exchange India.",
+          "No private dashboard or account‑only features were accessed."
+        ],
+        "summary": [
+          "Provides a crypto futures and options console with grid and DCA bots.",
+          "Allows backtesting of strategies with historical data.",
+          "Integrates with Delta Exchange India via API keys for live trading.",
+          "Offers free tier with limited reads and paid Pro plan ($34.99/yr).",
+          "No signup/login was performed; only public pages were reviewed."
+        ],
+        "supports_algo": "yes"
+      },
+      "url": "https://tradzy.com/",
+      "viable": true,
+      "web": {
+        "google_rating": "Not found",
+        "notes": [
+          "Sources include tradzy.net, tradzy.online, and blog posts; no login required.",
+          "Some search results refer to similarly named companies (e.g., Vestiaire Collective) – ignored.",
+          "No official Google rating or aggregated review count found."
+        ],
+        "reviews_count": null,
+        "sentiment": [
+          "User testimonials highlight win‑rate improvements and workflow simplification.",
+          "Trustpilot and Reddit mentions are mixed but generally positive."
+        ]
+      }
     }
   ]
 }
