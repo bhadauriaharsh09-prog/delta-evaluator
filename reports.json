@@ -758,8 +758,8 @@
           "Not published"
         ],
         "instagram_followers": "332.2K followers (@zerodhaonline, 4 Dec)",
-        "telegram_members": "53,255 subscribers (t.me/zerodhain, 4 Dec)",
-        "youtube_subs": "4,250 subscribers (Zerodha, 4 Dec)"
+        "telegram_members": "53.9K subscribers (t.me/zerodhain, checked by Claude, 4 Dec)",
+        "youtube_subs": "772K subscribers (@zerodhaonline, checked by Claude, 4 Dec)"
       },
       "source": "auto",
       "tech": {
@@ -784,6 +784,8 @@
         "supports_algo": "yes"
       },
       "url": "https://zerodha.com/",
+      "verifiedAt": "2026-12-04T06:27:57Z",
+      "verifiedBy": "Claude",
       "viable": false,
       "web": {
         "google_rating": 4.5,
