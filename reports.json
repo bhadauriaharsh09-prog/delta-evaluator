@@ -745,6 +745,59 @@
           "User testimonials highlight improved win rates."
         ]
       }
+    },
+    {
+      "_id": "zerodha.com",
+      "date": "2026-12-04",
+      "evaluatedAt": "2026-12-04T05:49:01.133Z",
+      "platform": "Zerodha",
+      "priority": "low",
+      "score": 2,
+      "social": {
+        "dau_mau": [
+          "Not published"
+        ],
+        "instagram_followers": "332.2K followers (@zerodhaonline, 4 Dec)",
+        "telegram_members": "53,255 subscribers (t.me/zerodhain, 4 Dec)",
+        "youtube_subs": "4,250 subscribers (Zerodha, 4 Dec)"
+      },
+      "source": "auto",
+      "tech": {
+        "delta_fit": [
+          "No crypto derivatives offering, so no direct API routing to Delta Exchange India.",
+          "API is equity‑focused; would require substantial re‑engineering for crypto futures.",
+          "Large retail user base could be a future audience for crypto, but no current crypto product.",
+          "Potential data partnership limited to market data, not order execution."
+        ],
+        "features_tested": [
+          "Reviewed public pages: home, pricing, about, products, contact.",
+          "Examined API product page (Kite Connect) and pricing info.",
+          "Did not log in or access account‑only sections; no private dashboards tested."
+        ],
+        "summary": [
+          "Provides Kite trading platform for equities, futures, options, commodities, and currencies.",
+          "Offers Kite Connect API subscription (≈₹2,000/month) for programmatic trading.",
+          "No native crypto futures or options product; crypto exposure limited to Coin mutual fund app.",
+          "Pricing is flat per order (₹20 or 0.03%) for intraday/F&O trades.",
+          "Education resources (Varsity, TradingQ&A) and back‑office Console."
+        ],
+        "supports_algo": "yes"
+      },
+      "url": "https://zerodha.com/",
+      "viable": false,
+      "web": {
+        "google_rating": 4.5,
+        "notes": [
+          "Sources include Google Review summary, Trustpilot, and third‑party review sites.",
+          "No separate Google rating found for a crypto‑focused Zerodha entity; all data refer to the main brokerage."
+        ],
+        "reviews_count": null,
+        "sentiment": [
+          "Generally positive Google rating (4.5/5).",
+          "Trustpilot shows low rating (1.5/5) with complaints about platform restrictions.",
+          "Mixed sentiment on other sites (3.1/5 on PissedConsumer)."
+        ]
+      }
     }
   ]
 }
