@@ -83,5 +83,11 @@
   "xaulab.in": {
     "checkedAt": "2026-12-03T08:27:59Z",
     "note": "Nothing confirmed: WebFetch of t.me/XAULAB1 and youtube.com/@xaulabin was refused (permission not granted in unattended run); web searches for t.me/XAULAB1, @xaulabin YouTube and @xaulab Instagram returned no matching results. App values kept."
+  },
+  "zerodha.com": {
+    "checkedAt": "2026-12-04T06:27:57Z",
+    "telegram_members": "53.9K subscribers (t.me/zerodhain, checked by Claude, 4 Dec)",
+    "youtube_subs": "772K subscribers (@zerodhaonline, checked by Claude, 4 Dec)",
+    "note": "Instagram @zerodhaonline follower count couldn't be read (no search snippet showed it; WebFetch of instagram not available). YouTube count is from vidIQ stats page for @zerodhaonline (dated 7 Nov 2026) because youtube.com fetch was refused."
   }
 }
