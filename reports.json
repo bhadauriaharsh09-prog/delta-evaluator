@@ -12,7 +12,7 @@
         "dau_mau": [
           "Not published"
         ],
-        "instagram_followers": "185.4K followers (@delta.exchange, 30 Nov)",
+        "instagram_followers": "Count not verified (app's @delta.exchange is not linked from delta.exchange; the site links @deltaexchangein, whose count is not readable, checked by Claude, 7 Dec)",
         "telegram_members": "26,103 (t.me/DeltaExchangeIndia, official India group, read from the Telegram page, checked by Claude, 30 Nov)",
         "youtube_subs": "220K (@deltaexchange, verified channel, read from YouTube, checked by Claude, 30 Nov)"
       },
@@ -41,7 +41,7 @@
         "supports_algo": "yes"
       },
       "url": "https://delta.exchange/",
-      "verifiedAt": "2026-11-30T06:46:36Z",
+      "verifiedAt": "2026-12-07T16:45:27Z",
       "verifiedBy": "Claude",
       "viable": true,
       "web": {
@@ -228,7 +228,7 @@
         "dau_mau": [
           "Not published"
         ],
-        "instagram_followers": "209 followers (@apex.live.ofc, 7 Dec, unconfirmed same business)",
+        "instagram_followers": "No public channel found (@apex.live.ofc not linked from apexlive.in and not traceable to Apex Live, checked by Claude, 7 Dec)",
         "telegram_members": "No channel found (checked website, 3 web searches)",
         "youtube_subs": "No public channel found (app's @WuWei is an unrelated FPS gaming channel, checked by Claude, 7 Dec)"
       },
@@ -256,7 +256,7 @@
         "supports_algo": "yes"
       },
       "url": "https://apexlive.in/",
-      "verifiedAt": "2026-12-07T13:51:26Z",
+      "verifiedAt": "2026-12-07T16:45:27Z",
       "verifiedBy": "Claude",
       "viable": true,
       "web": {
@@ -441,7 +441,7 @@
         "dau_mau": [
           "Not published"
         ],
-        "instagram_followers": "52 followers (@trade_canify, 1 Dec, unconfirmed same business)",
+        "instagram_followers": "No public channel found (@trade_canify not linked from tradecanify.com, which links only LinkedIn, checked by Claude, 7 Dec)",
         "telegram_members": "No public channel (tradecanify.com links no Telegram; t.me/tradecanify shows no channel, checked by Claude, 1 Dec)",
         "youtube_subs": "Not confirmed (@TradeCanify exists but is not linked from tradecanify.com and its count could not be read; the 2.8M figure could not be verified, checked by Claude, 1 Dec)"
       },
@@ -470,7 +470,7 @@
         "supports_algo": "yes"
       },
       "url": "https://tradecanify.com/",
-      "verifiedAt": "2026-12-01T04:04:35Z",
+      "verifiedAt": "2026-12-07T16:45:27Z",
       "verifiedBy": "Claude",
       "viable": true,
       "web": {
@@ -500,7 +500,7 @@
         ],
         "instagram_followers": "No channel found (checked website, 3 web searches)",
         "telegram_members": "No channel found (checked website, 3 web searches)",
-        "youtube_subs": "728 subscribers (@ProgreenUk, 1 Dec, unconfirmed same business)"
+        "youtube_subs": "No public channel found (app's @ProgreenUk is a UK groundcare supplier, unrelated, checked by Claude, 7 Dec)"
       },
       "source": "auto",
       "tech": {
@@ -525,6 +525,8 @@
         "supports_algo": "yes"
       },
       "url": "https://algoclear.in/",
+      "verifiedAt": "2026-12-07T16:45:27Z",
+      "verifiedBy": "Claude",
       "viable": true,
       "web": {
         "google_rating": "Not found",
@@ -547,8 +549,8 @@
         "dau_mau": [
           "Not published"
         ],
-        "instagram_followers": "1,700 followers (@tradetron_in, 1 Dec)",
-        "telegram_members": "624 members (t.me/tradetron_official, 1 Dec)",
+        "instagram_followers": "Count not verified (app's @tradetron_in is not linked from tradetron.tech; the site links @tradetron.us, whose count is not readable, checked by Claude, 7 Dec)",
+        "telegram_members": "616 (t.me/tradetron_official, read from the Telegram page, checked by Claude, 30 Nov)",
         "youtube_subs": "36.6K subscribers (Tradetron, 1 Dec)"
       },
       "source": "auto",
@@ -572,6 +574,8 @@
         "supports_algo": "yes"
       },
       "url": "https://tradetron.tech/",
+      "verifiedAt": "2026-12-07T16:45:27Z",
+      "verifiedBy": "Claude",
       "viable": false,
       "web": {
         "google_rating": "Not found",
@@ -653,9 +657,9 @@
         "dau_mau": [
           "Not published"
         ],
-        "instagram_followers": "19.4K followers (@xaulab, 2 Dec)",
-        "telegram_members": "200,000 members (t.me/XAULAB1, 2 Dec)",
-        "youtube_subs": "157 subscribers (@xaulabin, 2 Dec)"
+        "instagram_followers": "No public channel found (@xaulab not linked from xaulab.in and not traceable to XauLab, checked by Claude, 7 Dec)",
+        "telegram_members": "No public channel found (t.me/XAULAB1 is a personal contact account, not a channel; not linked from xaulab.in, checked by Claude, 7 Dec)",
+        "youtube_subs": "Count not verified (@xaulabin is titled XauLab but its count is not readable, checked by Claude, 7 Dec)"
       },
       "source": "auto",
       "tech": {
@@ -681,6 +685,8 @@
         "supports_algo": "partial"
       },
       "url": "https://xaulab.in/",
+      "verifiedAt": "2026-12-07T16:45:27Z",
+      "verifiedBy": "Claude",
       "viable": false,
       "web": {
         "google_rating": null,
@@ -707,9 +713,9 @@
         "dau_mau": [
           "Not published"
         ],
-        "instagram_followers": "743 followers (@tradzy.in, 3 Dec)",
-        "telegram_members": "111,736 subscribers (t.me/theforexbulls, 3 Dec, unconfirmed same business)",
-        "youtube_subs": "550 subscribers (Tradzy, 3 Dec)"
+        "instagram_followers": "No public channel found (tradzy.in links no social accounts; @tradzy.in not traceable to Tradzy, checked by Claude, 7 Dec)",
+        "telegram_members": "No public channel (Telegram is used only for bot alerts, checked by Claude on Google, 30 Nov)",
+        "youtube_subs": "No public channel found (tradzy.in links no YouTube; \"Tradzy\" channel not traceable to the platform, checked by Claude, 7 Dec)"
       },
       "source": "auto",
       "tech": {
@@ -735,6 +741,8 @@
         "supports_algo": "yes"
       },
       "url": "https://tradzy.in/",
+      "verifiedAt": "2026-12-07T16:45:27Z",
+      "verifiedBy": "Claude",
       "viable": true,
       "web": {
         "google_rating": "Not found",
