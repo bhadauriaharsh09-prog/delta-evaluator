@@ -219,8 +219,8 @@
     },
     {
       "_id": "apexlive.in",
-      "date": "2026-11-30",
-      "evaluatedAt": "2026-11-30T07:04:53.601Z",
+      "date": "2026-12-07",
+      "evaluatedAt": "2026-12-07T13:06:47.452Z",
       "platform": "Apex Live",
       "priority": "high",
       "score": 7,
@@ -228,28 +228,29 @@
         "dau_mau": [
           "Not published"
         ],
-        "instagram_followers": "13 followers (@apex.live.ofc, 30 Nov, unconfirmed same business)",
+        "instagram_followers": "209 followers (@apex.live.ofc, 7 Dec, unconfirmed same business)",
         "telegram_members": "No channel found (checked website, 3 web searches)",
-        "youtube_subs": "66 subscribers (@Apexlive0, 30 Nov, unconfirmed same business)"
+        "youtube_subs": "135K subscribers (@WuWei, 7 Dec, unconfirmed same business)"
       },
       "source": "auto",
       "tech": {
         "delta_fit": [
           "Built exclusively for Delta Exchange India.",
-          "Integrates directly with Delta account via API for balance and order routing.",
-          "Offers forward‑testing on live Delta market data.",
-          "Provides margin and risk tools aligned with Delta's futures/options contracts."
+          "Uses Delta APIs for order routing and balance sync.",
+          "Offers forward‑testing on live Delta market signals.",
+          "Provides a margin calculator that matches Delta contract specs."
         ],
         "features_tested": [
-          "Reviewed public homepage, hero section, pricing, features list, and dashboard screenshots.",
-          "Checked About, Support, Privacy pages.",
-          "Did not log in; no private or account‑specific pages were accessed."
+          "Home page hero section and live ticker.",
+          "Dashboard overview, strategies list, journal, margin calculator.",
+          "Pricing page and About/Support pages.",
+          "No signup or login was performed; private app pages were not accessed."
         ],
         "summary": [
-          "Deploys backtested crypto strategies on Delta Exchange India.",
-          "Forward‑testing mode runs live signals with zero capital risk.",
-          "Auto‑syncs trades to a real‑time journal.",
-          "Real‑time wallet monitor and margin calculator for BTC, ETH, options.",
+          "Deploy backtested crypto strategies on Delta Exchange India.",
+          "Forward‑test with live market data but zero capital at risk.",
+          "Auto‑sync trading journal logs every trade in real time.",
+          "Real‑time wallet monitor and margin calculator for BTC, ETH and options.",
           "Risk controls include isolated margin, stop‑losses and duplicate‑position checks."
         ],
         "supports_algo": "yes"
@@ -260,12 +261,12 @@
         "google_rating": "Not found",
         "notes": [
           "All information sourced from the Apex Live website and public search snippets.",
-          "Multiple unrelated Apex‑named entities (Apex Trader Funding, Apex Live UK) appear in results; they are not this platform."
+          "Other companies with similar names (apexlive.co.uk, apexlive.tv) were found; they are unrelated."
         ],
         "reviews_count": null,
         "sentiment": [
-          "No public review data located for Apex Live.",
-          "Search results mixed with unrelated Apex Trader Funding and UK event company."
+          "No public review data located.",
+          "Search results returned unrelated Trustpilot/Google references."
         ]
       }
     },
