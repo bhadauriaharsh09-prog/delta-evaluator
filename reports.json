@@ -230,7 +230,7 @@
         ],
         "instagram_followers": "209 followers (@apex.live.ofc, 7 Dec, unconfirmed same business)",
         "telegram_members": "No channel found (checked website, 3 web searches)",
-        "youtube_subs": "135K subscribers (@WuWei, 7 Dec, unconfirmed same business)"
+        "youtube_subs": "No public channel found (app's @WuWei is an unrelated FPS gaming channel, checked by Claude, 7 Dec)"
       },
       "source": "auto",
       "tech": {
@@ -256,6 +256,8 @@
         "supports_algo": "yes"
       },
       "url": "https://apexlive.in/",
+      "verifiedAt": "2026-12-07T13:51:26Z",
+      "verifiedBy": "Claude",
       "viable": true,
       "web": {
         "google_rating": "Not found",
