@@ -57,8 +57,9 @@
     "note": "Instagram @traderizzz confirmed official via website link, count not readable; no Telegram/YouTube links on site"
   },
   "apexlive.in": {
-    "checkedAt": "2026-11-30T10:48:04Z",
-    "note": "Website returned no body to confirm socials; counts not readable; no browser available this run"
+    "checkedAt": "2026-12-07T13:51:26Z",
+    "youtube_subs": "No public channel found (app's @WuWei is an unrelated FPS gaming channel, checked by Claude, 7 Dec)",
+    "note": "Rechecked on request. apexlive.in is a JS-only 'Algo Deploy Console' page with no readable social links. No official Telegram/Instagram/YouTube found via search; @apex.live.ofc Instagram not visible in any search result; 'Apex Algos' YouTube/site is a different brand. Telegram and Instagram left to the app's values."
   },
   "algoverve.com": {
     "checkedAt": "2026-11-30T10:48:04Z",
