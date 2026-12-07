@@ -10,12 +10,14 @@
     "telegram_members": "109,450 (t.me/thetagainers, founder's channel that promotes AlgoRooms; no separate brand channel found, checked by Claude, 30 Nov)"
   },
   "tradzy.in": {
-    "checkedAt": "2026-11-29T19:25:00Z",
-    "telegram_members": "No public channel (Telegram is used only for bot alerts, checked by Claude on Google, 30 Nov)"
+    "checkedAt": "2026-12-07T16:45:27Z",
+    "telegram_members": "No public channel (Telegram is used only for bot alerts, checked by Claude on Google, 30 Nov)",
+    "instagram_followers": "No public channel found (tradzy.in links no social accounts; @tradzy.in not traceable to Tradzy, checked by Claude, 7 Dec)",
+    "youtube_subs": "No public channel found (tradzy.in links no YouTube; \"Tradzy\" channel not traceable to the platform, checked by Claude, 7 Dec)"
   },
   "tradetron.tech": {
-    "checkedAt": "2026-11-29T19:40:00Z",
-    "instagram_followers": "1.7K (@tradetron_in, official account, checked by Claude on Google, 30 Nov)",
+    "checkedAt": "2026-12-07T16:45:27Z",
+    "instagram_followers": "Count not verified (app's @tradetron_in is not linked from tradetron.tech; the site links @tradetron.us, whose count is not readable, checked by Claude, 7 Dec)",
     "telegram_members": "616 (t.me/tradetron_official, read from the Telegram page, checked by Claude, 30 Nov)"
   },
   "streak.tech": {
@@ -30,9 +32,10 @@
     "note": "YouTube @CoinDCX confirmed as official (linked from coindcx.com) but subscriber count could not be read; Instagram search snippets showed no fresh count, earlier check kept"
   },
   "delta.exchange": {
-    "checkedAt": "2026-11-30T06:46:36Z",
+    "checkedAt": "2026-12-07T16:45:27Z",
     "telegram_members": "26,103 (t.me/DeltaExchangeIndia, official India group, read from the Telegram page, checked by Claude, 30 Nov)",
-    "youtube_subs": "220K (@deltaexchange, verified channel, read from YouTube, checked by Claude, 30 Nov)"
+    "youtube_subs": "220K (@deltaexchange, verified channel, read from YouTube, checked by Claude, 30 Nov)",
+    "instagram_followers": "Count not verified (app's @delta.exchange is not linked from delta.exchange; the site links @deltaexchangein, whose count is not readable, checked by Claude, 7 Dec)"
   },
   "coinswitch.co": {
     "checkedAt": "2026-11-30T10:48:04Z",
@@ -57,23 +60,26 @@
     "note": "Instagram @traderizzz confirmed official via website link, count not readable; no Telegram/YouTube links on site"
   },
   "apexlive.in": {
-    "checkedAt": "2026-12-07T13:51:26Z",
+    "checkedAt": "2026-12-07T16:45:27Z",
     "youtube_subs": "No public channel found (app's @WuWei is an unrelated FPS gaming channel, checked by Claude, 7 Dec)",
-    "note": "Rechecked on request. apexlive.in is a JS-only 'Algo Deploy Console' page with no readable social links. No official Telegram/Instagram/YouTube found via search; @apex.live.ofc Instagram not visible in any search result; 'Apex Algos' YouTube/site is a different brand. Telegram and Instagram left to the app's values."
+    "note": "Rechecked on request. apexlive.in is a JS-only 'Algo Deploy Console' page with no readable social links. No official Telegram/Instagram/YouTube found via search; @apex.live.ofc Instagram not visible in any search result; 'Apex Algos' YouTube/site is a different brand. Telegram and Instagram left to the app's values.",
+    "instagram_followers": "No public channel found (@apex.live.ofc not linked from apexlive.in and not traceable to Apex Live, checked by Claude, 7 Dec)"
   },
   "algoverve.com": {
     "checkedAt": "2026-11-30T10:48:04Z",
     "note": "Instagram @algo_verve and YouTube @Algo_verve confirmed official via website links, counts not readable; no Telegram link on site"
   },
   "tradecanify.com": {
-    "checkedAt": "2026-12-01T04:04:35Z",
+    "checkedAt": "2026-12-07T16:45:27Z",
     "telegram_members": "No public channel (tradecanify.com links no Telegram; t.me/tradecanify shows no channel, checked by Claude, 1 Dec)",
     "youtube_subs": "Not confirmed (@TradeCanify exists but is not linked from tradecanify.com and its count could not be read; the 2.8M figure could not be verified, checked by Claude, 1 Dec)",
-    "note": "tradecanify.com links only LinkedIn. Instagram @trade_canify (52) not linked from site and no search snippet confirmed it; app value kept"
+    "note": "tradecanify.com links only LinkedIn. Instagram @trade_canify (52) not linked from site and no search snippet confirmed it; app value kept",
+    "instagram_followers": "No public channel found (@trade_canify not linked from tradecanify.com, which links only LinkedIn, checked by Claude, 7 Dec)"
   },
   "algoclear.in": {
-    "checkedAt": "2026-12-02T04:34:30Z",
-    "note": "Nothing confirmed: algoclear.in, t.me/algoclear and youtube.com/@ProgreenUk could not be fetched (page access not granted in the unattended run); web searches found no Algoclear Telegram, Instagram or YouTube account or counts. @ProgreenUk (728) not shown to belong to Algoclear. App values kept."
+    "checkedAt": "2026-12-07T16:45:27Z",
+    "note": "Nothing confirmed: algoclear.in, t.me/algoclear and youtube.com/@ProgreenUk could not be fetched (page access not granted in the unattended run); web searches found no Algoclear Telegram, Instagram or YouTube account or counts. @ProgreenUk (728) not shown to belong to Algoclear. App values kept.",
+    "youtube_subs": "No public channel found (app's @ProgreenUk is a UK groundcare supplier, unrelated, checked by Claude, 7 Dec)"
   },
   "tradzy.com": {
     "checkedAt": "2026-12-03T08:06:52Z",
@@ -82,8 +88,11 @@
     "note": "tradzy.com redirects to vestiairecollective.com, so the earlier count was Vestiaire Collective's, not Tradzy's. Tradzy's real algo product is tradzy.in; its own Instagram/YouTube couldn't be read in this session."
   },
   "xaulab.in": {
-    "checkedAt": "2026-12-03T08:27:59Z",
-    "note": "Nothing confirmed: WebFetch of t.me/XAULAB1 and youtube.com/@xaulabin was refused (permission not granted in unattended run); web searches for t.me/XAULAB1, @xaulabin YouTube and @xaulab Instagram returned no matching results. App values kept."
+    "checkedAt": "2026-12-07T16:45:27Z",
+    "note": "Nothing confirmed: WebFetch of t.me/XAULAB1 and youtube.com/@xaulabin was refused (permission not granted in unattended run); web searches for t.me/XAULAB1, @xaulabin YouTube and @xaulab Instagram returned no matching results. App values kept.",
+    "telegram_members": "No public channel found (t.me/XAULAB1 is a personal contact account, not a channel; not linked from xaulab.in, checked by Claude, 7 Dec)",
+    "instagram_followers": "No public channel found (@xaulab not linked from xaulab.in and not traceable to XauLab, checked by Claude, 7 Dec)",
+    "youtube_subs": "Count not verified (@xaulabin is titled XauLab but its count is not readable, checked by Claude, 7 Dec)"
   },
   "zerodha.com": {
     "checkedAt": "2026-12-04T06:27:57Z",
