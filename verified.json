@@ -106,5 +106,12 @@
     "youtube_subs": "No public channel found (app's @greenalgo not shown to belong to GreenAlgo; none found in search, checked by Claude, 9 Dec)",
     "instagram_followers": "No public channel found (app's @greenea_15 not shown to belong to GreenAlgo; none found in search, checked by Claude, 9 Dec)",
     "note": "WebFetch of greenalgo.in, t.me/metabot7 and youtube.com/@greenalgo was refused (permission not granted in unattended run), so the site's footer links couldn't be read. Searches for the handles and the platform name returned nothing tied to GreenAlgo. If the site does link these handles, this entry could be re-checked manually."
+  },
+  "deltabot.algoflows.in": {
+    "checkedAt": "2026-12-09T12:32:36Z",
+    "telegram_members": "No public channel found (app's t.me/+JB1GR9pkkkUzNzFl is a private invite link not shown to belong to DeltaBot; none found in search, checked by Claude, 9 Dec)",
+    "youtube_subs": "No public channel found (app's 'Shubh Algo' channel not shown to belong to DeltaBot; none found in search, checked by Claude, 9 Dec)",
+    "instagram_followers": "No public channel found (app's @precision.pmd is an unconfirmed, unrelated-looking account; none found in search, checked by Claude, 9 Dec)",
+    "note": "WebFetch of deltabot.algoflows.in and the Telegram invite link was refused (permission not granted in unattended run), so the site's social links couldn't be read. Searches for DeltaBot/algoflows, 'Shubh Algo' and @precision.pmd found nothing tied to this platform. If the site does link these channels, this entry could be re-checked manually."
   }
 }
