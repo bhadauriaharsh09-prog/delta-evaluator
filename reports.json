@@ -826,9 +826,9 @@
         "dau_mau": [
           "Not published"
         ],
-        "instagram_followers": "Profile found (@greenea_15), count not visible",
-        "telegram_members": "40 subscribers (t.me/metabot7, 9 Dec)",
-        "youtube_subs": "Profile found (@greenalgo), count not visible"
+        "instagram_followers": "No public channel found (app's @greenea_15 not shown to belong to GreenAlgo; none found in search, checked by Claude, 9 Dec)",
+        "telegram_members": "No public channel found (app's t.me/metabot7 not shown to belong to GreenAlgo; none linked from site or found in search, checked by Claude, 9 Dec)",
+        "youtube_subs": "No public channel found (app's @greenalgo not shown to belong to GreenAlgo; none found in search, checked by Claude, 9 Dec)"
       },
       "source": "auto",
       "tech": {
@@ -855,6 +855,8 @@
         "supports_algo": "yes"
       },
       "url": "https://www.greenalgo.in/",
+      "verifiedAt": "2026-12-09T10:27:42Z",
+      "verifiedBy": "Claude",
       "viable": true,
       "web": {
         "google_rating": "Not found",
@@ -862,6 +864,56 @@
           "All information sourced from GreenAlgo website pages.",
           "Search results include similarly named companies (GemAlgo, Greenly) – not related.",
           "No independent review data found for GreenAlgo."
+        ],
+        "reviews_count": null,
+        "sentiment": []
+      }
+    },
+    {
+      "_id": "deltabot.algoflows.in",
+      "date": "2026-12-09",
+      "evaluatedAt": "2026-12-09T11:44:17.176Z",
+      "platform": "DeltaBot",
+      "priority": "high",
+      "score": 7,
+      "social": {
+        "dau_mau": [
+          "Not published"
+        ],
+        "instagram_followers": "207 followers (@precision.pmd, 9 Dec, unconfirmed same business)",
+        "telegram_members": "21 members (t.me/+JB1GR9pkkkUzNzFl, 9 Dec)",
+        "youtube_subs": "7 subscribers (Shubh Algo, 9 Dec)"
+      },
+      "source": "auto",
+      "tech": {
+        "delta_fit": [
+          "Direct integration with Delta Exchange India API keys.",
+          "Focus on BTC/ETH options aligns with Delta's core products.",
+          "Paper trading allows users to test before live deployment.",
+          "Potential to drive volume on Delta's futures and options market."
+        ],
+        "features_tested": [
+          "Reviewed the homepage, strategy list, and connection guide pages.",
+          "Checked the 'Getting Started' and 'Live Market' sections.",
+          "Did not perform signup or login; no private dashboards accessed."
+        ],
+        "summary": [
+          "Automates BTC and ETH options strategies on Delta Exchange India.",
+          "Users connect their Delta account via API key and secret.",
+          "Offers paper trading for free and live trading with an active plan.",
+          "Strategies can be built, run, and monitored 24×7 from the web UI.",
+          "No-code setup: four-step onboarding, no coding required."
+        ],
+        "supports_algo": "yes"
+      },
+      "url": "https://deltabot.algoflows.in/",
+      "viable": true,
+      "web": {
+        "google_rating": "Not found",
+        "notes": [
+          "Information sourced from the public site https://deltabot.algoflows.in/.",
+          "Search results include unrelated products named 'DeltaBot' (e.g., Discord bot, robotics kit).",
+          "No Google reviews or rating data available."
         ],
         "reviews_count": null,
         "sentiment": []
