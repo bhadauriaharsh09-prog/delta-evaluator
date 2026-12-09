@@ -99,5 +99,12 @@
     "telegram_members": "53.9K subscribers (t.me/zerodhain, checked by Claude, 4 Dec)",
     "youtube_subs": "772K subscribers (@zerodhaonline, checked by Claude, 4 Dec)",
     "note": "Instagram @zerodhaonline follower count couldn't be read (no search snippet showed it; WebFetch of instagram not available). YouTube count is from vidIQ stats page for @zerodhaonline (dated 7 Nov 2026) because youtube.com fetch was refused."
+  },
+  "greenalgo.in": {
+    "checkedAt": "2026-12-09T10:27:42Z",
+    "telegram_members": "No public channel found (app's t.me/metabot7 not shown to belong to GreenAlgo; none linked from site or found in search, checked by Claude, 9 Dec)",
+    "youtube_subs": "No public channel found (app's @greenalgo not shown to belong to GreenAlgo; none found in search, checked by Claude, 9 Dec)",
+    "instagram_followers": "No public channel found (app's @greenea_15 not shown to belong to GreenAlgo; none found in search, checked by Claude, 9 Dec)",
+    "note": "WebFetch of greenalgo.in, t.me/metabot7 and youtube.com/@greenalgo was refused (permission not granted in unattended run), so the site's footer links couldn't be read. Searches for the handles and the platform name returned nothing tied to GreenAlgo. If the site does link these handles, this entry could be re-checked manually."
   }
 }
