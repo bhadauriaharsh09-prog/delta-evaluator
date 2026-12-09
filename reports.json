@@ -880,9 +880,9 @@
         "dau_mau": [
           "Not published"
         ],
-        "instagram_followers": "207 followers (@precision.pmd, 9 Dec, unconfirmed same business)",
-        "telegram_members": "21 members (t.me/+JB1GR9pkkkUzNzFl, 9 Dec)",
-        "youtube_subs": "7 subscribers (Shubh Algo, 9 Dec)"
+        "instagram_followers": "No public channel found (app's @precision.pmd is an unconfirmed, unrelated-looking account; none found in search, checked by Claude, 9 Dec)",
+        "telegram_members": "No public channel found (app's t.me/+JB1GR9pkkkUzNzFl is a private invite link not shown to belong to DeltaBot; none found in search, checked by Claude, 9 Dec)",
+        "youtube_subs": "No public channel found (app's 'Shubh Algo' channel not shown to belong to DeltaBot; none found in search, checked by Claude, 9 Dec)"
       },
       "source": "auto",
       "tech": {
@@ -907,6 +907,8 @@
         "supports_algo": "yes"
       },
       "url": "https://deltabot.algoflows.in/",
+      "verifiedAt": "2026-12-09T12:32:36Z",
+      "verifiedBy": "Claude",
       "viable": true,
       "web": {
         "google_rating": "Not found",
