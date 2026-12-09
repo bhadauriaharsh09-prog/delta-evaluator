@@ -489,8 +489,8 @@
     },
     {
       "_id": "algoclear.in",
-      "date": "2026-12-01",
-      "evaluatedAt": "2026-12-01T11:20:09.152Z",
+      "date": "2026-12-09",
+      "evaluatedAt": "2026-12-09T09:34:52.502Z",
       "platform": "Algoclear",
       "priority": "high",
       "score": 7,
@@ -498,44 +498,47 @@
         "dau_mau": [
           "Not published"
         ],
-        "instagram_followers": "No channel found (checked website, 3 web searches)",
+        "instagram_followers": "10K followers (@algoclearltd, 9 Dec, unconfirmed same business)",
         "telegram_members": "No channel found (checked website, 3 web searches)",
-        "youtube_subs": "No public channel found (app's @ProgreenUk is a UK groundcare supplier, unrelated, checked by Claude, 7 Dec)"
+        "youtube_subs": "1,770 subscribers (@RedCleanExteriorCleaning, 9 Dec, unconfirmed same business)"
       },
       "source": "auto",
       "tech": {
         "delta_fit": [
-          "Made specifically for Delta Exchange India.",
-          "Uses Delta trade‑only API key that cannot withdraw funds.",
-          "Offers 10% fee discount on Delta via referral code.",
-          "Focuses on the same instruments (BTC, ETH, Gold options)."
+          "Explicitly marketed as built for Delta Exchange India.",
+          "Uses Delta trade‑only API keys, no withdrawal capability.",
+          "Focus on the same asset set (BTC, ETH, Gold) offered by Delta.",
+          "Potential for direct order‑flow routing to Delta's matching engine."
         ],
         "features_tested": [
-          "Home page (algoclear.in) – product description and workflow.",
-          "Pricing page – subscription details and fees.",
-          "Learn article on Delta option fees – example of content.",
-          "No signup or login was performed; private dashboard not reviewed."
+          "Home page description and workflow overview.",
+          "Pricing page details and payment model.",
+          "Features page (trailing stop‑loss) for automation capabilities.",
+          "Passive‑income page showing cost tables."
         ],
         "summary": [
           "Build BTC, ETH and Gold options strategies without code.",
-          "Engine enters, exits and adjusts trades 24/7 via trade‑only API key.",
-          "One subscription plan includes all features and Algo Store.",
-          "Charges are subscription only; exchange fees are paid to Delta."
+          "Engine executes, adjusts and exits trades via a trade‑only API key.",
+          "Free to explore; paid one‑time plan unlocks full Pro engine.",
+          "Live pricing, fees and results shown net of Delta costs.",
+          "No card required; funds remain in the user's Delta account."
         ],
         "supports_algo": "yes"
       },
       "url": "https://algoclear.in/",
-      "verifiedAt": "2026-12-07T16:45:27Z",
-      "verifiedBy": "Claude",
       "viable": true,
       "web": {
         "google_rating": "Not found",
         "notes": [
-          "Search results also returned cleaning product companies named AlgoClear; ignored as unrelated.",
-          "No Google rating or public review count found for the crypto platform."
+          "All information sourced from Algoclear website pages.",
+          "Trustpilot links refer to Google reviews, not Algoclear.",
+          "Reddit and other search results show similarly named cleaning products; not related."
         ],
         "reviews_count": null,
-        "sentiment": []
+        "sentiment": [
+          "No independent review sites identified.",
+          "Search results dominated by unrelated cleaning‑product mentions."
+        ]
       }
     },
     {
@@ -810,6 +813,58 @@
           "Trustpilot shows low rating (1.5/5) with complaints about platform restrictions.",
           "Mixed sentiment on other sites (3.1/5 on PissedConsumer)."
         ]
+      }
+    },
+    {
+      "_id": "greenalgo.in",
+      "date": "2026-12-09",
+      "evaluatedAt": "2026-12-09T09:39:10.567Z",
+      "platform": "GreenAlgo",
+      "priority": "medium",
+      "score": 7,
+      "social": {
+        "dau_mau": [
+          "Not published"
+        ],
+        "instagram_followers": "Profile found (@greenea_15), count not visible",
+        "telegram_members": "40 subscribers (t.me/metabot7, 9 Dec)",
+        "youtube_subs": "Profile found (@greenalgo), count not visible"
+      },
+      "source": "auto",
+      "tech": {
+        "delta_fit": [
+          "Direct TradingView → Delta Exchange India bridge matches Delta's webhook bot.",
+          "Custom development can integrate Delta's API for bespoke strategies.",
+          "VPS offering supports continuous execution of Delta futures/options.",
+          "Provides Indian market expertise (stock/options projects) complementary to Delta."
+        ],
+        "features_tested": [
+          "Home page overview of services.",
+          "About page describing ecosystem and engineering focus.",
+          "Pricing page listing EA licenses and VPS costs.",
+          "Contact page with WhatsApp support and inquiry form.",
+          "No sign‑up or login flow was tested (public pages only)."
+        ],
+        "summary": [
+          "Provides TradingView alert bridges to MT5/MT4 and Delta Exchange India.",
+          "Offers ready‑made Expert Advisors (HASTER, H4 Reversal, Alpha Core) with lifetime licenses.",
+          "Custom MQL4/MQL5 and Python algorithm development services.",
+          "Low‑latency Windows VPS hosting for running EAs 24/7.",
+          "Pricing listed per product (EA licenses, VPS, custom dev)."
+        ],
+        "supports_algo": "yes"
+      },
+      "url": "https://www.greenalgo.in/",
+      "viable": true,
+      "web": {
+        "google_rating": "Not found",
+        "notes": [
+          "All information sourced from GreenAlgo website pages.",
+          "Search results include similarly named companies (GemAlgo, Greenly) – not related.",
+          "No independent review data found for GreenAlgo."
+        ],
+        "reviews_count": null,
+        "sentiment": []
       }
     }
   ]
