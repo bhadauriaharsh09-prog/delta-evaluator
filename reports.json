@@ -595,8 +595,8 @@
     },
     {
       "_id": "tredye.com",
-      "date": "2026-12-01",
-      "evaluatedAt": "2026-12-01T11:30:01.793Z",
+      "date": "2026-12-10",
+      "evaluatedAt": "2026-12-10T06:38:31.608Z",
       "platform": "Tredye",
       "priority": "medium",
       "score": 5,
@@ -604,31 +604,33 @@
         "dau_mau": [
           "Not published"
         ],
-        "instagram_followers": "48.4K followers (@_abcd_ai, 1 Dec)",
-        "telegram_members": "5,939 subscribers (t.me/ABCD_AI_community, 1 Dec)",
-        "youtube_subs": "2,170 subscribers (@ai-basedcreationdiscovery, 1 Dec)"
+        "instagram_followers": "49.6K followers (@_abcd_ai, 10 Dec)",
+        "telegram_members": "6,439 subscribers (t.me/ABCD_AI_community, 10 Dec)",
+        "youtube_subs": "2,320 subscribers (@ai-basedcreationdiscovery, 10 Dec)"
       },
       "source": "auto",
       "tech": {
         "delta_fit": [
-          "Provides crypto F&O style analytics that match Delta's futures and options products.",
-          "Audience of Indian traders interested in crypto derivatives aligns with Delta's target market.",
-          "Potential data partnership for live market insights.",
-          "No direct execution layer, so integration would be limited to data sharing."
+          "Audience of Indian crypto & F&O traders aligns with Delta India.",
+          "Data feeds could complement Delta's market data offerings.",
+          "No execution layer, so only a data/education partnership possible.",
+          "Open APIs not offered; integration would require custom data feed."
         ],
         "features_tested": [
-          "Home page dashboard overview.",
-          "About page for company info.",
-          "Contact page for support details.",
-          "Broker connection description page.",
-          "Public data feed descriptions."
+          "Home page (live dashboards).",
+          "About page (team and purpose).",
+          "Contact page (email and community links).",
+          "Tools page (list of free F&O tools).",
+          "Markets page (NSE pulse and crypto dashboards).",
+          "Disclaimer and Terms pages.",
+          "No login or account creation was tested."
         ],
         "summary": [
-          "Free educational market analytics dashboards for crypto, gold and Indian F&O.",
-          "Displays live public exchange data: order flow, liquidations, order book, funding rates.",
-          "Connects to broker APIs (Upstox, Angel One, FYERS, Dhan, Kite) for NSE data only.",
-          "No trade execution; purely informational and educational.",
-          "Funded by ads and community content; no subscription fees."
+          "Free educational analytics site for crypto & gold F&O.",
+          "Displays live public trade streams, order books, liquidations.",
+          "Provides dashboards for market pulse, options, OI flow, screeners.",
+          "No order placement, no backtesting, no bot execution.",
+          "Revenue via donations (Buy Me a Coffee)."
         ],
         "supports_algo": "partial"
       },
@@ -637,15 +639,14 @@
       "web": {
         "google_rating": "Not found",
         "notes": [
-          "Information sourced from website pages and social media snippets.",
-          "Scamadviser listing checked but no rating provided.",
-          "No other companies with the same name found in notes."
+          "Sources: Trustpilot, Scamadviser, site pages.",
+          "Search results include similarly named companies (Tredy Fashion, Treyd) – not related."
         ],
         "reviews_count": null,
         "sentiment": [
-          "Site is described as free and educational.",
-          "Disclaims not being a SEBI‑registered adviser.",
-          "Community feedback appears positive on social posts."
+          "Trustpilot rating low (3.9/5) with mixed comments.",
+          "Scamadviser notes low traffic and some registrar concerns.",
+          "Overall perception is cautious due to limited visitor base."
         ]
       }
     },
