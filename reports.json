@@ -921,6 +921,61 @@
         "reviews_count": null,
         "sentiment": []
       }
+    },
+    {
+      "_id": "algopulse.in",
+      "date": "2026-12-11",
+      "evaluatedAt": "2026-12-11T09:02:26.774Z",
+      "platform": "AlgoPulse",
+      "priority": "medium",
+      "score": 6,
+      "social": {
+        "dau_mau": [
+          "Not published"
+        ],
+        "instagram_followers": "159 followers (@algopulse.in, 11 Dec)",
+        "telegram_members": "1 subscribers (t.me/AlgoPulseFXChannel, 11 Dec, unconfirmed same business)",
+        "youtube_subs": "13 subscribers (@algopulsetrade, 11 Dec)"
+      },
+      "source": "auto",
+      "tech": {
+        "delta_fit": [
+          "Delta Exchange India is listed as a supported exchange for API key connection.",
+          "No‑code workflow matches Delta's goal of lowering entry barriers for algo traders.",
+          "Free model can drive volume to Delta without revenue sharing complexities.",
+          "24/7 automated execution aligns with Delta's futures and options products."
+        ],
+        "features_tested": [
+          "Home page (https://algopulse.in/)",
+          "How‑it‑works flow description",
+          "Pricing page (https://algopulse.in/pricing)",
+          "About page (https://algopulse.in/about)",
+          "Contact page (https://algopulse.in/contact)",
+          "Exchange support pages"
+        ],
+        "summary": [
+          "Free no‑code crypto algo platform for Indian traders.",
+          "Connect trade‑only API keys from Delta India and other Indian exchanges.",
+          "Pick from pre‑built strategies with 3‑year backtests and run them 24/7 on AlgoPulse servers.",
+          "Live trade execution, alerts, and full trade logs without subscription fees.",
+          "Pricing is $0; users only pay exchange fees."
+        ],
+        "supports_algo": "yes"
+      },
+      "url": "https://algopulse.in/",
+      "viable": true,
+      "web": {
+        "google_rating": "Not found",
+        "notes": [
+          "Trustpilot links refer to unrelated companies (Agorapulse, mypulse.io).",
+          "No independent third‑party reviews for AlgoPulse were located."
+        ],
+        "reviews_count": null,
+        "sentiment": [
+          "Instagram post highlights 73.2% win rate and 1.84 Sharpe, positive tone.",
+          "No negative reviews found in the provided snippets."
+        ]
+      }
     }
   ]
 }
