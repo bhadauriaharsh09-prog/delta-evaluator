@@ -113,5 +113,12 @@
     "youtube_subs": "No public channel found (app's 'Shubh Algo' channel not shown to belong to DeltaBot; none found in search, checked by Claude, 9 Dec)",
     "instagram_followers": "No public channel found (app's @precision.pmd is an unconfirmed, unrelated-looking account; none found in search, checked by Claude, 9 Dec)",
     "note": "WebFetch of deltabot.algoflows.in and the Telegram invite link was refused (permission not granted in unattended run), so the site's social links couldn't be read. Searches for DeltaBot/algoflows, 'Shubh Algo' and @precision.pmd found nothing tied to this platform. If the site does link these channels, this entry could be re-checked manually."
+  },
+  "algopulse.in": {
+    "checkedAt": "2026-12-11T10:33:00Z",
+    "telegram_members": "No public channel found (app's t.me/AlgoPulseFXChannel isn't linked from algopulse.in and couldn't be tied to this platform; none found in search, checked by Claude, 11 Dec)",
+    "youtube_subs": "No public channel found (app's @algopulsetrade isn't linked from algopulse.in and couldn't be tied to this platform; none found in search, checked by Claude, 11 Dec)",
+    "instagram_followers": "Count not verified (@algopulse.in is the official account linked in the site footer, count not readable, checked by Claude, 11 Dec)",
+    "note": "algopulse.in footer links only Instagram @algopulse.in. Telegram and YouTube pages couldn't be fetched (permission not granted in unattended run) and searches showed nothing for those handles, so they couldn't pass the golden rule. Instagram page fetch refused and searches showed no follower count for @algopulse.in."
   }
 }
