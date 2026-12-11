@@ -933,9 +933,9 @@
         "dau_mau": [
           "Not published"
         ],
-        "instagram_followers": "159 followers (@algopulse.in, 11 Dec)",
-        "telegram_members": "1 subscribers (t.me/AlgoPulseFXChannel, 11 Dec, unconfirmed same business)",
-        "youtube_subs": "13 subscribers (@algopulsetrade, 11 Dec)"
+        "instagram_followers": "Count not verified (@algopulse.in is the official account linked in the site footer, count not readable, checked by Claude, 11 Dec)",
+        "telegram_members": "No public channel found (app's t.me/AlgoPulseFXChannel isn't linked from algopulse.in and couldn't be tied to this platform; none found in search, checked by Claude, 11 Dec)",
+        "youtube_subs": "No public channel found (app's @algopulsetrade isn't linked from algopulse.in and couldn't be tied to this platform; none found in search, checked by Claude, 11 Dec)"
       },
       "source": "auto",
       "tech": {
@@ -963,6 +963,8 @@
         "supports_algo": "yes"
       },
       "url": "https://algopulse.in/",
+      "verifiedAt": "2026-12-11T10:33:00Z",
+      "verifiedBy": "Claude",
       "viable": true,
       "web": {
         "google_rating": "Not found",
