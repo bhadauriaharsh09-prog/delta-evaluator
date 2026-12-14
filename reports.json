@@ -40,7 +40,7 @@
         ],
         "supports_algo": "yes"
       },
-      "tgCheckedAt": "2026-12-14T16:49:56.602Z",
+      "tgCheckedAt": "2026-12-14T17:36:45.731Z",
       "url": "https://delta.exchange/",
       "verifiedAt": "2026-12-14T15:26:31Z",
       "verifiedBy": "Claude",
@@ -58,7 +58,7 @@
           "Overall sentiment is negative despite strong product features."
         ]
       },
-      "ytCheckedAt": "2026-12-14T16:49:56.018Z"
+      "ytCheckedAt": "2026-12-14T17:36:45.165Z"
     },
     {
       "_id": "coindcx.com",
@@ -98,7 +98,7 @@
         ],
         "supports_algo": "partial"
       },
-      "tgCheckedAt": "2026-12-14T16:49:57.376Z",
+      "tgCheckedAt": "2026-12-14T17:36:46.521Z",
       "url": "https://coindcx.com/",
       "verifiedAt": "2026-11-30T10:48:04Z",
       "verifiedBy": "Claude",
@@ -117,7 +117,7 @@
           "Common complaints about withdrawals and account restrictions."
         ]
       },
-      "ytCheckedAt": "2026-12-14T16:49:56.974Z"
+      "ytCheckedAt": "2026-12-14T17:36:46.123Z"
     },
     {
       "_id": "myalgomate.com",
@@ -155,7 +155,7 @@
         ],
         "supports_algo": "yes"
       },
-      "tgCheckedAt": "2026-12-14T16:49:58.156Z",
+      "tgCheckedAt": "2026-12-14T17:36:47.287Z",
       "url": "https://www.myalgomate.com/",
       "viable": true,
       "web": {
@@ -171,7 +171,7 @@
           "Some feedback mentions limited free trial (7‑day) and need for technical setup."
         ]
       },
-      "ytCheckedAt": "2026-12-14T16:49:57.744Z"
+      "ytCheckedAt": "2026-12-14T17:36:46.891Z"
     },
     {
       "_id": "traderizz.com",
@@ -332,7 +332,7 @@
           "No independent user reviews found; trust signals limited."
         ]
       },
-      "ytCheckedAt": "2026-12-14T16:49:58.545Z"
+      "ytCheckedAt": "2026-12-14T17:36:47.661Z"
     },
     {
       "_id": "coinswitch.co",
@@ -370,7 +370,7 @@
         ],
         "supports_algo": "partial"
       },
-      "tgCheckedAt": "2026-12-14T16:49:59.324Z",
+      "tgCheckedAt": "2026-12-14T17:36:48.467Z",
       "url": "https://coinswitch.co/",
       "viable": true,
       "web": {
@@ -385,7 +385,7 @@
           "Reviews highlight high fees and customer‑service issues."
         ]
       },
-      "ytCheckedAt": "2026-12-14T16:49:58.915Z"
+      "ytCheckedAt": "2026-12-14T17:36:48.065Z"
     },
     {
       "_id": "sharphaven.in",
@@ -588,7 +588,7 @@
         ],
         "supports_algo": "yes"
       },
-      "tgCheckedAt": "2026-12-14T16:49:59.728Z",
+      "tgCheckedAt": "2026-12-14T17:36:48.863Z",
       "url": "https://tradetron.tech/",
       "verifiedAt": "2026-12-07T16:45:27Z",
       "verifiedBy": "Claude",
@@ -647,7 +647,7 @@
         ],
         "supports_algo": "partial"
       },
-      "tgCheckedAt": "2026-12-14T16:50:01.884Z",
+      "tgCheckedAt": "2026-12-14T17:36:49.674Z",
       "url": "https://tredye.com/",
       "viable": true,
       "web": {
@@ -663,7 +663,7 @@
           "Overall perception is cautious due to limited visitor base."
         ]
       },
-      "ytCheckedAt": "2026-12-14T16:50:00.085Z"
+      "ytCheckedAt": "2026-12-14T17:36:49.256Z"
     },
     {
       "_id": "xaulab.in",
@@ -703,7 +703,7 @@
         ],
         "supports_algo": "yes"
       },
-      "tgCheckedAt": "2026-12-14T16:50:02.635Z",
+      "tgCheckedAt": "2026-12-14T17:36:50.442Z",
       "url": "https://xaulab.in/",
       "verifiedAt": "2026-12-14T16:38:33Z",
       "verifiedBy": "Claude",
@@ -718,7 +718,7 @@
         "reviews_count": null,
         "sentiment": []
       },
-      "ytCheckedAt": "2026-12-14T16:50:02.233Z"
+      "ytCheckedAt": "2026-12-14T17:36:50.046Z"
     },
     {
       "_id": "tradzy.in",
@@ -774,7 +774,7 @@
           "User testimonials highlight improved win rates."
         ]
       },
-      "ytCheckedAt": "2026-12-14T16:50:03.034Z"
+      "ytCheckedAt": "2026-12-14T17:36:50.799Z"
     },
     {
       "_id": "zerodha.com",
@@ -813,7 +813,7 @@
         ],
         "supports_algo": "yes"
       },
-      "tgCheckedAt": "2026-12-14T16:50:03.790Z",
+      "tgCheckedAt": "2026-12-14T17:36:51.600Z",
       "url": "https://zerodha.com/",
       "viable": false,
       "web": {
@@ -829,7 +829,7 @@
           "Mixed sentiment on other sites (3.1/5 on PissedConsumer)."
         ]
       },
-      "ytCheckedAt": "2026-12-14T16:50:03.389Z"
+      "ytCheckedAt": "2026-12-14T17:36:51.186Z"
     },
     {
       "_id": "greenalgo.in",
@@ -870,7 +870,7 @@
         ],
         "supports_algo": "yes"
       },
-      "tgCheckedAt": "2026-12-14T16:50:04.880Z",
+      "tgCheckedAt": "2026-12-14T17:36:52.378Z",
       "url": "https://www.greenalgo.in/",
       "verifiedAt": "2026-12-14T15:32:04Z",
       "verifiedBy": "Claude",
@@ -885,7 +885,7 @@
         "reviews_count": null,
         "sentiment": []
       },
-      "ytCheckedAt": "2026-12-14T16:50:04.479Z"
+      "ytCheckedAt": "2026-12-14T17:36:51.986Z"
     },
     {
       "_id": "deltabot.algoflows.in",
@@ -924,7 +924,7 @@
         ],
         "supports_algo": "yes"
       },
-      "tgCheckedAt": "2026-12-14T16:50:05.301Z",
+      "tgCheckedAt": "2026-12-14T17:36:52.780Z",
       "url": "https://deltabot.algoflows.in/",
       "verifiedAt": "2026-12-14T15:47:04Z",
       "verifiedBy": "Claude",
@@ -996,7 +996,7 @@
           "No negative reviews found in the provided snippets."
         ]
       },
-      "ytCheckedAt": "2026-12-14T16:50:05.664Z"
+      "ytCheckedAt": "2026-12-14T17:36:53.123Z"
     },
     {
       "_id": "f9trader.com",
@@ -1053,7 +1053,7 @@
           "Trustpilot references unrelated to F9Trader."
         ]
       },
-      "ytCheckedAt": "2026-12-14T16:50:06.050Z"
+      "ytCheckedAt": "2026-12-14T17:36:53.521Z"
     },
     {
       "_id": "xalgos.in",
@@ -1067,7 +1067,7 @@
           "Not published"
         ],
         "instagram_followers": "1,163 followers (@xalgos.in, handle matches domain, from app report, 14 Dec)",
-        "telegram_members": "154 subscribers (t.me/XALGOGlobal, auto-checked 14 Dec)",
+        "telegram_members": "156 subscribers (t.me/XALGOGlobal, auto-checked 14 Dec)",
         "youtube_subs": "247 subscribers (@XalgoGlobal, auto-checked 14 Dec)"
       },
       "source": "auto",
@@ -1092,7 +1092,7 @@
         ],
         "supports_algo": "yes"
       },
-      "tgCheckedAt": "2026-12-14T16:50:06.846Z",
+      "tgCheckedAt": "2026-12-14T17:36:54.289Z",
       "url": "https://xalgos.in/",
       "verifiedAt": "2026-12-14T14:17:59Z",
       "verifiedBy": "Claude",
@@ -1110,7 +1110,166 @@
           "Site presents trader testimonials but no third‑party ratings."
         ]
       },
-      "ytCheckedAt": "2026-12-14T16:50:06.439Z"
+      "ytCheckedAt": "2026-12-14T17:36:53.892Z"
+    },
+    {
+      "_id": "groww.in",
+      "date": "2026-12-14",
+      "evaluatedAt": "2026-12-14T17:24:27.722Z",
+      "platform": "Groww",
+      "priority": "low",
+      "score": 3,
+      "social": {
+        "dau_mau": [
+          "Not published"
+        ],
+        "instagram_followers": "1.6M followers (@groww_official, 14 Dec)",
+        "telegram_members": "114,577 subscribers (t.me/GrowwHQ, auto-checked 14 Dec)",
+        "youtube_subs": "2.5M subscribers (Groww, 14 Dec)"
+      },
+      "source": "auto",
+      "tech": {
+        "delta_fit": [
+          "API exists but only for equity/commodity markets, not crypto.",
+          "Pricing model differs from Delta's per‑trade fee structure.",
+          "User base focuses on Indian stock investors, not crypto algo traders.",
+          "No integration points for Delta's TradingView webhook or Algo Marketplace."
+        ],
+        "features_tested": [
+          "Home page (https://groww.in/)",
+          "Pricing page (https://groww.in/pricing)",
+          "Trade API page (https://groww.in/trade-api)",
+          "Support/FAQ snippets on API pricing",
+          "Public Trustpilot review pages"
+        ],
+        "summary": [
+          "Provides stock, ETF, F&O, mutual fund and commodity trading.",
+          "Offers a Trading API for orders, live data, portfolio and historical data.",
+          "API pricing flat ₹499 per month for full bundle.",
+          "No dedicated crypto futures or options products.",
+          "No no‑code bot builder or marketplace on the platform."
+        ],
+        "supports_algo": "yes"
+      },
+      "tgCheckedAt": "2026-12-14T17:36:54.686Z",
+      "url": "https://groww.in/",
+      "viable": false,
+      "web": {
+        "google_rating": "Not found",
+        "notes": [
+          "All sources are from public pages; no login was performed.",
+          "No other companies with the same name were encountered in the search."
+        ],
+        "reviews_count": null,
+        "sentiment": [
+          "Trustpilot rating 1.5/5 indicates strong negative sentiment.",
+          "Reddit and consumer sites cite poor support and app reliability."
+        ]
+      }
+    },
+    {
+      "_id": "sahi.com",
+      "date": "2026-12-14",
+      "evaluatedAt": "2026-12-14T17:25:56.489Z",
+      "platform": "Sahi",
+      "priority": "low",
+      "score": 3,
+      "social": {
+        "dau_mau": [
+          "Not published"
+        ],
+        "instagram_followers": "18.7K followers (@sahi.app, 14 Dec)",
+        "telegram_members": "48,989 subscribers (t.me/sahi_research, auto-checked 14 Dec)",
+        "youtube_subs": "95.3K subscribers (@Sahi_HQ, auto-checked 14 Dec)"
+      },
+      "source": "auto",
+      "tech": {
+        "delta_fit": [
+          "Only supports Indian equity & commodity markets, not crypto futures/options.",
+          "No API or execution layer for algorithmic trading integration.",
+          "Pricing model differs from Delta’s per‑trade fees but could appeal to retail traders."
+        ],
+        "features_tested": [
+          "Home page, About page, Pricing page, FAQ on trade‑API, blog post on safety.",
+          "Public pages reviewed; no sign‑up or login performed."
+        ],
+        "summary": [
+          "Mobile & web app for Indian futures, options, stocks, commodities, IPOs and ETFs.",
+          "Flat ₹10 per executed order brokerage; first 30 days free.",
+          "In‑house real‑time charts, AI‑driven market intelligence and multi‑chart layout (Scalper 2.0).",
+          "Personalizable workspace and risk‑management tools.",
+          "No public API or algo‑builder features disclosed."
+        ],
+        "supports_algo": "no"
+      },
+      "tgCheckedAt": "2026-12-14T17:36:55.460Z",
+      "url": "https://www.sahi.com/",
+      "viable": false,
+      "web": {
+        "google_rating": "Not found",
+        "notes": [
+          "Google Play shows 4.5★ rating with 38K+ reviews.",
+          "LinkedIn profile lists 15,599 followers.",
+          "Search results include unrelated companies named Sahi; noted and ignored."
+        ],
+        "reviews_count": null,
+        "sentiment": [
+          "Positive remarks on clean UI and fast charts.",
+          "Some user complaints about settlement deductions and customer service."
+        ]
+      },
+      "ytCheckedAt": "2026-12-14T17:36:55.063Z"
+    },
+    {
+      "_id": "cryptoarth.in",
+      "date": "2026-12-14",
+      "evaluatedAt": "2026-12-14T17:37:51.290Z",
+      "platform": "CryptoArth",
+      "priority": "medium",
+      "score": 6,
+      "social": {
+        "dau_mau": [
+          "Not published"
+        ],
+        "instagram_followers": "642K followers (@cryptoarth, 14 Dec)",
+        "telegram_members": "554 subscribers (t.me/cryptoarth, 14 Dec)",
+        "youtube_subs": "5,050 subscribers (@CryptoArth, 14 Dec)"
+      },
+      "source": "auto",
+      "tech": {
+        "delta_fit": [
+          "Offers API‑compatible webhook for TradingView, similar to Delta's webhook bot.",
+          "Supports multi‑exchange trading; can route orders to Delta Exchange India.",
+          "AI builder and backtesting align with Delta's Algo Builder functionality.",
+          "Large Indian trader base (50k+ active) matches Delta's target audience."
+        ],
+        "features_tested": [
+          "Reviewed public Home, About, Services, Performance, Broker, Tutorials, Partner, Margin, Webhook, and Contact pages.",
+          "No signup or login performed; private dashboard and API keys not accessed."
+        ],
+        "summary": [
+          "Build, backtest and automate crypto strategies with AI builder.",
+          "One‑click order execution across multiple accounts.",
+          "TradingView webhook integration for signal‑driven trading.",
+          "Marketplace for buying/selling ready‑made strategies.",
+          "Free forever with no subscription fees."
+        ],
+        "supports_algo": "yes"
+      },
+      "url": "https://cryptoarth.in/",
+      "viable": true,
+      "web": {
+        "google_rating": "Not found",
+        "notes": [
+          "All information sourced from the CryptoArth website.",
+          "Search results returned unrelated companies (e.g., DeMatade Algo Technology Solutions); noted as same‑name noise."
+        ],
+        "reviews_count": null,
+        "sentiment": [
+          "Site claims 4.9/5 rating but no third‑party verification found.",
+          "Marketing language emphasizes free service and high uptime."
+        ]
+      }
     }
   ]
 }
