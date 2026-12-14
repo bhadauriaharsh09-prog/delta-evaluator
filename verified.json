@@ -421,12 +421,12 @@
     "telegram_members": "No public channel found (f9trader.com links none; searched by website and brand name, checked by Claude, 14 Dec)"
   },
   "cryptoarth.in": {
-    "checkedAt": "2026-12-14T17:42:58Z",
+    "checkedAt": "2026-12-14T17:56:55Z",
     "lastTriedAt": "2026-12-14T17:42:58Z",
     "ladderAt": "2026-12-14T17:42:58Z",
     "telegram_members": "554 subscribers (t.me/cryptoarth, description links cryptoarth.in, checked by Claude, 14 Dec)",
     "youtube_subs": "5,050 subscribers (@CryptoArth, About links cryptoarth.in, checked by Claude, 14 Dec)",
-    "instagram_followers": "Awaiting Claude check (@cryptoarth; follower count not yet confirmed, 14 Dec)",
+    "instagram_followers": "Awaiting Claude check – next update 10 AM tomorrow (@cryptoarth)",
     "links": {
       "telegram": "t.me/cryptoarth",
       "youtube": "@CryptoArth",
@@ -441,5 +441,33 @@
       "instagram"
     ],
     "note": "14 Dec: CryptoArth (Dematade Algo Technology Solutions). Instagram 642K came from the app evaluation and is unconfirmed; please check instagram.com/cryptoarth."
+  },
+  "groww.in": {
+    "checkedAt": "2026-12-14T17:24:00Z",
+    "ladderAt": "2026-12-14T17:56:55Z",
+    "links": {
+      "telegram": "t.me/GrowwHQ",
+      "youtube": "channel/UCw5TLrz3qADabwezTEcOmgQ",
+      "instagram": "@groww_official"
+    },
+    "evidence": {
+      "instagram": "Rung 1: linked from groww.in footer (14 Dec)",
+      "youtube": "Rung 1: linked from groww.in footer (14 Dec)",
+      "telegram": "From app evaluation; not linked from groww.in — to be confirmed by the 2-hourly check"
+    }
+  },
+  "sahi.com": {
+    "checkedAt": "2026-12-14T17:25:00Z",
+    "ladderAt": "2026-12-14T17:56:55Z",
+    "links": {
+      "telegram": "t.me/sahi_research",
+      "youtube": "@Sahi_HQ",
+      "instagram": "@sahi.app"
+    },
+    "evidence": {
+      "instagram": "Rung 1: linked from sahi.com footer (14 Dec)",
+      "youtube": "Rung 1: linked from sahi.com footer (14 Dec)",
+      "telegram": "Rung 1: linked from sahi.com footer (14 Dec)"
+    }
   }
 }
