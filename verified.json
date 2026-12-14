@@ -288,25 +288,22 @@
     "note": "tradzy.com redirects to vestiairecollective.com, so the earlier count was Vestiaire Collective's, not Tradzy's. Tradzy's real algo product is tradzy.in; its own Instagram/YouTube couldn't be read in this session."
   },
   "xaulab.in": {
-    "checkedAt": "2026-12-14T15:47:04Z",
-    "note": "Nothing confirmed: WebFetch of t.me/XAULAB1 and youtube.com/@xaulabin was refused (permission not granted in unattended run); web searches for t.me/XAULAB1, @xaulabin YouTube and @xaulab Instagram returned no matching results. App values kept.",
-    "telegram_members": "No public channel found (xaulab.in links none; searched by website and brand name, checked by Claude, 14 Dec)",
-    "instagram_followers": "No public channel found (xaulab.in links none; searched by website and brand name, checked by Claude, 14 Dec)",
-    "youtube_subs": "Count not verified (@xaulabin is titled XauLab but its count is not readable, checked by Claude, 7 Dec)",
+    "checkedAt": "2026-12-14T16:38:33Z",
+    "note": "14 Dec: user confirmed XauLab is linked to Grow OnSpot; tracking t.me/growonspot and @grow.onspot. Separate small channel @xaulabin (titled XauLab, ~180 subs) also exists. User mentioned a second Telegram group, link not yet provided.",
+    "telegram_members": "146,188 subscribers (t.me/growonspot, Grow OnSpot runs XauLab, confirmed by user, 14 Dec)",
+    "instagram_followers": "Dormant (Instagram inactive, per user, 14 Dec)",
+    "youtube_subs": "44.7K subscribers (@grow.onspot, Grow OnSpot runs XauLab, confirmed by user, 14 Dec)",
     "links": {
-      "telegram": null,
-      "youtube": "@xaulabin",
+      "telegram": "t.me/growonspot",
+      "youtube": "@grow.onspot",
       "instagram": null
     },
     "evidence": {
-      "youtube": "Rung 3: @xaulabin titled XauLab",
-      "telegram": "Not found: website, other company pages and brand-name searches checked 14 Dec",
-      "instagram": "Not found: website, other company pages and brand-name searches checked 14 Dec"
+      "youtube": "Rung 4: user confirmed Grow OnSpot (@grow.onspot) is XauLab's channel, 14 Dec",
+      "telegram": "Rung 4: user confirmed Grow OnSpot (t.me/growonspot) is XauLab's channel, 14 Dec",
+      "instagram": "Rung 4: user says Instagram is dormant, 14 Dec"
     },
-    "needs_human": [
-      "telegram",
-      "instagram"
-    ],
+    "needs_human": [],
     "ladderAt": "2026-12-14T15:40:00Z"
   },
   "zerodha.com": {
