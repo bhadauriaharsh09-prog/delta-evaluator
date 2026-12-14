@@ -23,6 +23,7 @@ Paste a platform URL, click **Generate One-Pager**, and a researched one-pager a
 
 ### 2b. Get a free YouTube Data API key
 Without this key, YouTube hides subscriber counts from the app and reports show "count not visible".
+
 1. Go to **https://console.cloud.google.com** and sign in with any Google account. Don't click "Try for free"; no billing is needed.
 2. Click **Select a project** → **New project** → **Create** (any name).
 3. In the top search bar, type **YouTube Data API v3**, open it and click **Enable**.
@@ -93,6 +94,7 @@ Each report uses about **6–8 Tavily credits**, so the free 1,000 credits cover
 ## Verified social numbers (`verified.json`)
 
 A Claude scheduled task keeps the social numbers current:
+
 - Every 2 hours from 10 AM to 8 PM IST, it re-reads the Telegram, YouTube and Instagram counts for every platform, using the links saved for each one.
 - A channel only counts if the platform's website links to it, or the channel itself names the platform. Lookalikes, resellers and affiliates are never used.
 - Results are written to `verified.json` in this repo (keyed by platform id, e.g. `xalgos.in`). The server re-reads it every 5 minutes and shows these numbers on the reports. A number from a newer evaluation replaces an older verified one.
