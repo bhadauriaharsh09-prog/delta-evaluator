@@ -100,6 +100,17 @@ A Claude scheduled task keeps the social numbers current:
 - Results are written to `verified.json` in this repo (keyed by platform id, e.g. `xalgos.in`). The server re-reads it every 5 minutes and shows these numbers on the reports. A number from a newer evaluation replaces an older verified one.
 - A GitHub Action ("Sync reports snapshot") copies `/api/reports` into `reports.json` every hour, so the scheduled task can see new platforms.
 
+## Finding official accounts when the website lists none
+
+Every Telegram, YouTube and Instagram account goes through the same 4-step ladder. An account counts only with **ownership evidence**; a matching name alone never counts. The step that proved it is saved in `verified.json` under `evidence`.
+
+1. **The website:** homepage footer/header, then `/contact`, `/about`, `/support`, `/help`, `/community`, `/blog`, `/docs`, `/terms`, `/privacy`, the `help.` / `docs.` / `blog.` / `app.` subdomains and `sitemap.xml`. For JavaScript-only sites, a `site:<domain>` search finds pages that mention the channels.
+2. **Other places the company owns:** its Play Store / App Store listing (developer website = the domain), LinkedIn page, X/Twitter bio, GitHub, Product Hunt, or the **parent company's** website (e.g. AlgoRaider → algotheta.com).
+3. **Reverse match:** the account's own bio, description or pinned post names or links the platform's domain (e.g. a YouTube description linking the site). Claude opens the profile to confirm.
+4. **Human confirmation:** if nothing is proven, the network is marked "No public channel found" and listed under `needs_human`. A screenshot of the site footer, a link from inside the app or welcome email, or the platform's own answer settles it; tell Claude and it is saved as confirmed.
+
+A link proven at step 1, 2 or 4 is never replaced; a step-3 link is replaced only by a step-1 or step-2 finding. Unresolved networks are re-tried at most once a week.
+
 ## Limits and honest caveats
 
 - **Railway Free plan:** the app sleeps after a few idle minutes, and the first visit after that takes a few seconds. It includes $1 of usage a month. If that runs out, the site stops until next month, but the data on the volume is kept.

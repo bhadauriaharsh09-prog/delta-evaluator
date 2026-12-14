@@ -7,7 +7,13 @@
       "telegram": "t.me/ABCD_AI_community",
       "youtube": "@ai-basedcreationdiscovery",
       "instagram": "@_abcd_ai"
-    }
+    },
+    "evidence": {
+      "telegram": "Rung 1: linked from tredye.com (checked 14 Dec)",
+      "youtube": "Rung 1: linked from tredye.com (checked 14 Dec)",
+      "instagram": "Rung 1: linked from tredye.com (checked 14 Dec)"
+    },
+    "ladderAt": "2026-12-14T15:40:00Z"
   },
   "algorooms.com": {
     "checkedAt": "2026-11-29T19:25:00Z",
@@ -16,7 +22,12 @@
     "links": {
       "telegram": "t.me/thetagainers",
       "instagram": "@algorooms.official"
-    }
+    },
+    "evidence": {
+      "telegram": "Earlier check (30 Nov): founder channel t.me/thetagainers promotes AlgoRooms",
+      "instagram": "Earlier check (30 Nov): @algorooms.official"
+    },
+    "ladderAt": "2026-12-14T15:40:00Z"
   },
   "tradzy.in": {
     "checkedAt": "2026-12-07T16:45:27Z",
@@ -27,7 +38,13 @@
       "telegram": null,
       "youtube": null,
       "instagram": null
-    }
+    },
+    "needs_human": [
+      "telegram",
+      "youtube",
+      "instagram"
+    ],
+    "ladderAt": "2026-12-14T15:40:00Z"
   },
   "tradetron.tech": {
     "checkedAt": "2026-12-07T16:45:27Z",
@@ -37,7 +54,12 @@
       "telegram": "t.me/tradetron_official",
       "instagram": "@tradetron.us"
     },
-    "note": "14 Dec: tradetron.tech (as served to a US reader) links YouTube channel UCgZmj7IGl1Vywv5IVh4GoKQ = @TradetronUSA; the India channel behind the 36.6K figure still needs its @handle confirmed, so links.youtube is left unset."
+    "note": "14 Dec: tradetron.tech (as served to a US reader) links YouTube channel UCgZmj7IGl1Vywv5IVh4GoKQ = @TradetronUSA; the India channel behind the 36.6K figure still needs its @handle confirmed, so links.youtube is left unset.",
+    "evidence": {
+      "instagram": "Rung 1: linked from tradetron.tech (checked 14 Dec)",
+      "telegram": "Earlier check (30 Nov): t.me/tradetron_official read from Telegram"
+    },
+    "ladderAt": "2026-12-14T15:40:00Z"
   },
   "streak.tech": {
     "checkedAt": "2026-11-29T19:40:00Z",
@@ -46,7 +68,12 @@
     "links": {
       "telegram": "t.me/Streaktech",
       "instagram": "@streak.tech"
-    }
+    },
+    "evidence": {
+      "telegram": "Earlier check (30 Nov): t.me/Streaktech",
+      "instagram": "Earlier check (30 Nov): @streak.tech"
+    },
+    "ladderAt": "2026-12-14T15:40:00Z"
   },
   "coindcx.com": {
     "checkedAt": "2026-11-30T10:48:04Z",
@@ -57,7 +84,13 @@
       "telegram": "t.me/CoinDCX",
       "youtube": "@CoinDCX",
       "instagram": "@coindcxofficial"
-    }
+    },
+    "evidence": {
+      "telegram": "Rung 1: linked from coindcx.com (checked 14 Dec)",
+      "youtube": "Rung 1: linked from coindcx.com (checked 14 Dec)",
+      "instagram": "Rung 1: linked from coindcx.com (checked 14 Dec)"
+    },
+    "ladderAt": "2026-12-14T15:40:00Z"
   },
   "delta.exchange": {
     "checkedAt": "2026-12-14T15:26:31Z",
@@ -69,7 +102,13 @@
       "youtube": "@deltaexchange",
       "instagram": "@deltaexchangein"
     },
-    "note": "14 Dec: delta.exchange links Instagram @deltaexchangein (the app's @delta.exchange, 29K, is a different account) and YouTube channel UCaw-1cUd74wvEatvZna0TzQ (@deltaexchange). Instagram count 180K given by the user (Instagram not readable by Claude). Telegram: t.me/deltaexchangeyoutube 'Delta Exchange - Crypto F&O Community' (22,354, links Delta's app) and the India group t.me/DeltaExchangeIndia (~26K) are both Delta's. Official Telegram set to the India group t.me/DeltaExchangeIndia (description: www.delta.exchange)."
+    "note": "14 Dec: delta.exchange links Instagram @deltaexchangein (the app's @delta.exchange, 29K, is a different account) and YouTube channel UCaw-1cUd74wvEatvZna0TzQ (@deltaexchange). Instagram count 180K given by the user (Instagram not readable by Claude). Telegram: t.me/deltaexchangeyoutube 'Delta Exchange - Crypto F&O Community' (22,354, links Delta's app) and the India group t.me/DeltaExchangeIndia (~26K) are both Delta's. Official Telegram set to the India group t.me/DeltaExchangeIndia (description: www.delta.exchange).",
+    "evidence": {
+      "telegram": "Rung 3: t.me/DeltaExchangeIndia \"Delta Exchange (Official) - India\", description www.delta.exchange",
+      "youtube": "Rung 1: linked from delta.exchange (checked 14 Dec) (channel UCaw-1cUd74wvEatvZna0TzQ)",
+      "instagram": "Rung 1: linked from delta.exchange (checked 14 Dec)"
+    },
+    "ladderAt": "2026-12-14T15:40:00Z"
   },
   "coinswitch.co": {
     "checkedAt": "2026-11-30T10:48:04Z",
@@ -79,7 +118,13 @@
       "telegram": "t.me/coinswitch_updates",
       "youtube": "@coinswitch",
       "instagram": "@coinswitch_co"
-    }
+    },
+    "evidence": {
+      "telegram": "Rung 1: linked from coinswitch.co (checked 14 Dec)",
+      "youtube": "Rung 1: linked from coinswitch.co (checked 14 Dec) (youtube.com/c/coinswitchkuber = @coinswitch)",
+      "instagram": "Rung 1: linked from coinswitch.co (checked 14 Dec)"
+    },
+    "ladderAt": "2026-12-14T15:40:00Z"
   },
   "sharphaven.in": {
     "checkedAt": "2026-11-30T10:48:04Z",
@@ -89,7 +134,15 @@
       "telegram": null,
       "youtube": null,
       "instagram": "@sharphavenindia"
-    }
+    },
+    "evidence": {
+      "instagram": "Rung 1: linked from sharphaven.in (checked 14 Dec)"
+    },
+    "needs_human": [
+      "telegram",
+      "youtube"
+    ],
+    "ladderAt": "2026-12-14T15:40:00Z"
   },
   "algoraider.online": {
     "checkedAt": "2026-12-14T15:36:10Z",
@@ -99,7 +152,15 @@
       "youtube": "@Algotheta_ai",
       "telegram": null,
       "instagram": null
-    }
+    },
+    "evidence": {
+      "youtube": "Rung 2: linked from algotheta.com, the parent company site that hosts AlgoRaider"
+    },
+    "needs_human": [
+      "telegram",
+      "instagram"
+    ],
+    "ladderAt": "2026-12-14T15:40:00Z"
   },
   "myalgomate.com": {
     "checkedAt": "2026-11-30T10:48:04Z",
@@ -108,7 +169,13 @@
       "telegram": "t.me/myalgomate",
       "youtube": "@myalgomate",
       "instagram": "@myalgomate"
-    }
+    },
+    "evidence": {
+      "telegram": "Rung 1: linked from myalgomate.com (checked 14 Dec)",
+      "youtube": "Rung 1: linked from myalgomate.com (checked 14 Dec)",
+      "instagram": "Rung 1: linked from myalgomate.com (checked 14 Dec)"
+    },
+    "ladderAt": "2026-12-14T15:40:00Z"
   },
   "traderizz.com": {
     "checkedAt": "2026-11-30T10:48:04Z",
@@ -123,7 +190,13 @@
       "telegram": null,
       "youtube": null,
       "instagram": null
-    }
+    },
+    "needs_human": [
+      "telegram",
+      "youtube",
+      "instagram"
+    ],
+    "ladderAt": "2026-12-14T15:40:00Z"
   },
   "algoverve.com": {
     "checkedAt": "2026-11-30T10:48:04Z",
@@ -132,7 +205,15 @@
       "telegram": null,
       "youtube": "@Algo_verve",
       "instagram": "@algo_verve"
-    }
+    },
+    "evidence": {
+      "youtube": "Rung 1: linked from algoverve.com (checked 14 Dec)",
+      "instagram": "Rung 1: linked from algoverve.com (checked 14 Dec)"
+    },
+    "needs_human": [
+      "telegram"
+    ],
+    "ladderAt": "2026-12-14T15:40:00Z"
   },
   "tradecanify.com": {
     "checkedAt": "2026-12-07T16:45:27Z",
@@ -144,7 +225,13 @@
       "telegram": null,
       "youtube": null,
       "instagram": null
-    }
+    },
+    "needs_human": [
+      "telegram",
+      "youtube",
+      "instagram"
+    ],
+    "ladderAt": "2026-12-14T15:40:00Z"
   },
   "algoclear.in": {
     "checkedAt": "2026-12-07T16:45:27Z",
@@ -154,7 +241,13 @@
       "telegram": null,
       "youtube": null,
       "instagram": null
-    }
+    },
+    "needs_human": [
+      "telegram",
+      "youtube",
+      "instagram"
+    ],
+    "ladderAt": "2026-12-14T15:40:00Z"
   },
   "tradzy.com": {
     "checkedAt": "2026-12-03T08:06:52Z",
@@ -172,7 +265,15 @@
       "telegram": null,
       "youtube": "@xaulabin",
       "instagram": null
-    }
+    },
+    "evidence": {
+      "youtube": "Rung 3: @xaulabin titled XauLab"
+    },
+    "needs_human": [
+      "telegram",
+      "instagram"
+    ],
+    "ladderAt": "2026-12-14T15:40:00Z"
   },
   "zerodha.com": {
     "checkedAt": "2026-12-04T06:27:57Z",
@@ -183,7 +284,13 @@
       "telegram": "t.me/zerodhain",
       "youtube": "@zerodhaonline",
       "instagram": "@zerodhaonline"
-    }
+    },
+    "evidence": {
+      "telegram": "Rung 1: linked from zerodha.com (checked 14 Dec)",
+      "youtube": "Rung 1: linked from zerodha.com (checked 14 Dec)",
+      "instagram": "Rung 1: linked from zerodha.com (checked 14 Dec)"
+    },
+    "ladderAt": "2026-12-14T15:40:00Z"
   },
   "greenalgo.in": {
     "checkedAt": "2026-12-14T15:32:04Z",
@@ -195,7 +302,13 @@
       "telegram": "t.me/metabot7",
       "youtube": "@greenalgo",
       "instagram": "@greenea_15"
-    }
+    },
+    "evidence": {
+      "telegram": "Rung 1: linked from greenalgo.in footer (checked 14 Dec)",
+      "youtube": "Rung 1: linked from greenalgo.in footer (checked 14 Dec)",
+      "instagram": "Rung 1: linked from greenalgo.in footer (checked 14 Dec)"
+    },
+    "ladderAt": "2026-12-14T15:40:00Z"
   },
   "deltabot.algoflows.in": {
     "checkedAt": "2026-12-14T15:32:04Z",
@@ -207,7 +320,15 @@
       "telegram": "t.me/+JB1GR9pkkkUzNzFl",
       "youtube": null,
       "instagram": null
-    }
+    },
+    "evidence": {
+      "telegram": "Rung 1: linked from deltabot.algoflows.in (checked 14 Dec)"
+    },
+    "needs_human": [
+      "youtube",
+      "instagram"
+    ],
+    "ladderAt": "2026-12-14T15:40:00Z"
   },
   "algopulse.in": {
     "checkedAt": "2026-12-14T15:08:11Z",
@@ -219,7 +340,15 @@
       "telegram": null,
       "youtube": "@algopulsetrade",
       "instagram": "@algopulse.in"
-    }
+    },
+    "evidence": {
+      "youtube": "Rung 3: @algopulsetrade description links algopulse.in",
+      "instagram": "Rung 1: linked from algopulse.in footer (checked 14 Dec)"
+    },
+    "needs_human": [
+      "telegram"
+    ],
+    "ladderAt": "2026-12-14T15:40:00Z"
   },
   "xalgos.in": {
     "checkedAt": "2026-12-14T14:17:59Z",
@@ -231,7 +360,13 @@
       "telegram": "t.me/XALGOGlobal",
       "youtube": "@XalgoGlobal",
       "instagram": "@xalgos.in"
-    }
+    },
+    "evidence": {
+      "telegram": "Rung 3: t.me/XALGOGlobal titled XALGOS, describes itself as the official X-ALGO channel",
+      "youtube": "Rung 3: @XalgoGlobal links xalgos.in",
+      "instagram": "Rung 3 (weak): handle @xalgos.in matches the domain; app report"
+    },
+    "ladderAt": "2026-12-14T15:40:00Z"
   },
   "f9trader.com": {
     "links": {
@@ -239,6 +374,14 @@
       "youtube": "@f9trader",
       "instagram": "@f9trader"
     },
-    "checkedAt": "2026-12-14T15:32:04Z"
+    "checkedAt": "2026-12-14T15:32:04Z",
+    "evidence": {
+      "youtube": "Rung 1: linked from f9trader.com (checked 14 Dec)",
+      "instagram": "Rung 1: linked from f9trader.com (checked 14 Dec)"
+    },
+    "needs_human": [
+      "telegram"
+    ],
+    "ladderAt": "2026-12-14T15:40:00Z"
   }
 }
