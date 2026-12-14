@@ -96,7 +96,7 @@ function markUnchecked(r, id) {
   const social = { ...(r.social || {}) };
   for (const f of SOCIAL_FIELDS) {
     const s = String(social[f] || '');
-    if (/^\s*[\d.,]+\s?[KMB]?\b/.test(s) && !/awaiting Claude check/i.test(s)) social[f] = s.replace(/\)\s*$/, '') + (s.trim().endsWith(')') ? ', awaiting Claude check)' : ' (awaiting Claude check)');
+    if (/^\s*[\d.,]+\s?[KMB]?\b/.test(s)) { const h = s.match(/\((@[^,)]+|t\.me\/[^,)]+)/); social[f] = 'Awaiting Claude check' + (h ? ` (${h[1]})` : ''); }
   }
   return { ...r, social };
 }
