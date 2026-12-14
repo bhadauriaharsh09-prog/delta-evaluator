@@ -58,7 +58,15 @@ let VERIFIED = readJSON(path.join(__dirname, 'verified.json'), {});
 async function loadVerified() {
   try {
     const r = await fetch(VERIFIED_URL + '?t=' + Date.now(), { signal: AbortSignal.timeout(15000) });
-    if (r.ok) { const j = await r.json(); if (j && typeof j === 'object' && !Array.isArray(j)) VERIFIED = j; }
+    if (r.ok) {
+      const j = await r.json();
+      if (j && typeof j === 'object' && !Array.isArray(j)) {
+        const changed = JSON.stringify(j) !== JSON.stringify(VERIFIED);
+        VERIFIED = j;
+        // New or corrected accounts from Claude: refresh counts soon instead of waiting for the next 2-hourly run.
+        if (changed && typeof refreshYouTube === 'function') setTimeout(() => { if (Date.now() - ytLastRun > 3 * 60e3) refreshYouTube(); }, 20e3);
+      }
+    }
   } catch {}
 }
 loadVerified(); setInterval(loadVerified, 5 * 60e3);
