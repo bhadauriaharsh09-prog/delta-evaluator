@@ -90,6 +90,16 @@ function withVerified(r, id) {
   }
   return used ? { ...r, social, verifiedBy: 'Claude', verifiedAt: v.checkedAt || null } : r;
 }
+// A brand-new report whose accounts Claude has not checked yet: label its numbers so they don't look verified.
+function markUnchecked(r, id) {
+  if (!r || (VERIFIED[id] && VERIFIED[id].links)) return r;
+  const social = { ...(r.social || {}) };
+  for (const f of SOCIAL_FIELDS) {
+    const s = String(social[f] || '');
+    if (/^\s*[\d.,]+\s?[KMB]?\b/.test(s) && !/awaiting Claude check/i.test(s)) social[f] = s.replace(/\)\s*$/, '') + (s.trim().endsWith(')') ? ', awaiting Claude check)' : ' (awaiting Claude check)');
+  }
+  return { ...r, social };
+}
 
 function idFor(u) {
   const h = String(u || 'x').toLowerCase().replace(/^https?:\/\//, '').replace(/^www\./, '').replace(/[/?#].*$/, '');
@@ -561,7 +571,7 @@ const server = http.createServer(async (req, res) => {
 
     if (p === '/api/reports' && req.method === 'GET') {
       if (settings.public === false && !isAdmin(req)) return send(res, 200, { private: true, reports: [] });
-      return send(res, 200, { private: false, reports: Object.entries(reports).map(([id, r]) => ({ ...withVerified(r, id), _id: id })) });
+      return send(res, 200, { private: false, reports: Object.entries(reports).map(([id, r]) => ({ ...markUnchecked(withVerified(r, id), id), _id: id })) });
     }
 
     if (p === '/api/generate' && req.method === 'POST') {
