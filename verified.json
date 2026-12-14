@@ -115,11 +115,16 @@
     "note": "WebFetch of deltabot.algoflows.in and the Telegram invite link was refused (permission not granted in unattended run), so the site's social links couldn't be read. Searches for DeltaBot/algoflows, 'Shubh Algo' and @precision.pmd found nothing tied to this platform. If the site does link these channels, this entry could be re-checked manually."
   },
   "algopulse.in": {
-    "checkedAt": "2026-12-11T10:33:00Z",
-    "telegram_members": "No public channel found (app's t.me/AlgoPulseFXChannel isn't linked from algopulse.in and couldn't be tied to this platform; none found in search, checked by Claude, 11 Dec)",
-    "youtube_subs": "No public channel found (app's @algopulsetrade isn't linked from algopulse.in and couldn't be tied to this platform; none found in search, checked by Claude, 11 Dec)",
-    "instagram_followers": "Count not verified (@algopulse.in is the official account linked in the site footer, count not readable, checked by Claude, 11 Dec)",
-    "note": "algopulse.in footer links only Instagram @algopulse.in. Telegram and YouTube pages couldn't be fetched (permission not granted in unattended run) and searches showed nothing for those handles, so they couldn't pass the golden rule. Instagram page fetch refused and searches showed no follower count for @algopulse.in."
+    "checkedAt": "2026-12-14T15:08:11Z",
+    "telegram_members": "No public channel found (t.me/AlgoPulseFXChannel is a different business, AlgoPulse FX gold bot; algopulse.in links no Telegram, checked by Claude, 14 Dec)",
+    "youtube_subs": "Count not verified (@algopulsetrade is the official channel, its description links algopulse.in; count not readable, checked by Claude, 14 Dec)",
+    "instagram_followers": "Count not verified (@algopulse.in is the official account linked in the site footer; count not readable, checked by Claude, 14 Dec)",
+    "note": "14 Dec recheck: YouTube @algopulsetrade description links algopulse.in and describes the same no-code crypto bot, so it is the official channel (11 Dec run wrongly rejected it because the page couldn't be fetched then). t.me/AlgoPulseFXChannel is 'AlgoPulse FX | Gold Bot' (XAUUSD, 3 subscribers), unrelated. Instagram count not readable.",
+    "links": {
+      "telegram": null,
+      "youtube": "@algopulsetrade",
+      "instagram": "@algopulse.in"
+    }
   },
   "xalgos.in": {
     "checkedAt": "2026-12-14T14:17:59Z",
