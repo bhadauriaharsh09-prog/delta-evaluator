@@ -180,14 +180,17 @@ header{position:relative}
 <ol>
 <li><b>Railway</b> hosts the app, reads the site and stores all reports.</li>
 <li><b>Tavily</b> searches the web for features, reviews and social accounts.</li>
+<li><b>YouTube Data API</b> (official, free) gives the exact YouTube subscriber count.</li>
 <li><b>Groq AI</b> writes the one-pager and score from that evidence; follower counts come from real pages, not the AI.</li>
-<li><b>Claude</b> re-checks Instagram, Telegram and YouTube on Google every 2 hours (10 AM–8 PM IST) and corrects them.</li>
+<li><b>Claude</b> re-checks every platform's Telegram, YouTube and Instagram numbers every 2 hours (10 AM–8 PM IST) and updates them.</li>
 <li><b>GitHub</b> holds the code and Claude's checked numbers; any change goes live in ~2 minutes.</li>
 </ol>
 
 <h3>Why it's reliable</h3>
 <ul>
-<li>Social numbers are confirmed by two sources (Tavily, then Google) and show handle + date.</li>
+<li><b>YouTube:</b> exact count from YouTube's official API. <b>Telegram:</b> read from the public t.me page. <b>Instagram:</b> from search results when shown (Instagram blocks automated reads).</li>
+<li>Every number shows the handle and the date it was checked.</li>
+<li>A channel only counts if the platform's website links to it or the channel names the platform; lookalikes, resellers and affiliates are never used.</li>
 <li>Accounts not clearly owned by the brand are labelled; unreadable sites are not scored.</li>
 </ul>
 
@@ -200,7 +203,8 @@ header{position:relative}
 <h3>Limits &amp; cost</h3>
 <ul>
 <li>Signup-only products are judged from public pages; AI scores can vary ±1.</li>
-<li>Cost: ₹0 (free tiers + Claude Pro).</li>
+<li>Older reports keep their old YouTube number until re-evaluated. DAU/MAU is rarely published.</li>
+<li>Cost: ₹0 (free tiers incl. YouTube API 10,000 lookups/day + Claude Pro).</li>
 </ul>
 </div></div>
 <div class="modal" id="login" role="dialog" aria-modal="true"><form class="card" id="loginForm"><h2>Admin</h2><input type="password" id="pw" placeholder="Admin password" aria-label="Admin password" autocomplete="current-password"><div class="row" style="justify-content:flex-end"><button type="button" id="lNo">Cancel</button><button type="submit" class="pri">Sign in</button></div></form></div>
