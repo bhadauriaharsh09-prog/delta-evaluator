@@ -14,7 +14,7 @@
         ],
         "instagram_followers": "Count not verified (app's @delta.exchange is not linked from delta.exchange; the site links @deltaexchangein, whose count is not readable, checked by Claude, 7 Dec)",
         "telegram_members": "26,103 (t.me/DeltaExchangeIndia, official India group, read from the Telegram page, checked by Claude, 30 Nov)",
-        "youtube_subs": "220K (@deltaexchange, verified channel, read from YouTube, checked by Claude, 30 Nov)"
+        "youtube_subs": "222K subscribers (@deltaexchange, auto-checked 14 Dec)"
       },
       "source": "auto",
       "tech": {
@@ -55,7 +55,8 @@
           "Trustpilot rating low (1.5‑2.1/5) indicating poor customer satisfaction.",
           "User comments cite withdrawal delays and inactive‑account fees."
         ]
-      }
+      },
+      "ytCheckedAt": "2026-12-14T15:14:55.096Z"
     },
     {
       "_id": "coindcx.com",
@@ -70,7 +71,7 @@
         ],
         "instagram_followers": "134.4K (@coindcxofficial, official account, checked by Claude on Google, 30 Nov)",
         "telegram_members": "19,206 (t.me/CoinDCX, CoinDCX Pro Community group, verified; announcements channel t.me/coindcx_announcements has 183,594 subscribers, checked by Claude, 30 Nov)",
-        "youtube_subs": "210K subscribers (@CoinDCX, 30 Nov)"
+        "youtube_subs": "211K subscribers (@CoinDCX, auto-checked 14 Dec)"
       },
       "source": "auto",
       "tech": {
@@ -112,7 +113,8 @@
           "Trustpilot rating 1.4/5 indicates poor user satisfaction.",
           "Common complaints about withdrawals and account restrictions."
         ]
-      }
+      },
+      "ytCheckedAt": "2026-12-14T15:14:55.503Z"
     },
     {
       "_id": "myalgomate.com",
@@ -127,7 +129,7 @@
         ],
         "instagram_followers": "350 followers (@myalgomate, 30 Nov)",
         "telegram_members": "1,785 subscribers (t.me/myalgomate, 30 Nov)",
-        "youtube_subs": "2,980 subscribers (@myalgomate, 30 Nov)"
+        "youtube_subs": "2,990 subscribers (@myalgomate, auto-checked 14 Dec)"
       },
       "source": "auto",
       "tech": {
@@ -164,7 +166,8 @@
           "User reviews praise execution speed and support responsiveness.",
           "Some feedback mentions limited free trial (7‑day) and need for technical setup."
         ]
-      }
+      },
+      "ytCheckedAt": "2026-12-14T15:14:55.898Z"
     },
     {
       "_id": "traderizz.com",
@@ -285,7 +288,7 @@
         ],
         "instagram_followers": "195.8K followers (@algo_verve, 30 Nov)",
         "telegram_members": "No channel found (checked website, 3 web searches)",
-        "youtube_subs": "788 subscribers (@Algo_verve, 30 Nov)"
+        "youtube_subs": "788 subscribers (@Algo_verve, auto-checked 14 Dec)"
       },
       "source": "auto",
       "tech": {
@@ -322,7 +325,8 @@
           "Site emphasizes ease of use and risk visualization.",
           "No independent user reviews found; trust signals limited."
         ]
-      }
+      },
+      "ytCheckedAt": "2026-12-14T15:14:56.286Z"
     },
     {
       "_id": "coinswitch.co",
@@ -606,7 +610,7 @@
         ],
         "instagram_followers": "49.6K followers (@_abcd_ai, 10 Dec)",
         "telegram_members": "6,439 subscribers (t.me/ABCD_AI_community, 10 Dec)",
-        "youtube_subs": "2,320 subscribers (@ai-basedcreationdiscovery, 10 Dec)"
+        "youtube_subs": "2,420 subscribers (@ai-basedcreationdiscovery, auto-checked 14 Dec)"
       },
       "source": "auto",
       "tech": {
@@ -648,12 +652,13 @@
           "Scamadviser notes low traffic and some registrar concerns.",
           "Overall perception is cautious due to limited visitor base."
         ]
-      }
+      },
+      "ytCheckedAt": "2026-12-14T15:14:56.672Z"
     },
     {
       "_id": "xaulab.in",
-      "date": "2026-12-02",
-      "evaluatedAt": "2026-12-02T16:59:09.953Z",
+      "date": "2026-12-14",
+      "evaluatedAt": "2026-12-14T14:58:22.538Z",
       "platform": "XauLab",
       "priority": "low",
       "score": 3,
@@ -661,50 +666,46 @@
         "dau_mau": [
           "Not published"
         ],
-        "instagram_followers": "No public channel found (@xaulab not linked from xaulab.in and not traceable to XauLab, checked by Claude, 7 Dec)",
-        "telegram_members": "No public channel found (t.me/XAULAB1 is a personal contact account, not a channel; not linked from xaulab.in, checked by Claude, 7 Dec)",
-        "youtube_subs": "Count not verified (@xaulabin is titled XauLab but its count is not readable, checked by Claude, 7 Dec)"
+        "instagram_followers": "102 followers (@xaulabfx, 14 Dec, unconfirmed same business)",
+        "telegram_members": "200,000 members (t.me/XAULAB1, 14 Dec)",
+        "youtube_subs": "180 subscribers (@xaulabin, auto-checked 14 Dec)"
       },
       "source": "auto",
       "tech": {
         "delta_fit": [
-          "Focuses exclusively on gold (XAU/USD), not crypto futures or options.",
-          "Execution limited to MT5, no API for crypto exchange integration.",
-          "No INR settlement or Delta‑specific features such as TradingView webhook.",
-          "Potential data partnership limited to gold market, not relevant to Delta's crypto audience."
+          "Product targets gold spot, not crypto futures or options.",
+          "Integrates only with MT5, no API for crypto exchanges.",
+          "No INR settlement or crypto‑specific risk controls."
         ],
         "features_tested": [
           "Home page (https://xaulab.in/)",
           "Pricing page (https://www.xaulab.in/pricing)",
-          "Terms of Use page (https://www.xaulab.in/terms)",
+          "Terms of Use (https://www.xaulab.in/terms)",
+          "Strategy Marketplace (https://www.xaulab.in/marketplace)",
           "No login or account creation was performed."
         ],
         "summary": [
-          "Build and generate gold (XAU/USD) trading strategies without code.",
-          "Backtest strategies on historical broker candles with robustness checks.",
-          "Deploy approved strategies to a connected MetaTrader 5 (MT5) account.",
-          "One‑time credit bundles for backtests, strategy generator and deployment.",
-          "Free 100‑credit demo trial available."
+          "Build and generate gold (XAU/USD) strategies without code.",
+          "Backtest strategies on broker XAU/USD candles with credits.",
+          "Deploy approved strategies to a connected MetaTrader 5 account.",
+          "One‑time starter pricing ₹999 for 500 credits, credits never expire.",
+          "Marketplace offers pre‑built gold strategies with performance stats."
         ],
-        "supports_algo": "partial"
+        "supports_algo": "yes"
       },
       "url": "https://xaulab.in/",
-      "verifiedAt": "2026-12-07T16:45:27Z",
-      "verifiedBy": "Claude",
       "viable": false,
       "web": {
-        "google_rating": null,
+        "google_rating": "Not found",
         "notes": [
-          "Sources: website pages, Trustpilot snippet, pricing info.",
-          "No Google rating found.",
-          "Company name similar to XAU.pro; Trustpilot entry may refer to a different entity."
+          "Trustpilot rating 3.6/5 for xiaoyalab.com (different domain).",
+          "Search results include similarly named companies; XauLab is distinct.",
+          "All information sourced from publicly accessible pages."
         ],
         "reviews_count": null,
-        "sentiment": [
-          "Trustpilot rating 3.2/5 (average).",
-          "Reviews mention technology but no specific crypto relevance."
-        ]
-      }
+        "sentiment": []
+      },
+      "ytCheckedAt": "2026-12-14T15:14:57.076Z"
     },
     {
       "_id": "tradzy.in",
@@ -774,7 +775,7 @@
         ],
         "instagram_followers": "332.2K followers (@zerodhaonline, 4 Dec)",
         "telegram_members": "53.9K subscribers (t.me/zerodhain, checked by Claude, 4 Dec)",
-        "youtube_subs": "772K subscribers (@zerodhaonline, checked by Claude, 4 Dec)"
+        "youtube_subs": "776K subscribers (@zerodhaonline, auto-checked 14 Dec)"
       },
       "source": "auto",
       "tech": {
@@ -814,7 +815,8 @@
           "Trustpilot shows low rating (1.5/5) with complaints about platform restrictions.",
           "Mixed sentiment on other sites (3.1/5 on PissedConsumer)."
         ]
-      }
+      },
+      "ytCheckedAt": "2026-12-14T15:14:57.471Z"
     },
     {
       "_id": "greenalgo.in",
@@ -933,9 +935,9 @@
         "dau_mau": [
           "Not published"
         ],
-        "instagram_followers": "Count not verified (@algopulse.in is the official account linked in the site footer, count not readable, checked by Claude, 11 Dec)",
-        "telegram_members": "No public channel found (app's t.me/AlgoPulseFXChannel isn't linked from algopulse.in and couldn't be tied to this platform; none found in search, checked by Claude, 11 Dec)",
-        "youtube_subs": "No public channel found (app's @algopulsetrade isn't linked from algopulse.in and couldn't be tied to this platform; none found in search, checked by Claude, 11 Dec)"
+        "instagram_followers": "Count not verified (@algopulse.in is the official account linked in the site footer; count not readable, checked by Claude, 14 Dec)",
+        "telegram_members": "No public channel found (t.me/AlgoPulseFXChannel is a different business, AlgoPulse FX gold bot; algopulse.in links no Telegram, checked by Claude, 14 Dec)",
+        "youtube_subs": "13 subscribers (@algopulsetrade, auto-checked 14 Dec)"
       },
       "source": "auto",
       "tech": {
@@ -963,7 +965,7 @@
         "supports_algo": "yes"
       },
       "url": "https://algopulse.in/",
-      "verifiedAt": "2026-12-11T10:33:00Z",
+      "verifiedAt": "2026-12-14T15:08:11Z",
       "verifiedBy": "Claude",
       "viable": true,
       "web": {
@@ -977,7 +979,119 @@
           "Instagram post highlights 73.2% win rate and 1.84 Sharpe, positive tone.",
           "No negative reviews found in the provided snippets."
         ]
-      }
+      },
+      "ytCheckedAt": "2026-12-14T15:14:57.884Z"
+    },
+    {
+      "_id": "f9trader.com",
+      "date": "2026-12-14",
+      "evaluatedAt": "2026-12-14T13:26:32.541Z",
+      "platform": "F9Trader",
+      "priority": "high",
+      "score": 7,
+      "social": {
+        "dau_mau": [
+          "Not published"
+        ],
+        "instagram_followers": "2 followers (@f9trader, 14 Dec)",
+        "telegram_members": "No channel found (checked website, 3 web searches)",
+        "youtube_subs": "6 subscribers (@f9trader, auto-checked 14 Dec)"
+      },
+      "source": "auto",
+      "tech": {
+        "delta_fit": [
+          "Supports Delta Exchange India accounts directly (shown in broker sync table).",
+          "Provides futures and options P&L tracking, matching Delta's product suite.",
+          "No‑code automation aligns with Delta's Algo Builder and Marketplace goals.",
+          "Could route order flow to Delta via existing broker integrations."
+        ],
+        "features_tested": [
+          "Home page headline and feature list.",
+          "Broker sync table showing Delta account integration.",
+          "Strategy builder description and backtest workflow.",
+          "Trade analytics and P&L breakdown pages.",
+          "No signup or login performed; only public pages reviewed."
+        ],
+        "summary": [
+          "No‑code strategy builder with form‑based leg, strike, stop‑loss and target selection.",
+          "Backtesting on historical data and paper‑trading on live prices.",
+          "Live execution via broker connections (Delta, Upstox, FYERS, etc.) without code.",
+          "Trade analytics dashboard showing P&L, fees, and risk metrics per broker.",
+          "Pricing not disclosed on public pages; free tier appears to exist."
+        ],
+        "supports_algo": "yes"
+      },
+      "url": "https://f9trader.com/",
+      "viable": true,
+      "web": {
+        "google_rating": "Not found",
+        "notes": [
+          "LinkedIn showcase page lists 3 followers.",
+          "Search results include similarly named companies; those were ignored."
+        ],
+        "reviews_count": null,
+        "sentiment": [
+          "No public review aggregates found.",
+          "Trustpilot references unrelated to F9Trader."
+        ]
+      },
+      "ytCheckedAt": "2026-12-14T15:14:58.254Z"
+    },
+    {
+      "_id": "xalgos.in",
+      "date": "2026-12-14",
+      "evaluatedAt": "2026-12-14T14:11:57.272Z",
+      "platform": "Xalgos",
+      "priority": "medium",
+      "score": 6,
+      "social": {
+        "dau_mau": [
+          "Not published"
+        ],
+        "instagram_followers": "1,163 followers (@xalgos.in, handle matches domain, from app report, 14 Dec)",
+        "telegram_members": "155 subscribers (t.me/XALGOGlobal, official XALGOS channel, checked by Claude, 14 Dec)",
+        "youtube_subs": "247 subscribers (@XalgoGlobal, auto-checked 14 Dec)"
+      },
+      "source": "auto",
+      "tech": {
+        "delta_fit": [
+          "Supports crypto market paper‑trading, aligning with Delta's crypto futures.",
+          "Webhook bridge can route signals to Delta's API if integrated.",
+          "Multi‑broker copier includes Indian brokers, useful for cross‑exchange users.",
+          "Provides a ready audience of algo traders who may adopt Delta's products."
+        ],
+        "features_tested": [
+          "Home page, Features overview, Pricing page, Blog articles on MT5 copier and TradingView bridge.",
+          "Company profile on tavily.com for LinkedIn follower count.",
+          "No signup or login was performed; those pages remain untested."
+        ],
+        "summary": [
+          "Automates TradingView strategies via webhooks for live execution.",
+          "Provides MT5 and Indian broker trade copier for multi‑account scaling.",
+          "Offers paper‑trading sandbox for Indian and crypto markets.",
+          "Charges per‑account tiered plans; pricing shown on website.",
+          "No‑code alerts via Telegram; static IP option for secure connections."
+        ],
+        "supports_algo": "yes"
+      },
+      "url": "https://xalgos.in/",
+      "verifiedAt": "2026-12-14T14:17:59Z",
+      "verifiedBy": "Claude",
+      "viable": true,
+      "web": {
+        "google_rating": "Not found",
+        "notes": [
+          "LinkedIn shows 176 followers for X‑ALGO GLOBAL LLP.",
+          "Search results include similarly named companies; those were ignored.",
+          "Trustpilot snippet unrelated to Xalgos; not applicable."
+        ],
+        "reviews_count": null,
+        "sentiment": [
+          "No public review aggregates located.",
+          "Site presents trader testimonials but no third‑party ratings."
+        ]
+      },
+      "ytCheckedAt": "2026-12-14T15:14:58.629Z"
     }
   ]
 }
