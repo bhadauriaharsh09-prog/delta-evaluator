@@ -60,8 +60,8 @@ Optional:
 
 | Name | Default | Meaning |
 |---|---|---|
-| `DAILY_LIMIT` | `20` | new reports per day, for everyone together |
-| `PER_IP_DAILY` | `5` | new reports per day, per visitor |
+| `DAILY_LIMIT` | `20` | new reports per day, for everyone together (live app: 30) |
+| `PER_IP_DAILY` | `5` | new reports per day, per visitor (live app: 10) |
 | `REUSE_DAYS` | `7` | a URL evaluated in the last N days shows the saved report instead of re-researching (the **Re-evaluate** button in a report skips this and runs a fresh evaluation; it counts toward the daily limits) |
 | `GROQ_MODEL` | `openai/gpt-oss-120b` | Groq model id |
 
