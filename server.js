@@ -69,8 +69,13 @@ function withVerified(r, id) {
   const newer = !r.evaluatedAt || !v.checkedAt || new Date(v.checkedAt) >= new Date(r.evaluatedAt);
   const social = { ...(r.social || {}) };
   let used = false;
+  const NET = { telegram_members: 'telegram', instagram_followers: 'instagram', youtube_subs: 'youtube' };
+  const bare = h => String(h || '').toLowerCase().replace(/^@|^(https?:\/\/)?(www\.)?(t\.me|instagram\.com|youtube\.com)\//g, '');
   for (const f of SOCIAL_FIELDS) {
     if (v[f] == null || v[f] === '') continue;
+    // Claude's verified account wins when the report names a different (lookalike) account.
+    const want = v.links && v.links[NET[f]];
+    if (want && !(f === 'youtube_subs' && r.ytCheckedAt) && !String(social[f] || '').toLowerCase().includes(bare(want))) { social[f] = String(v[f]).slice(0, 200); used = true; continue; }
     if (f === 'youtube_subs' && r.ytCheckedAt) continue;          // the app's own YouTube API reading wins
     if (newer || !/\d/.test(String(social[f] || '').split('(')[0])) { social[f] = String(v[f]).slice(0, 200); used = true; }
   }

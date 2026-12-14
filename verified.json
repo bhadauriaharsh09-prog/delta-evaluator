@@ -32,10 +32,16 @@
     "note": "YouTube @CoinDCX confirmed as official (linked from coindcx.com) but subscriber count could not be read; Instagram search snippets showed no fresh count, earlier check kept"
   },
   "delta.exchange": {
-    "checkedAt": "2026-12-07T16:45:27Z",
+    "checkedAt": "2026-12-14T15:26:31Z",
     "telegram_members": "26,103 (t.me/DeltaExchangeIndia, official India group, read from the Telegram page, checked by Claude, 30 Nov)",
     "youtube_subs": "220K (@deltaexchange, verified channel, read from YouTube, checked by Claude, 30 Nov)",
-    "instagram_followers": "Count not verified (app's @delta.exchange is not linked from delta.exchange; the site links @deltaexchangein, whose count is not readable, checked by Claude, 7 Dec)"
+    "instagram_followers": "180K followers (@deltaexchangein, the account linked from delta.exchange, count from user, 14 Dec)",
+    "links": {
+      "telegram": "t.me/deltaexchangeyoutube",
+      "youtube": "@deltaexchange",
+      "instagram": "@deltaexchangein"
+    },
+    "note": "14 Dec: delta.exchange links Instagram @deltaexchangein (the app's @delta.exchange, 29K, is a different account) and YouTube channel UCaw-1cUd74wvEatvZna0TzQ (@deltaexchange). Instagram count 180K given by the user (Instagram not readable by Claude). Telegram: t.me/deltaexchangeyoutube 'Delta Exchange - Crypto F&O Community' (22,354, links Delta's app) and the India group t.me/DeltaExchangeIndia (~26K) are both Delta's."
   },
   "coinswitch.co": {
     "checkedAt": "2026-11-30T10:48:04Z",
