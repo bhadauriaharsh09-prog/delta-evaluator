@@ -120,5 +120,12 @@
     "youtube_subs": "No public channel found (app's @algopulsetrade isn't linked from algopulse.in and couldn't be tied to this platform; none found in search, checked by Claude, 11 Dec)",
     "instagram_followers": "Count not verified (@algopulse.in is the official account linked in the site footer, count not readable, checked by Claude, 11 Dec)",
     "note": "algopulse.in footer links only Instagram @algopulse.in. Telegram and YouTube pages couldn't be fetched (permission not granted in unattended run) and searches showed nothing for those handles, so they couldn't pass the golden rule. Instagram page fetch refused and searches showed no follower count for @algopulse.in."
+  },
+  "xalgos.in": {
+    "checkedAt": "2026-12-14T14:17:59Z",
+    "telegram_members": "155 subscribers (t.me/XALGOGlobal, official XALGOS channel, checked by Claude, 14 Dec)",
+    "youtube_subs": "247 subscribers (@XalgoGlobal, channel links xalgos.in, read from user's screenshot, 14 Dec)",
+    "instagram_followers": "1,163 followers (@xalgos.in, handle matches domain, from app report, 14 Dec)",
+    "note": "Telegram read by Claude from t.me page. YouTube count from the user's browser screenshot (bot reads show no count). Instagram not readable by Claude; app's figure kept, handle matches domain."
   }
 }
