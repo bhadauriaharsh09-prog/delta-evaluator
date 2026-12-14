@@ -75,8 +75,9 @@ function withVerified(r, id) {
     if (v[f] == null || v[f] === '') continue;
     // Claude's verified account wins when the report names a different (lookalike) account.
     const want = v.links && v.links[NET[f]];
-    if (want && !(f === 'youtube_subs' && r.ytCheckedAt) && !String(social[f] || '').toLowerCase().includes(bare(want))) { social[f] = String(v[f]).slice(0, 200); used = true; continue; }
-    if (f === 'youtube_subs' && r.ytCheckedAt) continue;          // the app's own YouTube API reading wins
+    const own = (f === 'youtube_subs' && r.ytCheckedAt) || (f === 'telegram_members' && r.tgCheckedAt);
+    if (want && !own && !String(social[f] || '').toLowerCase().includes(bare(want))) { social[f] = String(v[f]).slice(0, 200); used = true; continue; }
+    if (own) continue;                                           // the app's own fresh reading (YouTube API / Telegram page) wins
     if (newer || !/\d/.test(String(social[f] || '').split('(')[0])) { social[f] = String(v[f]).slice(0, 200); used = true; }
   }
   return used ? { ...r, social, verifiedBy: 'Claude', verifiedAt: v.checkedAt || null } : r;
@@ -634,25 +635,45 @@ function ytHandleFor(id, r) {
   const m = s.match(/(@[A-Za-z0-9_.-]{2,}|channel\/UC[\w-]{20,})/);
   return m ? m[1].replace(/[.]+$/, '') : null;
 }
+function tgHandleFor(id, r) {
+  const v = VERIFIED[id] || {};
+  if (v.links && Object.prototype.hasOwnProperty.call(v.links, 'telegram')) return v.links.telegram ? String(v.links.telegram).replace(/^(https?:\/\/)?(t\.me|telegram\.me)\//i, '') : null;
+  const s = String(v.telegram_members != null && v.telegram_members !== '' ? v.telegram_members : (r.social && r.social.telegram_members) || '');
+  if (!s || /^\s*(No |Not )/i.test(s) || /unconfirmed/i.test(s)) return null;
+  const m = s.match(/t\.me\/(\+?[A-Za-z0-9_-]{4,})/);
+  return m ? m[1] : null;
+}
 const dayMonIST = () => { const d = new Date(Date.now() + 5.5 * 3600e3); return d.getUTCDate() + ' ' + d.toLocaleString('en-US', { month: 'short', timeZone: 'UTC' }); };
 let ytLastRun = 0, ytRunning = false;
 async function refreshYouTube() {
-  if (ytRunning || !YOUTUBE_API_KEY) return;
+  if (ytRunning) return;
   ytRunning = true; ytLastRun = Date.now();
   let n = 0;
   try {
     for (const [id, r] of Object.entries(reports)) {
-      const h = ytHandleFor(id, r); if (!h) continue;
-      const res = await youtubeCount({ handle: h, url: 'https://www.youtube.com/' + h }).catch(() => null);
-      if (res && res.count) {
-        r.social = r.social || {};
-        r.social.youtube_subs = `${res.count} (${h.startsWith('@') ? h : 'youtube.com/' + h}, auto-checked ${dayMonIST()})`;
-        r.ytCheckedAt = new Date().toISOString(); n++;
+      const h = YOUTUBE_API_KEY ? ytHandleFor(id, r) : null;
+      if (h) {
+        const res = await youtubeCount({ handle: h, url: 'https://www.youtube.com/' + h }).catch(() => null);
+        if (res && res.count) {
+          r.social = r.social || {};
+          r.social.youtube_subs = `${res.count} (${h.startsWith('@') ? h : 'youtube.com/' + h}, auto-checked ${dayMonIST()})`;
+          r.ytCheckedAt = new Date().toISOString(); n++;
+        }
+        await new Promise(ok => setTimeout(ok, 300));
       }
-      await new Promise(ok => setTimeout(ok, 300));
+      const t = tgHandleFor(id, r);
+      if (t) {
+        const res = await telegramCount({ handle: t }).catch(() => null);
+        if (res && res.count) {
+          r.social = r.social || {};
+          r.social.telegram_members = `${res.count} (t.me/${t}, auto-checked ${dayMonIST()})`;
+          r.tgCheckedAt = new Date().toISOString(); n++;
+        }
+        await new Promise(ok => setTimeout(ok, 300));
+      }
     }
     if (n) writeJSON(REPORTS_FILE, reports);
-    console.log(`YouTube refresh: updated ${n} platform(s)`);
+    console.log(`Social refresh (YouTube + Telegram): updated ${n} count(s)`);
   } catch (e) { console.log('YouTube refresh failed:', e.message); }
   finally { ytRunning = false; }
 }
@@ -660,6 +681,6 @@ function ytTick() {
   const hour = new Date(Date.now() + 5.5 * 3600e3).getUTCHours();
   if (hour >= 10 && hour <= 20 && Date.now() - ytLastRun >= 2 * 3600e3 - 5 * 60e3) refreshYouTube();
 }
-setTimeout(ytTick, 60e3); setInterval(ytTick, 10 * 60e3);
+setTimeout(refreshYouTube, 60e3); setInterval(ytTick, 10 * 60e3);   // once shortly after each start, then every 2 hours 10 AM–8 PM IST
 
 server.listen(PORT, () => console.log(`Delta evaluator on :${PORT} (data in ${DATA_DIR}, model ${GROQ_MODEL})`));
