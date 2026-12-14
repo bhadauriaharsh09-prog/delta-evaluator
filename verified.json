@@ -92,8 +92,14 @@
     }
   },
   "algoraider.online": {
-    "checkedAt": "2026-11-30T10:48:04Z",
-    "note": "YouTube @Algotheta_ai confirmed as AlgoRaider's channel (links algoraider.online) but count not readable; no browser available this run"
+    "checkedAt": "2026-12-14T15:36:10Z",
+    "note": "14 Dec: algoraider.online links no socials, but algotheta.com (AlgoRaider is AlgoTheta's product, logo hosted there) links YouTube @Algotheta_ai. No Telegram or Instagram found.",
+    "youtube_subs": "Count not verified (@Algotheta_ai is the YouTube of AlgoTheta, AlgoRaider's parent company; linked from algotheta.com, which shows AlgoRaider videos; count comes from the app's YouTube API, checked by Claude, 14 Dec)",
+    "links": {
+      "youtube": "@Algotheta_ai",
+      "telegram": null,
+      "instagram": null
+    }
   },
   "myalgomate.com": {
     "checkedAt": "2026-11-30T10:48:04Z",
@@ -111,7 +117,7 @@
   "apexlive.in": {
     "checkedAt": "2026-12-07T16:45:27Z",
     "youtube_subs": "No public channel found (app's @WuWei is an unrelated FPS gaming channel, checked by Claude, 7 Dec)",
-    "note": "Rechecked on request. apexlive.in is a JS-only 'Algo Deploy Console' page with no readable social links. No official Telegram/Instagram/YouTube found via search; @apex.live.ofc Instagram not visible in any search result; 'Apex Algos' YouTube/site is a different brand. Telegram and Instagram left to the app's values.",
+    "note": "Rechecked on request. apexlive.in is a JS-only 'Algo Deploy Console' page with no readable social links. No official Telegram/Instagram/YouTube found via search; @apex.live.ofc Instagram not visible in any search result; 'Apex Algos' YouTube/site is a different brand. Telegram and Instagram left to the app's values. 14 Dec: YouTube @apexliveofficial \"ApexLIVE\" is an unrelated film/acting channel (NZ); rejected.",
     "instagram_followers": "No public channel found (@apex.live.ofc not linked from apexlive.in and not traceable to Apex Live, checked by Claude, 7 Dec)",
     "links": {
       "telegram": null,
