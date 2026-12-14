@@ -83,9 +83,9 @@ Railway redeploys automatically after you save.
 1. **Generate** adds the URL to a queue. Reports run one at a time to stay inside Groq's free per-minute limit.
 2. **Website:** Tavily reads the homepage, `/pricing` and `/about`.
 3. **Social profiles:** the server finds the platform's own Telegram, Instagram and YouTube links on its website and reads their counts:
-   - **YouTube:** exact subscriber count from the official YouTube Data API (`YOUTUBE_API_KEY`). Without the key it falls back to reading the channel page, which usually hides the number.
-   - **Telegram:** read from the public `t.me` page.
-   - **Instagram:** read from search results when available (Instagram blocks logged-out readers).
+    - **YouTube:** exact subscriber count from the official YouTube Data API (`YOUTUBE_API_KEY`). Without the key it falls back to reading the channel page, which usually hides the number.
+    - **Telegram:** read from the public `t.me` page.
+    - **Instagram:** read from search results when available (Instagram blocks logged-out readers).
 4. **Search:** Tavily searches for features and pricing, reviews (Google, Trustpilot), Reddit, and any social channel whose count wasn't readable.
 5. **Writing:** Groq writes the one-pager as JSON, following the scoring guide calibrated on the 7 existing reports. The server checks and cleans the JSON, then saves it.
 
