@@ -30,22 +30,23 @@
     "ladderAt": "2026-12-14T15:40:00Z"
   },
   "tradzy.in": {
-    "checkedAt": "2026-12-14T15:45:08Z",
-    "telegram_members": "No public channel (Telegram is used only for bot alerts, checked by Claude on Google, 30 Nov)",
-    "instagram_followers": "No public channel found (tradzy.in links no social accounts; @tradzy.in not traceable to Tradzy, checked by Claude, 7 Dec)",
+    "checkedAt": "2026-12-14T15:47:04Z",
+    "telegram_members": "No public channel found (tradzy.in links none; searched by website and brand name, checked by Claude, 14 Dec)",
+    "instagram_followers": "Count not verified (@tradzy.in, \"Tradzy - Your trading, simplified.\", is the official account; Instagram hides the count, checked by Claude, 14 Dec)",
     "youtube_subs": "Count not verified (@Tradzy_in is the official channel; count comes from the app's YouTube API, checked by Claude, 14 Dec)",
     "links": {
       "telegram": null,
       "youtube": "@Tradzy_in",
-      "instagram": null
+      "instagram": "@tradzy.in"
     },
     "needs_human": [
-      "telegram",
-      "instagram"
+      "telegram"
     ],
     "ladderAt": "2026-12-14T15:40:00Z",
     "evidence": {
-      "youtube": "Rung 3: @Tradzy_in (channel UC48W00_tH4-2uJtbIPFMtBQ) handle matches tradzy.in and its description presents the Tradzy trading platform (no-code backtesting, Z-Coins in-app currency); user confirmed Tradzy has YouTube"
+      "youtube": "Rung 3: @Tradzy_in (channel UC48W00_tH4-2uJtbIPFMtBQ) handle matches tradzy.in and its description presents the Tradzy trading platform (no-code backtesting, Z-Coins in-app currency); user confirmed Tradzy has YouTube",
+      "telegram": "Not found: website, other company pages and brand-name searches checked 14 Dec",
+      "instagram": "Rung 3b: handle @tradzy.in matches the domain and the profile is titled \"Tradzy - Your trading, simplified.\" (found by brand search)"
     },
     "note": "14 Dec: YouTube @Tradzy_in confirmed (earlier 7 Dec verdict wrong)."
   },
@@ -130,8 +131,8 @@
     "ladderAt": "2026-12-14T15:40:00Z"
   },
   "sharphaven.in": {
-    "checkedAt": "2026-11-30T10:48:04Z",
-    "youtube_subs": "No public channel (sharphaven.in links no YouTube; @Atikgamers01 is an unrelated gaming channel, checked by Claude, 30 Nov)",
+    "checkedAt": "2026-12-14T15:47:04Z",
+    "youtube_subs": "No public channel found (sharphaven.in links none; searched by website and brand name, checked by Claude, 14 Dec)",
     "note": "Instagram @sharphavenindia confirmed as official (linked from site) but count could not be read",
     "links": {
       "telegram": null,
@@ -139,16 +140,19 @@
       "instagram": "@sharphavenindia"
     },
     "evidence": {
-      "instagram": "Rung 1: linked from sharphaven.in (checked 14 Dec)"
+      "instagram": "Rung 1: linked from sharphaven.in (checked 14 Dec)",
+      "telegram": "Not found: website, other company pages and brand-name searches checked 14 Dec",
+      "youtube": "Not found: website, other company pages and brand-name searches checked 14 Dec"
     },
     "needs_human": [
       "telegram",
       "youtube"
     ],
-    "ladderAt": "2026-12-14T15:40:00Z"
+    "ladderAt": "2026-12-14T15:40:00Z",
+    "telegram_members": "No public channel found (sharphaven.in links none; searched by website and brand name, checked by Claude, 14 Dec)"
   },
   "algoraider.online": {
-    "checkedAt": "2026-12-14T15:36:10Z",
+    "checkedAt": "2026-12-14T15:47:04Z",
     "note": "14 Dec: algoraider.online links no socials, but algotheta.com (AlgoRaider is AlgoTheta's product, logo hosted there) links YouTube @Algotheta_ai. No Telegram or Instagram found.",
     "youtube_subs": "Count not verified (@Algotheta_ai is the YouTube of AlgoTheta, AlgoRaider's parent company; linked from algotheta.com, which shows AlgoRaider videos; count comes from the app's YouTube API, checked by Claude, 14 Dec)",
     "links": {
@@ -157,13 +161,17 @@
       "instagram": null
     },
     "evidence": {
-      "youtube": "Rung 2: linked from algotheta.com, the parent company site that hosts AlgoRaider"
+      "youtube": "Rung 2: linked from algotheta.com, the parent company site that hosts AlgoRaider",
+      "telegram": "Not found: website, other company pages and brand-name searches checked 14 Dec",
+      "instagram": "Not found: website, other company pages and brand-name searches checked 14 Dec"
     },
     "needs_human": [
       "telegram",
       "instagram"
     ],
-    "ladderAt": "2026-12-14T15:40:00Z"
+    "ladderAt": "2026-12-14T15:40:00Z",
+    "telegram_members": "No public channel found (algoraider.online links none; searched by website and brand name, checked by Claude, 14 Dec)",
+    "instagram_followers": "No public channel found (algoraider.online links none; searched by website and brand name, checked by Claude, 14 Dec)"
   },
   "myalgomate.com": {
     "checkedAt": "2026-11-30T10:48:04Z",
@@ -185,10 +193,10 @@
     "note": "Instagram @traderizzz confirmed official via website link, count not readable; no Telegram/YouTube links on site"
   },
   "apexlive.in": {
-    "checkedAt": "2026-12-07T16:45:27Z",
-    "youtube_subs": "No public channel found (app's @WuWei is an unrelated FPS gaming channel, checked by Claude, 7 Dec)",
+    "checkedAt": "2026-12-14T15:47:04Z",
+    "youtube_subs": "No public channel found (apexlive.in links none; @WuWei (gaming) and @apexliveofficial (film) are unrelated, checked by Claude, 14 Dec)",
     "note": "Rechecked on request. apexlive.in is a JS-only 'Algo Deploy Console' page with no readable social links. No official Telegram/Instagram/YouTube found via search; @apex.live.ofc Instagram not visible in any search result; 'Apex Algos' YouTube/site is a different brand. Telegram and Instagram left to the app's values. 14 Dec: YouTube @apexliveofficial \"ApexLIVE\" is an unrelated film/acting channel (NZ); rejected.",
-    "instagram_followers": "No public channel found (@apex.live.ofc not linked from apexlive.in and not traceable to Apex Live, checked by Claude, 7 Dec)",
+    "instagram_followers": "No public channel found (apexlive.in links none; @apex.live.ofc not traceable to Apex Live, checked by Claude, 14 Dec)",
     "links": {
       "telegram": null,
       "youtube": null,
@@ -199,10 +207,16 @@
       "youtube",
       "instagram"
     ],
-    "ladderAt": "2026-12-14T15:40:00Z"
+    "ladderAt": "2026-12-14T15:40:00Z",
+    "telegram_members": "No public channel found (apexlive.in links none; brand searches found only unrelated Apex channels, checked by Claude, 14 Dec)",
+    "evidence": {
+      "telegram": "Not found: website, other company pages and brand-name searches checked 14 Dec",
+      "youtube": "Not found: website, other company pages and brand-name searches checked 14 Dec",
+      "instagram": "Not found: website, other company pages and brand-name searches checked 14 Dec"
+    }
   },
   "algoverve.com": {
-    "checkedAt": "2026-11-30T10:48:04Z",
+    "checkedAt": "2026-12-14T15:47:04Z",
     "note": "Instagram @algo_verve and YouTube @Algo_verve confirmed official via website links, counts not readable; no Telegram link on site",
     "links": {
       "telegram": null,
@@ -211,19 +225,21 @@
     },
     "evidence": {
       "youtube": "Rung 1: linked from algoverve.com (checked 14 Dec)",
-      "instagram": "Rung 1: linked from algoverve.com (checked 14 Dec)"
+      "instagram": "Rung 1: linked from algoverve.com (checked 14 Dec)",
+      "telegram": "Not found: website, other company pages and brand-name searches checked 14 Dec"
     },
     "needs_human": [
       "telegram"
     ],
-    "ladderAt": "2026-12-14T15:40:00Z"
+    "ladderAt": "2026-12-14T15:40:00Z",
+    "telegram_members": "No public channel found (algoverve.com links none; searched by website and brand name, checked by Claude, 14 Dec)"
   },
   "tradecanify.com": {
-    "checkedAt": "2026-12-07T16:45:27Z",
-    "telegram_members": "No public channel (tradecanify.com links no Telegram; t.me/tradecanify shows no channel, checked by Claude, 1 Dec)",
-    "youtube_subs": "Not confirmed (@TradeCanify exists but is not linked from tradecanify.com and its count could not be read; the 2.8M figure could not be verified, checked by Claude, 1 Dec)",
+    "checkedAt": "2026-12-14T15:47:04Z",
+    "telegram_members": "No public channel found (tradecanify.com links none; searched by website and brand name, checked by Claude, 14 Dec)",
+    "youtube_subs": "No public channel found (tradecanify.com links only LinkedIn; @TradeCanify not shown to belong to it, checked by Claude, 14 Dec)",
     "note": "tradecanify.com links only LinkedIn. Instagram @trade_canify (52) not linked from site and no search snippet confirmed it; app value kept",
-    "instagram_followers": "No public channel found (@trade_canify not linked from tradecanify.com, which links only LinkedIn, checked by Claude, 7 Dec)",
+    "instagram_followers": "No public channel found (tradecanify.com links only LinkedIn; @trade_canify not shown to belong to it, checked by Claude, 14 Dec)",
     "links": {
       "telegram": null,
       "youtube": null,
@@ -234,12 +250,17 @@
       "youtube",
       "instagram"
     ],
-    "ladderAt": "2026-12-14T15:40:00Z"
+    "ladderAt": "2026-12-14T15:40:00Z",
+    "evidence": {
+      "telegram": "Not found: website, other company pages and brand-name searches checked 14 Dec",
+      "youtube": "Not found: website, other company pages and brand-name searches checked 14 Dec",
+      "instagram": "Not found: website, other company pages and brand-name searches checked 14 Dec"
+    }
   },
   "algoclear.in": {
-    "checkedAt": "2026-12-07T16:45:27Z",
+    "checkedAt": "2026-12-14T15:47:04Z",
     "note": "Nothing confirmed: algoclear.in, t.me/algoclear and youtube.com/@ProgreenUk could not be fetched (page access not granted in the unattended run); web searches found no Algoclear Telegram, Instagram or YouTube account or counts. @ProgreenUk (728) not shown to belong to Algoclear. App values kept.",
-    "youtube_subs": "No public channel found (app's @ProgreenUk is a UK groundcare supplier, unrelated, checked by Claude, 7 Dec)",
+    "youtube_subs": "No public channel found (algoclear.in links none; @ProgreenUk and the 'algoclear' roof-cleaner videos are unrelated, checked by Claude, 14 Dec)",
     "links": {
       "telegram": null,
       "youtube": null,
@@ -250,7 +271,14 @@
       "youtube",
       "instagram"
     ],
-    "ladderAt": "2026-12-14T15:40:00Z"
+    "ladderAt": "2026-12-14T15:40:00Z",
+    "telegram_members": "No public channel found (algoclear.in links none; searched by website and brand name, checked by Claude, 14 Dec)",
+    "evidence": {
+      "telegram": "Not found: website, other company pages and brand-name searches checked 14 Dec",
+      "youtube": "Not found: website, other company pages and brand-name searches checked 14 Dec",
+      "instagram": "Not found: website, other company pages and brand-name searches checked 14 Dec"
+    },
+    "instagram_followers": "No public channel found (algoclear.in links none; @algoclearltd not shown to be the same business, checked by Claude, 14 Dec)"
   },
   "tradzy.com": {
     "checkedAt": "2026-12-03T08:06:52Z",
@@ -259,10 +287,10 @@
     "note": "tradzy.com redirects to vestiairecollective.com, so the earlier count was Vestiaire Collective's, not Tradzy's. Tradzy's real algo product is tradzy.in; its own Instagram/YouTube couldn't be read in this session."
   },
   "xaulab.in": {
-    "checkedAt": "2026-12-07T16:45:27Z",
+    "checkedAt": "2026-12-14T15:47:04Z",
     "note": "Nothing confirmed: WebFetch of t.me/XAULAB1 and youtube.com/@xaulabin was refused (permission not granted in unattended run); web searches for t.me/XAULAB1, @xaulabin YouTube and @xaulab Instagram returned no matching results. App values kept.",
-    "telegram_members": "No public channel found (t.me/XAULAB1 is a personal contact account, not a channel; not linked from xaulab.in, checked by Claude, 7 Dec)",
-    "instagram_followers": "No public channel found (@xaulab not linked from xaulab.in and not traceable to XauLab, checked by Claude, 7 Dec)",
+    "telegram_members": "No public channel found (xaulab.in links none; searched by website and brand name, checked by Claude, 14 Dec)",
+    "instagram_followers": "No public channel found (xaulab.in links none; searched by website and brand name, checked by Claude, 14 Dec)",
     "youtube_subs": "Count not verified (@xaulabin is titled XauLab but its count is not readable, checked by Claude, 7 Dec)",
     "links": {
       "telegram": null,
@@ -270,7 +298,9 @@
       "instagram": null
     },
     "evidence": {
-      "youtube": "Rung 3: @xaulabin titled XauLab"
+      "youtube": "Rung 3: @xaulabin titled XauLab",
+      "telegram": "Not found: website, other company pages and brand-name searches checked 14 Dec",
+      "instagram": "Not found: website, other company pages and brand-name searches checked 14 Dec"
     },
     "needs_human": [
       "telegram",
@@ -314,10 +344,10 @@
     "ladderAt": "2026-12-14T15:40:00Z"
   },
   "deltabot.algoflows.in": {
-    "checkedAt": "2026-12-14T15:32:04Z",
+    "checkedAt": "2026-12-14T15:47:04Z",
     "telegram_members": "26 members (t.me/+JB1GR9pkkkUzNzFl, \"AlgoFlows & DeltaBTC Community\" group linked from deltabot.algoflows.in, checked by Claude, 14 Dec)",
-    "youtube_subs": "No public channel found (app's 'Shubh Algo' channel not shown to belong to DeltaBot; none found in search, checked by Claude, 9 Dec)",
-    "instagram_followers": "No public channel found (app's @precision.pmd is an unconfirmed, unrelated-looking account; none found in search, checked by Claude, 9 Dec)",
+    "youtube_subs": "No public channel found (site links none; @algoflows is an unrelated US algotrader, checked by Claude, 14 Dec)",
+    "instagram_followers": "No public channel found (deltabot.algoflows.in links none; searched by website and brand name, checked by Claude, 14 Dec)",
     "note": "14 Dec: the site links this Telegram group, titled AlgoFlows & DeltaBTC Community, so it is official. Site links no YouTube or Instagram.",
     "links": {
       "telegram": "t.me/+JB1GR9pkkkUzNzFl",
@@ -325,7 +355,9 @@
       "instagram": null
     },
     "evidence": {
-      "telegram": "Rung 1: linked from deltabot.algoflows.in (checked 14 Dec)"
+      "telegram": "Rung 1: linked from deltabot.algoflows.in (checked 14 Dec)",
+      "youtube": "Not found: website, other company pages and brand-name searches checked 14 Dec",
+      "instagram": "Not found: website, other company pages and brand-name searches checked 14 Dec"
     },
     "needs_human": [
       "youtube",
@@ -334,8 +366,8 @@
     "ladderAt": "2026-12-14T15:40:00Z"
   },
   "algopulse.in": {
-    "checkedAt": "2026-12-14T15:08:11Z",
-    "telegram_members": "No public channel found (t.me/AlgoPulseFXChannel is a different business, AlgoPulse FX gold bot; algopulse.in links no Telegram, checked by Claude, 14 Dec)",
+    "checkedAt": "2026-12-14T15:47:04Z",
+    "telegram_members": "No public channel found (algopulse.in links none; t.me/AlgoPulseFXChannel is a different business (gold bot), checked by Claude, 14 Dec)",
     "youtube_subs": "Count not verified (@algopulsetrade is the official channel, its description links algopulse.in; count not readable, checked by Claude, 14 Dec)",
     "instagram_followers": "Count not verified (@algopulse.in is the official account linked in the site footer; count not readable, checked by Claude, 14 Dec)",
     "note": "14 Dec recheck: YouTube @algopulsetrade description links algopulse.in and describes the same no-code crypto bot, so it is the official channel (11 Dec run wrongly rejected it because the page couldn't be fetched then). t.me/AlgoPulseFXChannel is 'AlgoPulse FX | Gold Bot' (XAUUSD, 3 subscribers), unrelated. Instagram count not readable.",
@@ -346,7 +378,8 @@
     },
     "evidence": {
       "youtube": "Rung 3: @algopulsetrade description links algopulse.in",
-      "instagram": "Rung 1: linked from algopulse.in footer (checked 14 Dec)"
+      "instagram": "Rung 1: linked from algopulse.in footer (checked 14 Dec)",
+      "telegram": "Not found: website, other company pages and brand-name searches checked 14 Dec"
     },
     "needs_human": [
       "telegram"
@@ -377,14 +410,16 @@
       "youtube": "@f9trader",
       "instagram": "@f9trader"
     },
-    "checkedAt": "2026-12-14T15:32:04Z",
+    "checkedAt": "2026-12-14T15:47:04Z",
     "evidence": {
       "youtube": "Rung 1: linked from f9trader.com (checked 14 Dec)",
-      "instagram": "Rung 1: linked from f9trader.com (checked 14 Dec)"
+      "instagram": "Rung 1: linked from f9trader.com (checked 14 Dec)",
+      "telegram": "Not found: website, other company pages and brand-name searches checked 14 Dec"
     },
     "needs_human": [
       "telegram"
     ],
-    "ladderAt": "2026-12-14T15:40:00Z"
+    "ladderAt": "2026-12-14T15:40:00Z",
+    "telegram_members": "No public channel found (f9trader.com links none; searched by website and brand name, checked by Claude, 14 Dec)"
   }
 }
