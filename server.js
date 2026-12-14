@@ -92,7 +92,7 @@ function withVerified(r, id) {
 }
 // A brand-new report whose accounts Claude has not checked yet: hide its unconfirmed Instagram number.
 function markUnchecked(r, id) {
-  if (!r || (VERIFIED[id] && VERIFIED[id].links)) return r;
+  if (!r || r.igSure || (VERIFIED[id] && VERIFIED[id].links)) return r;   // sure of the account: show the number
   const social = { ...(r.social || {}) };
   for (const f of ['instagram_followers']) {                    // Telegram and YouTube are read by the app itself, so they show at once
     const s = String(social[f] || '');
@@ -382,20 +382,20 @@ async function findSocials(siteLinks, brand, host, dMon) {
     for (const p of candidates) {
       let c = null; try { c = await COUNTERS[kind](p); } catch (e) { console.error('[social]', kind, e.message); }
       if (!c) { try { c = await countFromSearch(kind, p); } catch {} }
-      let verified = p.linked;
-      if (!verified) { const bio = await profileBio(kind, p); verified = norm(bio).includes(norm(host)) || norm(p.snippet || '').includes(norm(host)); }
+      let verified = p.linked, sure = p.linked;
+      if (!verified) { const bio = await profileBio(kind, p); sure = norm(bio).includes(norm(host)); verified = sure || norm(p.snippet || '').includes(norm(host)); }
       tried.push(p.url);
-      const r = { p, c, verified };
+      const r = { p, c, verified, sure };
       if (!best || (r.c && !best.c) || (r.verified && !best.verified && !!r.c === !!best.c)) best = r;
       if (r.c && r.verified) break;
     }
     if (!best) { out[kind] = { value: 'No channel found (checked website, 3 web searches)', note: `${kind}: nothing linked from the website or found across searches` }; return; }
-    const { p, c, verified } = best;
+    const { p, c, verified, sure } = best;
     const disp = display(kind, { ...p, name: c && c.name });
     const how = p.linked ? 'linked from website' : verified ? 'found via search, profile mentions the website' : 'found via search';
     const tail = verified ? '' : ', unconfirmed same business';
     out[kind] = c
-      ? { value: `${c.count} (${disp}, ${dMon}${tail})`, note: `${kind}: ${p.url} (${how}), read ${c.count}${c.fromSearch ? ' from a search snippet' : ''}` }
+      ? { sure: !!(sure && !c.fromSearch), value: `${c.count} (${disp}, ${dMon}${tail})`, note: `${kind}: ${p.url} (${how}), read ${c.count}${c.fromSearch ? ' from a search snippet' : ''}` }
       : { value: `Profile found (${disp}${tail}), count not visible`, note: `${kind}: ${p.url} (${how}), count could not be read; also tried ${tried.length} candidate(s)` };
   }));
   return out;
@@ -506,6 +506,7 @@ ${fmt('Reddit search', reddit)}`;
     if (prev) socials[k].value = String(prev) + (/earlier report/.test(prev) ? '' : ' (from earlier report)');
   }
   j.social = { ...(j.social || {}), telegram_members: socials.telegram.value, instagram_followers: socials.instagram.value, youtube_subs: socials.youtube.value };
+  j.igSure = !!socials.instagram.sure;   // true only if the website links the account or its own bio names the website, and the count was read from the profile
   const r = normalize(j, url, date);
   // Consistency: a product whose own summary describes algo/automation can't be "no".
   const sum = r.tech.summary.join(' ');
@@ -529,6 +530,7 @@ function normalize(j, url, date) {
     web: { google_rating: typeof gr === 'number' ? Math.max(0, Math.min(5, gr)) : strOrNull(gr), reviews_count: Number.isFinite(Number(w.reviews_count)) && w.reviews_count !== null && w.reviews_count !== '' ? Number(w.reviews_count) : null,
            sentiment: arr(w.sentiment), notes: arr(w.notes) },
     social: { telegram_members: strOrNull(s.telegram_members), instagram_followers: strOrNull(s.instagram_followers), youtube_subs: strOrNull(s.youtube_subs), dau_mau: arr(s.dau_mau) },
+    igSure: j.igSure === true,
     source: 'auto'
   };
 }
