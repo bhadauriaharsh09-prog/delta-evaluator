@@ -71,6 +71,7 @@ function withVerified(r, id) {
   let used = false;
   for (const f of SOCIAL_FIELDS) {
     if (v[f] == null || v[f] === '') continue;
+    if (f === 'youtube_subs' && r.ytCheckedAt) continue;          // the app's own YouTube API reading wins
     if (newer || !/\d/.test(String(social[f] || '').split('(')[0])) { social[f] = String(v[f]).slice(0, 200); used = true; }
   }
   return used ? { ...r, social, verifiedBy: 'Claude', verifiedAt: v.checkedAt || null } : r;
@@ -616,4 +617,44 @@ const server = http.createServer(async (req, res) => {
     send(res, 500, { error: 'Server error.' });
   }
 });
+// ---------- daily YouTube refresh (every 2 hours, 10 AM–8 PM IST) ----------
+// Re-reads the exact subscriber count for every listed platform's official YouTube channel,
+// using the handle Claude verified (verified.json "links.youtube") or the one named in the report.
+function ytHandleFor(id, r) {
+  const v = VERIFIED[id] || {};
+  if (v.links && Object.prototype.hasOwnProperty.call(v.links, 'youtube')) return v.links.youtube || null;
+  // Claude's verdict wins over the app's own string; never use a channel marked as not found, not confirmed or unconfirmed.
+  const s = String(v.youtube_subs != null && v.youtube_subs !== '' ? v.youtube_subs : (r.social && r.social.youtube_subs) || '');
+  if (!s || /^\s*(No |Not )/i.test(s) || /unconfirmed/i.test(s)) return null;
+  const m = s.match(/(@[A-Za-z0-9_.-]{2,}|channel\/UC[\w-]{20,})/);
+  return m ? m[1].replace(/[.]+$/, '') : null;
+}
+const dayMonIST = () => { const d = new Date(Date.now() + 5.5 * 3600e3); return d.getUTCDate() + ' ' + d.toLocaleString('en-US', { month: 'short', timeZone: 'UTC' }); };
+let ytLastRun = 0, ytRunning = false;
+async function refreshYouTube() {
+  if (ytRunning || !YOUTUBE_API_KEY) return;
+  ytRunning = true; ytLastRun = Date.now();
+  let n = 0;
+  try {
+    for (const [id, r] of Object.entries(reports)) {
+      const h = ytHandleFor(id, r); if (!h) continue;
+      const res = await youtubeCount({ handle: h, url: 'https://www.youtube.com/' + h }).catch(() => null);
+      if (res && res.count) {
+        r.social = r.social || {};
+        r.social.youtube_subs = `${res.count} (${h.startsWith('@') ? h : 'youtube.com/' + h}, auto-checked ${dayMonIST()})`;
+        r.ytCheckedAt = new Date().toISOString(); n++;
+      }
+      await new Promise(ok => setTimeout(ok, 300));
+    }
+    if (n) writeJSON(REPORTS_FILE, reports);
+    console.log(`YouTube refresh: updated ${n} platform(s)`);
+  } catch (e) { console.log('YouTube refresh failed:', e.message); }
+  finally { ytRunning = false; }
+}
+function ytTick() {
+  const hour = new Date(Date.now() + 5.5 * 3600e3).getUTCHours();
+  if (hour >= 10 && hour <= 20 && Date.now() - ytLastRun >= 2 * 3600e3 - 5 * 60e3) refreshYouTube();
+}
+setTimeout(ytTick, 60e3); setInterval(ytTick, 10 * 60e3);
+
 server.listen(PORT, () => console.log(`Delta evaluator on :${PORT} (data in ${DATA_DIR}, model ${GROQ_MODEL})`));
