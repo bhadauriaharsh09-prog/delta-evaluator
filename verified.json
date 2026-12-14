@@ -30,9 +30,9 @@
     "ladderAt": "2026-12-14T15:40:00Z"
   },
   "tradzy.in": {
-    "checkedAt": "2026-12-14T15:47:04Z",
+    "checkedAt": "2026-12-14T16:14:58Z",
     "telegram_members": "No public channel found (tradzy.in links none; searched by website and brand name, checked by Claude, 14 Dec)",
-    "instagram_followers": "Count not verified (@tradzy.in, \"Tradzy - Your trading, simplified.\", is the official account; Instagram hides the count, checked by Claude, 14 Dec)",
+    "instagram_followers": "744 followers (@tradzy.in, read from the public profile by the user's agent, 14 Dec)",
     "youtube_subs": "Count not verified (@Tradzy_in is the official channel; count comes from the app's YouTube API, checked by Claude, 14 Dec)",
     "links": {
       "telegram": null,
@@ -46,7 +46,7 @@
     "evidence": {
       "youtube": "Rung 3: @Tradzy_in (channel UC48W00_tH4-2uJtbIPFMtBQ) handle matches tradzy.in and its description presents the Tradzy trading platform (no-code backtesting, Z-Coins in-app currency); user confirmed Tradzy has YouTube",
       "telegram": "Not found: website, other company pages and brand-name searches checked 14 Dec",
-      "instagram": "Rung 3b: handle @tradzy.in matches the domain and the profile is titled \"Tradzy - Your trading, simplified.\" (found by brand search)"
+      "instagram": "Rung 3b: handle @tradzy.in matches the domain and the profile is titled \"Tradzy - Your trading, simplified.\" (found by brand search); count 744 read from the logged-out public profile by the user's agent, 14 Dec (page metadata said 743)"
     },
     "note": "14 Dec: YouTube @Tradzy_in confirmed (earlier 7 Dec verdict wrong)."
   },
