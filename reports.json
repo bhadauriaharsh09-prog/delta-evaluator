@@ -40,7 +40,7 @@
         ],
         "supports_algo": "yes"
       },
-      "tgCheckedAt": "2026-12-14T16:00:23.399Z",
+      "tgCheckedAt": "2026-12-14T16:39:53.421Z",
       "url": "https://delta.exchange/",
       "verifiedAt": "2026-12-14T15:26:31Z",
       "verifiedBy": "Claude",
@@ -58,7 +58,7 @@
           "Overall sentiment is negative despite strong product features."
         ]
       },
-      "ytCheckedAt": "2026-12-14T16:00:22.836Z"
+      "ytCheckedAt": "2026-12-14T16:39:52.760Z"
     },
     {
       "_id": "coindcx.com",
@@ -98,7 +98,7 @@
         ],
         "supports_algo": "partial"
       },
-      "tgCheckedAt": "2026-12-14T16:00:24.179Z",
+      "tgCheckedAt": "2026-12-14T16:39:54.205Z",
       "url": "https://coindcx.com/",
       "verifiedAt": "2026-11-30T10:48:04Z",
       "verifiedBy": "Claude",
@@ -117,7 +117,7 @@
           "Common complaints about withdrawals and account restrictions."
         ]
       },
-      "ytCheckedAt": "2026-12-14T16:00:23.782Z"
+      "ytCheckedAt": "2026-12-14T16:39:53.764Z"
     },
     {
       "_id": "myalgomate.com",
@@ -155,7 +155,7 @@
         ],
         "supports_algo": "yes"
       },
-      "tgCheckedAt": "2026-12-14T16:00:24.974Z",
+      "tgCheckedAt": "2026-12-14T16:39:54.995Z",
       "url": "https://www.myalgomate.com/",
       "viable": true,
       "web": {
@@ -171,7 +171,7 @@
           "Some feedback mentions limited free trial (7‑day) and need for technical setup."
         ]
       },
-      "ytCheckedAt": "2026-12-14T16:00:24.581Z"
+      "ytCheckedAt": "2026-12-14T16:39:54.572Z"
     },
     {
       "_id": "traderizz.com",
@@ -332,7 +332,7 @@
           "No independent user reviews found; trust signals limited."
         ]
       },
-      "ytCheckedAt": "2026-12-14T16:00:25.348Z"
+      "ytCheckedAt": "2026-12-14T16:39:55.375Z"
     },
     {
       "_id": "coinswitch.co",
@@ -370,7 +370,7 @@
         ],
         "supports_algo": "partial"
       },
-      "tgCheckedAt": "2026-12-14T16:00:26.121Z",
+      "tgCheckedAt": "2026-12-14T16:39:56.179Z",
       "url": "https://coinswitch.co/",
       "viable": true,
       "web": {
@@ -385,7 +385,7 @@
           "Reviews highlight high fees and customer‑service issues."
         ]
       },
-      "ytCheckedAt": "2026-12-14T16:00:25.722Z"
+      "ytCheckedAt": "2026-12-14T16:39:55.740Z"
     },
     {
       "_id": "sharphaven.in",
@@ -588,7 +588,7 @@
         ],
         "supports_algo": "yes"
       },
-      "tgCheckedAt": "2026-12-14T16:00:26.522Z",
+      "tgCheckedAt": "2026-12-14T16:39:56.624Z",
       "url": "https://tradetron.tech/",
       "verifiedAt": "2026-12-07T16:45:27Z",
       "verifiedBy": "Claude",
@@ -647,7 +647,7 @@
         ],
         "supports_algo": "partial"
       },
-      "tgCheckedAt": "2026-12-14T16:00:27.274Z",
+      "tgCheckedAt": "2026-12-14T16:39:57.447Z",
       "url": "https://tredye.com/",
       "viable": true,
       "web": {
@@ -663,7 +663,7 @@
           "Overall perception is cautious due to limited visitor base."
         ]
       },
-      "ytCheckedAt": "2026-12-14T16:00:26.880Z"
+      "ytCheckedAt": "2026-12-14T16:39:56.996Z"
     },
     {
       "_id": "xaulab.in",
@@ -717,7 +717,7 @@
         "reviews_count": null,
         "sentiment": []
       },
-      "ytCheckedAt": "2026-12-14T16:00:27.654Z"
+      "ytCheckedAt": "2026-12-14T16:39:57.793Z"
     },
     {
       "_id": "tradzy.in",
@@ -730,7 +730,7 @@
         "dau_mau": [
           "Not published"
         ],
-        "instagram_followers": "Count not verified (@tradzy.in, \"Tradzy - Your trading, simplified.\", is the official account; Instagram hides the count, checked by Claude, 14 Dec)",
+        "instagram_followers": "744 followers (@tradzy.in, read from the public profile, checked by Claude, 14 Dec)",
         "telegram_members": "No public channel found (tradzy.in links none; searched by website and brand name, checked by Claude, 14 Dec)",
         "youtube_subs": "552 subscribers (@Tradzy_in, auto-checked 14 Dec)"
       },
@@ -758,7 +758,7 @@
         "supports_algo": "yes"
       },
       "url": "https://tradzy.in/",
-      "verifiedAt": "2026-12-14T15:47:04Z",
+      "verifiedAt": "2026-12-14T16:32:37Z",
       "verifiedBy": "Claude",
       "viable": true,
       "web": {
@@ -773,7 +773,7 @@
           "User testimonials highlight improved win rates."
         ]
       },
-      "ytCheckedAt": "2026-12-14T16:00:28.026Z"
+      "ytCheckedAt": "2026-12-14T16:39:58.150Z"
     },
     {
       "_id": "zerodha.com",
@@ -812,7 +812,7 @@
         ],
         "supports_algo": "yes"
       },
-      "tgCheckedAt": "2026-12-14T16:00:28.843Z",
+      "tgCheckedAt": "2026-12-14T16:39:58.966Z",
       "url": "https://zerodha.com/",
       "viable": false,
       "web": {
@@ -828,7 +828,7 @@
           "Mixed sentiment on other sites (3.1/5 on PissedConsumer)."
         ]
       },
-      "ytCheckedAt": "2026-12-14T16:00:28.409Z"
+      "ytCheckedAt": "2026-12-14T16:39:58.524Z"
     },
     {
       "_id": "greenalgo.in",
@@ -869,7 +869,7 @@
         ],
         "supports_algo": "yes"
       },
-      "tgCheckedAt": "2026-12-14T16:00:29.605Z",
+      "tgCheckedAt": "2026-12-14T16:39:59.761Z",
       "url": "https://www.greenalgo.in/",
       "verifiedAt": "2026-12-14T15:32:04Z",
       "verifiedBy": "Claude",
@@ -884,7 +884,7 @@
         "reviews_count": null,
         "sentiment": []
       },
-      "ytCheckedAt": "2026-12-14T16:00:29.207Z"
+      "ytCheckedAt": "2026-12-14T16:39:59.333Z"
     },
     {
       "_id": "deltabot.algoflows.in",
@@ -923,7 +923,7 @@
         ],
         "supports_algo": "yes"
       },
-      "tgCheckedAt": "2026-12-14T16:00:30.025Z",
+      "tgCheckedAt": "2026-12-14T16:40:00.194Z",
       "url": "https://deltabot.algoflows.in/",
       "verifiedAt": "2026-12-14T15:47:04Z",
       "verifiedBy": "Claude",
@@ -995,7 +995,7 @@
           "No negative reviews found in the provided snippets."
         ]
       },
-      "ytCheckedAt": "2026-12-14T16:00:30.401Z"
+      "ytCheckedAt": "2026-12-14T16:40:00.579Z"
     },
     {
       "_id": "f9trader.com",
@@ -1052,7 +1052,7 @@
           "Trustpilot references unrelated to F9Trader."
         ]
       },
-      "ytCheckedAt": "2026-12-14T16:00:30.798Z"
+      "ytCheckedAt": "2026-12-14T16:40:00.951Z"
     },
     {
       "_id": "xalgos.in",
@@ -1091,7 +1091,7 @@
         ],
         "supports_algo": "yes"
       },
-      "tgCheckedAt": "2026-12-14T16:00:31.567Z",
+      "tgCheckedAt": "2026-12-14T16:40:01.765Z",
       "url": "https://xalgos.in/",
       "verifiedAt": "2026-12-14T14:17:59Z",
       "verifiedBy": "Claude",
@@ -1109,7 +1109,7 @@
           "Site presents trader testimonials but no third‑party ratings."
         ]
       },
-      "ytCheckedAt": "2026-12-14T16:00:31.172Z"
+      "ytCheckedAt": "2026-12-14T16:40:01.330Z"
     }
   ]
 }
