@@ -196,7 +196,7 @@ header{position:relative}
 
 <h3>Access</h3>
 <ul>
-<li><b>Anyone:</b> generate, view and download reports (5 per person, 20 total per day).</li>
+<li><b>Anyone:</b> generate, re-evaluate, view and download reports (5 per person, 20 total per day; a re-evaluation counts as one).</li>
 <li><b>Admin:</b> delete, import, and switch the leaderboard public/private.</li>
 </ul>
 
@@ -255,7 +255,7 @@ function rating(v){return v==null||v===''?'—':'★ '+esc(v)+' / 5'}
 function reportHTML(r,forFile){
   const s=Number(r.score)||0,deg=Math.max(0,Math.min(10,s))*36,a=algo(r);r.tech=r.tech||{};r.web=r.web||{};r.social=r.social||{};
   return `<div class="rh"><div><h1>${esc(r.platform)}</h1>${safeUrl(r.url)?`<a href="${esc(safeUrl(r.url))}" target="_blank" rel="noopener">${esc(r.url)}</a>`:esc(r.url)}<small>Evaluated ${dayOnly(r)}</small></div>
-  ${forFile?'':`<div class="row"><button type="button" class="pri" id="pdfBtn">Download PDF</button><button type="button" id="htmlBtn">Download HTML</button>${admin?'<button type="button" id="reBtn" title="Run a fresh evaluation now (updates YouTube and other numbers)">Re-evaluate</button>':''}<button type="button" id="closeBtn">Close report</button></div>`}</div>
+  ${forFile?'':`<div class="row"><button type="button" class="pri" id="pdfBtn">Download PDF</button><button type="button" id="htmlBtn">Download HTML</button><button type="button" id="reBtn" title="Run a fresh evaluation of this platform now">Re-evaluate</button><button type="button" id="closeBtn">Close report</button></div>`}</div>
   <div class="sum"><div class="ring" style="background:conic-gradient(${ringCol(s)} ${deg}deg,#0d1118 0)"><div><span><b>${esc(s)}/10</b><br><small>score</small></span></div></div>
   <div><div class="chips"><span class="verd ${r.viable?'vd-yes':'vd-no'}">${r.viable?'Viable':'Not viable'}</span><span class="prio p-${esc(r.priority)}">Priority: ${esc(r.priority)}</span></div>
   <div class="rec">${r.viable?'Recommended for Delta algo-collab outreach.':'Do not pursue for Delta integration now.'}</div></div></div>
@@ -282,7 +282,7 @@ function openReport(id,quiet){
   $('htmlBtn').onclick=()=>dlHTML(r);$('pdfBtn').onclick=()=>dlPDF(r);
   if($('reBtn'))$('reBtn').onclick=async()=>{if(!await ask('Run a fresh evaluation of '+(r.platform||r.url)+' now? It replaces this report when done.'))return;
     try{const j=await api('/api/generate',{method:'POST',body:JSON.stringify({url:r.url,force:true})});el.hidden=true;openId=null;
-      if(j.reused){toast('Could not re-run (sign in as admin).');return}
+      if(j.reused){toast('Could not re-run right now.');return}
       $('genBtn').disabled=true;try{localStorage.setItem('lastJob',j.job.id)}catch{}showProg(j.job);poll(j.job.id);window.scrollTo({top:0,behavior:'smooth'});toast('Re-evaluating…')}catch(err){toast(err.message)}};
   if(!quiet)el.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
 }
