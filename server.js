@@ -556,7 +556,7 @@ const server = http.createServer(async (req, res) => {
       if (!url) return send(res, 400, { error: 'That does not look like a public website URL.' });
       const rid = idFor(url);
       const existing = reports[rid];
-      if (existing && !body.force && Date.now() - Date.parse(existing.evaluatedAt || existing.date) < REUSE_DAYS * 86400e3)
+      if (existing && !(body.force && isAdmin(req)) && Date.now() - Date.parse(existing.evaluatedAt || existing.date) < REUSE_DAYS * 86400e3)
         return send(res, 200, { reused: true, reportId: rid });
       for (const j of jobs.values()) if (idFor(j.url) === rid && (j.status === 'queued' || j.status === 'researching')) return send(res, 200, { job: publicJob(j) });
       rollUsage();
