@@ -90,11 +90,11 @@ function withVerified(r, id) {
   }
   return used ? { ...r, social, verifiedBy: 'Claude', verifiedAt: v.checkedAt || null } : r;
 }
-// A brand-new report whose accounts Claude has not checked yet: label its numbers so they don't look verified.
+// A brand-new report whose accounts Claude has not checked yet: hide its unconfirmed Instagram number.
 function markUnchecked(r, id) {
   if (!r || (VERIFIED[id] && VERIFIED[id].links)) return r;
   const social = { ...(r.social || {}) };
-  for (const f of SOCIAL_FIELDS) {
+  for (const f of ['instagram_followers']) {                    // Telegram and YouTube are read by the app itself, so they show at once
     const s = String(social[f] || '');
     if (/^\s*[\d.,]+\s?[KMB]?\b/.test(s)) { const h = s.match(/\((@[^,)]+|t\.me\/[^,)]+)/); social[f] = 'Awaiting Claude check' + (h ? ` (${h[1]})` : ''); }
   }
