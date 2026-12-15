@@ -58,9 +58,9 @@
     "lastTriedAt": "2026-12-15T06:28:20Z"
   },
   "tradetron.tech": {
-    "checkedAt": "2026-12-15T04:44:57Z",
+    "checkedAt": "2026-12-15T06:35:29Z",
     "instagram_followers": "13 followers (@tradetron.us, read from the public profile, checked by Claude, 15 Dec)",
-    "telegram_members": "616 (t.me/tradetron_official, read from the Telegram page, checked by Claude, 30 Nov)",
+    "telegram_members": "748 members (t.me/tradetron_official, checked by Claude, 15 Dec)",
     "links": {
       "telegram": "t.me/tradetron_official",
       "instagram": "@tradetron.us"
@@ -91,9 +91,9 @@
     "igCheckedAt": "2026-12-15T04:44:57Z"
   },
   "coindcx.com": {
-    "checkedAt": "2026-12-15T04:44:57Z",
+    "checkedAt": "2026-12-15T06:35:29Z",
     "instagram_followers": "133K followers (@coindcxofficial, read from the public profile, checked by Claude, 15 Dec)",
-    "telegram_members": "19,206 (t.me/CoinDCX, CoinDCX Pro Community group, verified; announcements channel t.me/coindcx_announcements has 183,594 subscribers, checked by Claude, 30 Nov)",
+    "telegram_members": "18,685 members (t.me/CoinDCX, checked by Claude, 15 Dec)",
     "note": "YouTube @CoinDCX confirmed as official (linked from coindcx.com) but subscriber count could not be read; Instagram search snippets showed no fresh count, earlier check kept",
     "links": {
       "telegram": "t.me/CoinDCX",
@@ -110,8 +110,8 @@
     "igCheckedAt": "2026-12-15T04:44:57Z"
   },
   "delta.exchange": {
-    "checkedAt": "2026-12-15T04:44:57Z",
-    "telegram_members": "26,103 (t.me/DeltaExchangeIndia, official India group, read from the Telegram page, checked by Claude, 30 Nov)",
+    "checkedAt": "2026-12-15T06:35:29Z",
+    "telegram_members": "25,968 members (t.me/DeltaExchangeIndia, checked by Claude, 15 Dec)",
     "youtube_subs": "220K (@deltaexchange, verified channel, read from YouTube, checked by Claude, 30 Nov)",
     "instagram_followers": "187K followers (@deltaexchangein, read from the public profile, checked by Claude, 15 Dec)",
     "links": {
@@ -130,8 +130,8 @@
     "igCheckedAt": "2026-12-15T04:44:57Z"
   },
   "coinswitch.co": {
-    "checkedAt": "2026-12-15T04:51:39Z",
-    "telegram_members": "28,743 (t.me/coinswitch_updates, verified channel linked from coinswitch.co, checked by Claude, 30 Nov)",
+    "checkedAt": "2026-12-15T06:35:29Z",
+    "telegram_members": "28,774 subscribers (t.me/coinswitch_updates, checked by Claude, 15 Dec)",
     "note": "YouTube and Instagram counts could not be read (no browser; search snippets had no count) 14 Dec: coinswitch.co links youtube.com/c/coinswitchkuber = @coinswitch (channel UCcut1207KRCj6McKa9AHA2g).",
     "links": {
       "telegram": "t.me/coinswitch_updates",
@@ -196,7 +196,7 @@
     "lastTriedAt": "2026-12-15T04:27:12Z"
   },
   "myalgomate.com": {
-    "checkedAt": "2026-12-15T04:44:57Z",
+    "checkedAt": "2026-12-15T06:35:29Z",
     "note": "t.me/myalgomate, @myalgomate (IG, YouTube) confirmed official via website links, but no counts readable; no browser available this run",
     "links": {
       "telegram": "t.me/myalgomate",
@@ -372,8 +372,8 @@
     "lastTriedAt": "2026-12-15T06:28:20Z"
   },
   "zerodha.com": {
-    "checkedAt": "2026-12-15T04:44:57Z",
-    "telegram_members": "53.9K subscribers (t.me/zerodhain, checked by Claude, 4 Dec)",
+    "checkedAt": "2026-12-15T06:35:29Z",
+    "telegram_members": "53,107 subscribers (t.me/zerodhain, checked by Claude, 15 Dec)",
     "youtube_subs": "772K subscribers (@zerodhaonline, checked by Claude, 4 Dec)",
     "note": "Instagram @zerodhaonline follower count couldn't be read (no search snippet showed it; WebFetch of instagram not available). YouTube count is from vidIQ stats page for @zerodhaonline (dated 7 Nov 2026) because youtube.com fetch was refused.",
     "links": {
@@ -520,7 +520,7 @@
     "note": "14 Dec: CryptoArth (Dematade Algo Technology Solutions). Instagram 642K came from the app evaluation and is unconfirmed; please check instagram.com/cryptoarth."
   },
   "groww.in": {
-    "checkedAt": "2026-12-15T04:44:57Z",
+    "checkedAt": "2026-12-15T06:35:29Z",
     "ladderAt": "2026-12-14T17:56:55Z",
     "links": {
       "telegram": "t.me/GrowwHQ",
@@ -534,7 +534,8 @@
     },
     "lastTriedAt": "2026-12-15T06:28:20Z",
     "instagram_followers": "1.6M followers (@groww_official, read from the public profile, checked by Claude, 15 Dec)",
-    "igCheckedAt": "2026-12-15T04:44:57Z"
+    "igCheckedAt": "2026-12-15T04:44:57Z",
+    "telegram_members": "114,526 subscribers (t.me/GrowwHQ, checked by Claude, 15 Dec)"
   },
   "sahi.com": {
     "checkedAt": "2026-12-15T06:30:31Z",
