@@ -17,8 +17,8 @@
     "lastTriedAt": "2026-12-15T04:27:12Z"
   },
   "algorooms.com": {
-    "checkedAt": "2026-12-15T04:27:12Z",
-    "instagram_followers": "367 (@algorooms.official, official account, checked by Claude on Google, 30 Nov)",
+    "checkedAt": "2026-12-15T04:44:57Z",
+    "instagram_followers": "392 followers (@algorooms.official, read from the public profile, checked by Claude, 15 Dec)",
     "telegram_members": "108,688 subscribers (t.me/thetagainers, checked by Claude, 15 Dec)",
     "links": {
       "telegram": "t.me/thetagainers",
@@ -29,7 +29,8 @@
       "instagram": "Earlier check (30 Nov): @algorooms.official"
     },
     "ladderAt": "2026-12-14T15:40:00Z",
-    "lastTriedAt": "2026-12-15T04:27:12Z"
+    "lastTriedAt": "2026-12-15T04:27:12Z",
+    "igCheckedAt": "2026-12-15T04:44:57Z"
   },
   "tradzy.in": {
     "checkedAt": "2026-12-14T16:32:37Z",
@@ -55,8 +56,8 @@
     "lastTriedAt": "2026-12-15T04:27:12Z"
   },
   "tradetron.tech": {
-    "checkedAt": "2026-12-07T16:45:27Z",
-    "instagram_followers": "Count not verified (app's @tradetron_in is not linked from tradetron.tech; the site links @tradetron.us, whose count is not readable, checked by Claude, 7 Dec)",
+    "checkedAt": "2026-12-15T04:44:57Z",
+    "instagram_followers": "13 followers (@tradetron.us, read from the public profile, checked by Claude, 15 Dec)",
     "telegram_members": "616 (t.me/tradetron_official, read from the Telegram page, checked by Claude, 30 Nov)",
     "links": {
       "telegram": "t.me/tradetron_official",
@@ -68,11 +69,12 @@
       "telegram": "Earlier check (30 Nov): t.me/tradetron_official read from Telegram"
     },
     "ladderAt": "2026-12-14T15:40:00Z",
-    "lastTriedAt": "2026-12-15T04:27:12Z"
+    "lastTriedAt": "2026-12-15T04:27:12Z",
+    "igCheckedAt": "2026-12-15T04:44:57Z"
   },
   "streak.tech": {
-    "checkedAt": "2026-11-29T19:40:00Z",
-    "instagram_followers": "5,268 (@streak.tech, official account, checked by Claude on Google, 30 Nov)",
+    "checkedAt": "2026-12-15T04:44:57Z",
+    "instagram_followers": "5,246 followers (@streak.tech, read from the public profile, checked by Claude, 15 Dec)",
     "telegram_members": "6,626 (t.me/Streaktech, read from the Telegram page, checked by Claude, 30 Nov)",
     "links": {
       "telegram": "t.me/Streaktech",
@@ -83,11 +85,12 @@
       "instagram": "Earlier check (30 Nov): @streak.tech"
     },
     "ladderAt": "2026-12-14T15:40:00Z",
-    "lastTriedAt": "2026-12-15T04:27:12Z"
+    "lastTriedAt": "2026-12-15T04:27:12Z",
+    "igCheckedAt": "2026-12-15T04:44:57Z"
   },
   "coindcx.com": {
-    "checkedAt": "2026-11-30T10:48:04Z",
-    "instagram_followers": "134.4K (@coindcxofficial, official account, checked by Claude on Google, 30 Nov)",
+    "checkedAt": "2026-12-15T04:44:57Z",
+    "instagram_followers": "133K followers (@coindcxofficial, read from the public profile, checked by Claude, 15 Dec)",
     "telegram_members": "19,206 (t.me/CoinDCX, CoinDCX Pro Community group, verified; announcements channel t.me/coindcx_announcements has 183,594 subscribers, checked by Claude, 30 Nov)",
     "note": "YouTube @CoinDCX confirmed as official (linked from coindcx.com) but subscriber count could not be read; Instagram search snippets showed no fresh count, earlier check kept",
     "links": {
@@ -101,13 +104,14 @@
       "instagram": "Rung 1: linked from coindcx.com (checked 14 Dec)"
     },
     "ladderAt": "2026-12-14T15:40:00Z",
-    "lastTriedAt": "2026-12-15T04:27:12Z"
+    "lastTriedAt": "2026-12-15T04:27:12Z",
+    "igCheckedAt": "2026-12-15T04:44:57Z"
   },
   "delta.exchange": {
-    "checkedAt": "2026-12-14T15:26:31Z",
+    "checkedAt": "2026-12-15T04:44:57Z",
     "telegram_members": "26,103 (t.me/DeltaExchangeIndia, official India group, read from the Telegram page, checked by Claude, 30 Nov)",
     "youtube_subs": "220K (@deltaexchange, verified channel, read from YouTube, checked by Claude, 30 Nov)",
-    "instagram_followers": "180K followers (@deltaexchangein, the account linked from delta.exchange, count from user, 14 Dec)",
+    "instagram_followers": "187K followers (@deltaexchangein, read from the public profile, checked by Claude, 15 Dec)",
     "links": {
       "telegram": "t.me/DeltaExchangeIndia",
       "youtube": "@deltaexchange",
@@ -120,7 +124,8 @@
       "instagram": "Rung 1: linked from delta.exchange (checked 14 Dec)"
     },
     "ladderAt": "2026-12-14T15:40:00Z",
-    "lastTriedAt": "2026-12-15T04:27:12Z"
+    "lastTriedAt": "2026-12-15T04:27:12Z",
+    "igCheckedAt": "2026-12-15T04:44:57Z"
   },
   "coinswitch.co": {
     "checkedAt": "2026-11-30T10:48:04Z",
@@ -140,7 +145,7 @@
     "lastTriedAt": "2026-12-15T04:27:12Z"
   },
   "sharphaven.in": {
-    "checkedAt": "2026-12-14T15:47:04Z",
+    "checkedAt": "2026-12-15T04:44:57Z",
     "youtube_subs": "No public channel found (sharphaven.in links none; searched by website and brand name, checked by Claude, 14 Dec)",
     "note": "Instagram @sharphavenindia confirmed as official (linked from site) but count could not be read",
     "links": {
@@ -159,7 +164,9 @@
     ],
     "ladderAt": "2026-12-14T15:40:00Z",
     "telegram_members": "No public channel found (sharphaven.in links none; searched by website and brand name, checked by Claude, 14 Dec)",
-    "lastTriedAt": "2026-12-15T04:27:12Z"
+    "lastTriedAt": "2026-12-15T04:27:12Z",
+    "instagram_followers": "7,485 followers (@sharphavenindia, read from the public profile, checked by Claude, 15 Dec)",
+    "igCheckedAt": "2026-12-15T04:44:57Z"
   },
   "algoraider.online": {
     "checkedAt": "2026-12-14T15:47:04Z",
@@ -185,7 +192,7 @@
     "lastTriedAt": "2026-12-15T04:27:12Z"
   },
   "myalgomate.com": {
-    "checkedAt": "2026-12-15T04:27:12Z",
+    "checkedAt": "2026-12-15T04:44:57Z",
     "note": "t.me/myalgomate, @myalgomate (IG, YouTube) confirmed official via website links, but no counts readable; no browser available this run",
     "links": {
       "telegram": "t.me/myalgomate",
@@ -199,10 +206,12 @@
     },
     "ladderAt": "2026-12-14T15:40:00Z",
     "lastTriedAt": "2026-12-15T04:27:12Z",
-    "telegram_members": "1,779 subscribers (t.me/myalgomate, checked by Claude, 15 Dec)"
+    "telegram_members": "1,779 subscribers (t.me/myalgomate, checked by Claude, 15 Dec)",
+    "instagram_followers": "350 followers (@myalgomate, read from the public profile, checked by Claude, 15 Dec)",
+    "igCheckedAt": "2026-12-15T04:44:57Z"
   },
   "traderizz.com": {
-    "checkedAt": "2026-12-15T04:27:12Z",
+    "checkedAt": "2026-12-15T04:44:57Z",
     "note": "15 Dec: Instagram @traderizzz linked from traderizz.com/contact. Homepage could not be fetched by Claude; no Telegram/YouTube found.",
     "lastTriedAt": "2026-12-15T04:27:12Z",
     "links": {
@@ -222,7 +231,8 @@
     "ladderAt": "2026-12-15T04:27:12Z",
     "telegram_members": "No public channel found (traderizz.com/contact links only Instagram; searched by website and brand name, checked by Claude, 15 Dec)",
     "youtube_subs": "No public channel found (traderizz.com/contact links only Instagram; searched by website and brand name, checked by Claude, 15 Dec)",
-    "instagram_followers": "Count not verified (@traderizzz is the official account, count not readable, checked by Claude, 15 Dec)"
+    "instagram_followers": "1 follower (@traderizzz, read from the public profile, checked by Claude, 15 Dec)",
+    "igCheckedAt": "2026-12-15T04:44:57Z"
   },
   "apexlive.in": {
     "checkedAt": "2026-12-14T15:47:04Z",
@@ -343,7 +353,7 @@
     "lastTriedAt": "2026-12-15T04:27:12Z"
   },
   "zerodha.com": {
-    "checkedAt": "2026-12-04T06:27:57Z",
+    "checkedAt": "2026-12-15T04:44:57Z",
     "telegram_members": "53.9K subscribers (t.me/zerodhain, checked by Claude, 4 Dec)",
     "youtube_subs": "772K subscribers (@zerodhaonline, checked by Claude, 4 Dec)",
     "note": "Instagram @zerodhaonline follower count couldn't be read (no search snippet showed it; WebFetch of instagram not available). YouTube count is from vidIQ stats page for @zerodhaonline (dated 7 Nov 2026) because youtube.com fetch was refused.",
@@ -358,7 +368,9 @@
       "instagram": "Rung 1: linked from zerodha.com (checked 14 Dec)"
     },
     "ladderAt": "2026-12-14T15:40:00Z",
-    "lastTriedAt": "2026-12-15T04:27:12Z"
+    "lastTriedAt": "2026-12-15T04:27:12Z",
+    "instagram_followers": "333K followers (@zerodhaonline, read from the public profile, checked by Claude, 15 Dec)",
+    "igCheckedAt": "2026-12-15T04:44:57Z"
   },
   "greenalgo.in": {
     "checkedAt": "2026-12-15T04:27:12Z",
@@ -403,10 +415,10 @@
     "lastTriedAt": "2026-12-15T04:27:12Z"
   },
   "algopulse.in": {
-    "checkedAt": "2026-12-14T15:47:04Z",
+    "checkedAt": "2026-12-15T04:44:57Z",
     "telegram_members": "No public channel found (algopulse.in links none; t.me/AlgoPulseFXChannel is a different business (gold bot), checked by Claude, 14 Dec)",
     "youtube_subs": "Count not verified (@algopulsetrade is the official channel, its description links algopulse.in; count not readable, checked by Claude, 14 Dec)",
-    "instagram_followers": "Count not verified (@algopulse.in is the official account linked in the site footer; count not readable, checked by Claude, 14 Dec)",
+    "instagram_followers": "27 followers (@algopulse.in, read from the public profile, checked by Claude, 15 Dec)",
     "note": "14 Dec recheck: YouTube @algopulsetrade description links algopulse.in and describes the same no-code crypto bot, so it is the official channel (11 Dec run wrongly rejected it because the page couldn't be fetched then). t.me/AlgoPulseFXChannel is 'AlgoPulse FX | Gold Bot' (XAUUSD, 3 subscribers), unrelated. Instagram count not readable.",
     "links": {
       "telegram": null,
@@ -422,13 +434,14 @@
       "telegram"
     ],
     "ladderAt": "2026-12-14T15:40:00Z",
-    "lastTriedAt": "2026-12-15T04:27:12Z"
+    "lastTriedAt": "2026-12-15T04:27:12Z",
+    "igCheckedAt": "2026-12-15T04:44:57Z"
   },
   "xalgos.in": {
-    "checkedAt": "2026-12-15T04:27:12Z",
+    "checkedAt": "2026-12-15T04:44:57Z",
     "telegram_members": "155 subscribers (t.me/XALGOGlobal, checked by Claude, 15 Dec)",
     "youtube_subs": "247 subscribers (@XalgoGlobal, channel links xalgos.in, read from user's screenshot, 14 Dec)",
-    "instagram_followers": "1,163 followers (@xalgos.in, handle matches domain, from app report, 14 Dec)",
+    "instagram_followers": "1,164 followers (@xalgos.in, read from the public profile, checked by Claude, 15 Dec)",
     "note": "Telegram read by Claude from t.me page. YouTube count from the user's browser screenshot (bot reads show no count). Instagram not readable by Claude; app's figure kept, handle matches domain.",
     "links": {
       "telegram": "t.me/XALGOGlobal",
@@ -441,7 +454,8 @@
       "instagram": "Rung 3 (weak): handle @xalgos.in matches the domain; app report"
     },
     "ladderAt": "2026-12-14T15:40:00Z",
-    "lastTriedAt": "2026-12-15T04:27:12Z"
+    "lastTriedAt": "2026-12-15T04:27:12Z",
+    "igCheckedAt": "2026-12-15T04:44:57Z"
   },
   "f9trader.com": {
     "links": {
@@ -449,7 +463,7 @@
       "youtube": "@f9trader",
       "instagram": "@f9trader"
     },
-    "checkedAt": "2026-12-14T15:47:04Z",
+    "checkedAt": "2026-12-15T04:44:57Z",
     "evidence": {
       "youtube": "Rung 1: linked from f9trader.com (checked 14 Dec)",
       "instagram": "Rung 1: linked from f9trader.com (checked 14 Dec)",
@@ -460,7 +474,9 @@
     ],
     "ladderAt": "2026-12-14T15:40:00Z",
     "telegram_members": "No public channel found (f9trader.com links none; searched by website and brand name, checked by Claude, 14 Dec)",
-    "lastTriedAt": "2026-12-15T04:27:12Z"
+    "lastTriedAt": "2026-12-15T04:27:12Z",
+    "instagram_followers": "1 follower (@f9trader, read from the public profile, checked by Claude, 15 Dec)",
+    "igCheckedAt": "2026-12-15T04:44:57Z"
   },
   "cryptoarth.in": {
     "checkedAt": "2026-12-14T17:56:55Z",
@@ -485,7 +501,7 @@
     "note": "14 Dec: CryptoArth (Dematade Algo Technology Solutions). Instagram 642K came from the app evaluation and is unconfirmed; please check instagram.com/cryptoarth."
   },
   "groww.in": {
-    "checkedAt": "2026-12-15T04:27:12Z",
+    "checkedAt": "2026-12-15T04:44:57Z",
     "ladderAt": "2026-12-14T17:56:55Z",
     "links": {
       "telegram": "t.me/GrowwHQ",
@@ -497,7 +513,9 @@
       "youtube": "Rung 1: linked from groww.in footer (14 Dec)",
       "telegram": "Rung 3a: t.me/GrowwHQ description says 'The official Telegram channel for Groww' and lists the Groww website (checked 15 Dec)"
     },
-    "lastTriedAt": "2026-12-15T04:27:12Z"
+    "lastTriedAt": "2026-12-15T04:27:12Z",
+    "instagram_followers": "1.6M followers (@groww_official, read from the public profile, checked by Claude, 15 Dec)",
+    "igCheckedAt": "2026-12-15T04:44:57Z"
   },
   "sahi.com": {
     "checkedAt": "2026-12-15T04:27:12Z",
