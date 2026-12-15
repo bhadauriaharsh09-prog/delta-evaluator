@@ -542,14 +542,25 @@
     "igCheckedAt": "2026-12-15T04:51:39Z"
   },
   "algobulls.com": {
-    "checkedAt": "2026-12-15T05:32:11Z",
+    "checkedAt": "2026-12-15T05:33:46Z",
     "note": "15 Dec: algobulls.com links no Telegram (only YouTube, X, Instagram, LinkedIn, Facebook, GitHub, Slack). The app's search had picked t.me/gocareers (Go Careers, an intern/job-updates channel, 77,159 subscribers), which is not AlgoBulls; removed at the user's request.",
     "links": {
-      "telegram": null
+      "telegram": null,
+      "youtube": "@AlgoBulls",
+      "instagram": "@algobulls"
     },
     "evidence": {
-      "telegram": "Not found: algobulls.com links none; t.me/gocareers checked 15 Dec and is a job-updates channel unrelated to AlgoBulls"
+      "telegram": "Not found: algobulls.com links none; t.me/gocareers checked 15 Dec and is a job-updates channel unrelated to AlgoBulls",
+      "youtube": "Rung 1: linked from algobulls.com footer (youtube.com/c/AlgoBulls = @AlgoBulls, channel UCuuNzoICTKC6t-H5XwUImmg)",
+      "instagram": "Rung 1: linked from algobulls.com footer (instagram.com/algobulls)"
     },
-    "telegram_members": "No channel found (algobulls.com links none; t.me/gocareers is a job-updates channel, not AlgoBulls, checked by Claude, 15 Dec)"
+    "telegram_members": "No channel found (algobulls.com links none; t.me/gocareers is a job-updates channel, not AlgoBulls, checked by Claude, 15 Dec)",
+    "youtube_subs": "Count not verified (@AlgoBulls is the official channel, count comes from the app's YouTube API, checked by Claude, 15 Dec)",
+    "instagram_followers": "Count not verified (@algobulls is the official account, count not readable, checked by Claude, 15 Dec)",
+    "needs_human": [
+      "telegram"
+    ],
+    "ladderAt": "2026-12-15T05:33:46Z",
+    "lastTriedAt": "2026-12-15T05:33:46Z"
   }
 }
