@@ -40,9 +40,9 @@
         ],
         "supports_algo": "yes"
       },
-      "tgCheckedAt": "2026-12-15T04:52:57.466Z",
+      "tgCheckedAt": "2026-12-15T06:36:48.509Z",
       "url": "https://delta.exchange/",
-      "verifiedAt": "2026-12-15T04:44:57Z",
+      "verifiedAt": "2026-12-15T06:35:29Z",
       "verifiedBy": "Claude",
       "viable": true,
       "web": {
@@ -58,7 +58,7 @@
           "Overall sentiment is negative despite strong product features."
         ]
       },
-      "ytCheckedAt": "2026-12-15T04:52:56.901Z"
+      "ytCheckedAt": "2026-12-15T06:36:47.935Z"
     },
     {
       "_id": "coindcx.com",
@@ -72,7 +72,7 @@
           "Not published"
         ],
         "instagram_followers": "133K followers (@coindcxofficial, read from the public profile, checked by Claude, 15 Dec)",
-        "telegram_members": "18,690 members (t.me/CoinDCX, auto-checked 15 Dec)",
+        "telegram_members": "18,685 members (t.me/CoinDCX, auto-checked 15 Dec)",
         "youtube_subs": "211K subscribers (@CoinDCX, auto-checked 15 Dec)"
       },
       "source": "auto",
@@ -98,9 +98,9 @@
         ],
         "supports_algo": "partial"
       },
-      "tgCheckedAt": "2026-12-15T04:52:58.242Z",
+      "tgCheckedAt": "2026-12-15T06:36:49.274Z",
       "url": "https://coindcx.com/",
-      "verifiedAt": "2026-12-15T04:44:57Z",
+      "verifiedAt": "2026-12-15T06:35:29Z",
       "verifiedBy": "Claude",
       "viable": false,
       "web": {
@@ -117,7 +117,7 @@
           "Common complaints about withdrawals and account restrictions."
         ]
       },
-      "ytCheckedAt": "2026-12-15T04:52:57.844Z"
+      "ytCheckedAt": "2026-12-15T06:36:48.880Z"
     },
     {
       "_id": "myalgomate.com",
@@ -155,9 +155,9 @@
         ],
         "supports_algo": "yes"
       },
-      "tgCheckedAt": "2026-12-15T04:52:58.995Z",
+      "tgCheckedAt": "2026-12-15T06:36:50.041Z",
       "url": "https://www.myalgomate.com/",
-      "verifiedAt": "2026-12-15T04:44:57Z",
+      "verifiedAt": "2026-12-15T06:35:29Z",
       "verifiedBy": "Claude",
       "viable": true,
       "web": {
@@ -173,7 +173,7 @@
           "Some feedback mentions limited free trial (7‑day) and need for technical setup."
         ]
       },
-      "ytCheckedAt": "2026-12-15T04:52:58.602Z"
+      "ytCheckedAt": "2026-12-15T06:36:49.648Z"
     },
     {
       "_id": "traderizz.com",
@@ -336,7 +336,7 @@
           "No independent user reviews found; trust signals limited."
         ]
       },
-      "ytCheckedAt": "2026-12-15T04:52:59.368Z"
+      "ytCheckedAt": "2026-12-15T06:36:50.411Z"
     },
     {
       "_id": "coinswitch.co",
@@ -350,7 +350,7 @@
           "Not published"
         ],
         "instagram_followers": "160K followers (@coinswitch_co, read from the public profile, checked by Claude, 15 Dec)",
-        "telegram_members": "28,771 subscribers (t.me/coinswitch_updates, auto-checked 15 Dec)",
+        "telegram_members": "28,774 subscribers (t.me/coinswitch_updates, auto-checked 15 Dec)",
         "youtube_subs": "243K subscribers (@coinswitch, auto-checked 15 Dec)"
       },
       "source": "auto",
@@ -374,9 +374,9 @@
         ],
         "supports_algo": "partial"
       },
-      "tgCheckedAt": "2026-12-15T04:53:00.132Z",
+      "tgCheckedAt": "2026-12-15T06:36:51.178Z",
       "url": "https://coinswitch.co/",
-      "verifiedAt": "2026-12-15T04:51:39Z",
+      "verifiedAt": "2026-12-15T06:35:29Z",
       "verifiedBy": "Claude",
       "viable": true,
       "web": {
@@ -391,7 +391,7 @@
           "Reviews highlight high fees and customer‑service issues."
         ]
       },
-      "ytCheckedAt": "2026-12-15T04:52:59.734Z"
+      "ytCheckedAt": "2026-12-15T06:36:50.778Z"
     },
     {
       "_id": "sharphaven.in",
@@ -594,9 +594,9 @@
         ],
         "supports_algo": "yes"
       },
-      "tgCheckedAt": "2026-12-15T04:53:00.531Z",
+      "tgCheckedAt": "2026-12-15T06:36:51.587Z",
       "url": "https://tradetron.tech/",
-      "verifiedAt": "2026-12-15T04:44:57Z",
+      "verifiedAt": "2026-12-15T06:35:29Z",
       "verifiedBy": "Claude",
       "viable": false,
       "web": {
@@ -624,8 +624,8 @@
           "Not published"
         ],
         "instagram_followers": "49.8K followers (@_abcd_ai, read from the public profile, checked by Claude, 15 Dec)",
-        "telegram_members": "6,589 subscribers (t.me/ABCD_AI_community, auto-checked 15 Dec)",
-        "youtube_subs": "2,430 subscribers (@ai-basedcreationdiscovery, auto-checked 15 Dec)"
+        "telegram_members": "6,587 subscribers (t.me/ABCD_AI_community, auto-checked 15 Dec)",
+        "youtube_subs": "2,440 subscribers (@ai-basedcreationdiscovery, auto-checked 15 Dec)"
       },
       "source": "auto",
       "tech": {
@@ -653,9 +653,9 @@
         ],
         "supports_algo": "partial"
       },
-      "tgCheckedAt": "2026-12-15T04:53:01.305Z",
+      "tgCheckedAt": "2026-12-15T06:36:52.353Z",
       "url": "https://tredye.com/",
-      "verifiedAt": "2026-12-15T04:47:03Z",
+      "verifiedAt": "2026-12-15T06:30:31Z",
       "verifiedBy": "Claude",
       "viable": true,
       "web": {
@@ -671,7 +671,7 @@
           "Overall perception is cautious due to limited visitor base."
         ]
       },
-      "ytCheckedAt": "2026-12-15T04:53:00.914Z"
+      "ytCheckedAt": "2026-12-15T06:36:51.955Z"
     },
     {
       "_id": "xaulab.in",
@@ -685,7 +685,7 @@
           "Not published"
         ],
         "instagram_followers": "Dormant (Instagram inactive, per user, 14 Dec)",
-        "telegram_members": "146,141 subscribers (t.me/growonspot, auto-checked 15 Dec)",
+        "telegram_members": "146,124 subscribers (t.me/growonspot, auto-checked 15 Dec)",
         "youtube_subs": "44.7K subscribers (@grow.onspot, auto-checked 15 Dec)"
       },
       "source": "auto",
@@ -711,9 +711,9 @@
         ],
         "supports_algo": "yes"
       },
-      "tgCheckedAt": "2026-12-15T04:53:02.058Z",
+      "tgCheckedAt": "2026-12-15T06:36:53.108Z",
       "url": "https://xaulab.in/",
-      "verifiedAt": "2026-12-15T04:27:12Z",
+      "verifiedAt": "2026-12-15T06:30:31Z",
       "verifiedBy": "Claude",
       "viable": false,
       "web": {
@@ -726,7 +726,7 @@
         "reviews_count": null,
         "sentiment": []
       },
-      "ytCheckedAt": "2026-12-15T04:53:01.663Z"
+      "ytCheckedAt": "2026-12-15T06:36:52.716Z"
     },
     {
       "_id": "tradzy.in",
@@ -782,7 +782,7 @@
           "User testimonials highlight improved win rates."
         ]
       },
-      "ytCheckedAt": "2026-12-15T04:53:02.436Z"
+      "ytCheckedAt": "2026-12-15T06:36:53.483Z"
     },
     {
       "_id": "zerodha.com",
@@ -821,9 +821,9 @@
         ],
         "supports_algo": "yes"
       },
-      "tgCheckedAt": "2026-12-15T04:53:03.176Z",
+      "tgCheckedAt": "2026-12-15T06:36:54.259Z",
       "url": "https://zerodha.com/",
-      "verifiedAt": "2026-12-15T04:44:57Z",
+      "verifiedAt": "2026-12-15T06:35:29Z",
       "verifiedBy": "Claude",
       "viable": false,
       "web": {
@@ -839,7 +839,7 @@
           "Mixed sentiment on other sites (3.1/5 on PissedConsumer)."
         ]
       },
-      "ytCheckedAt": "2026-12-15T04:53:02.780Z"
+      "ytCheckedAt": "2026-12-15T06:36:53.861Z"
     },
     {
       "_id": "greenalgo.in",
@@ -880,9 +880,9 @@
         ],
         "supports_algo": "yes"
       },
-      "tgCheckedAt": "2026-12-15T04:53:03.929Z",
+      "tgCheckedAt": "2026-12-15T06:36:55.025Z",
       "url": "https://www.greenalgo.in/",
-      "verifiedAt": "2026-12-15T04:27:12Z",
+      "verifiedAt": "2026-12-15T06:30:31Z",
       "verifiedBy": "Claude",
       "viable": true,
       "web": {
@@ -895,7 +895,7 @@
         "reviews_count": null,
         "sentiment": []
       },
-      "ytCheckedAt": "2026-12-15T04:53:03.537Z"
+      "ytCheckedAt": "2026-12-15T06:36:54.629Z"
     },
     {
       "_id": "deltabot.algoflows.in",
@@ -934,9 +934,9 @@
         ],
         "supports_algo": "yes"
       },
-      "tgCheckedAt": "2026-12-15T04:53:04.329Z",
+      "tgCheckedAt": "2026-12-15T06:36:55.435Z",
       "url": "https://deltabot.algoflows.in/",
-      "verifiedAt": "2026-12-15T04:27:12Z",
+      "verifiedAt": "2026-12-15T06:30:31Z",
       "verifiedBy": "Claude",
       "viable": true,
       "web": {
@@ -1006,7 +1006,7 @@
           "No negative reviews found in the provided snippets."
         ]
       },
-      "ytCheckedAt": "2026-12-15T04:53:04.691Z"
+      "ytCheckedAt": "2026-12-15T06:36:55.808Z"
     },
     {
       "_id": "f9trader.com",
@@ -1063,7 +1063,7 @@
           "Trustpilot references unrelated to F9Trader."
         ]
       },
-      "ytCheckedAt": "2026-12-15T04:53:05.042Z"
+      "ytCheckedAt": "2026-12-15T06:36:56.195Z"
     },
     {
       "_id": "xalgos.in",
@@ -1102,9 +1102,9 @@
         ],
         "supports_algo": "yes"
       },
-      "tgCheckedAt": "2026-12-15T04:53:05.791Z",
+      "tgCheckedAt": "2026-12-15T06:36:56.959Z",
       "url": "https://xalgos.in/",
-      "verifiedAt": "2026-12-15T04:44:57Z",
+      "verifiedAt": "2026-12-15T06:30:31Z",
       "verifiedBy": "Claude",
       "viable": true,
       "web": {
@@ -1120,7 +1120,7 @@
           "Site presents trader testimonials but no third‑party ratings."
         ]
       },
-      "ytCheckedAt": "2026-12-15T04:53:05.399Z"
+      "ytCheckedAt": "2026-12-15T06:36:56.564Z"
     },
     {
       "_id": "groww.in",
@@ -1161,9 +1161,9 @@
         ],
         "supports_algo": "yes"
       },
-      "tgCheckedAt": "2026-12-15T04:53:06.550Z",
+      "tgCheckedAt": "2026-12-15T06:36:57.713Z",
       "url": "https://groww.in/",
-      "verifiedAt": "2026-12-15T04:44:57Z",
+      "verifiedAt": "2026-12-15T06:35:29Z",
       "verifiedBy": "Claude",
       "viable": false,
       "web": {
@@ -1178,7 +1178,7 @@
           "Reddit and consumer sites cite poor support and app reliability."
         ]
       },
-      "ytCheckedAt": "2026-12-15T04:53:06.157Z"
+      "ytCheckedAt": "2026-12-15T06:36:57.306Z"
     },
     {
       "_id": "sahi.com",
@@ -1215,9 +1215,9 @@
         ],
         "supports_algo": "no"
       },
-      "tgCheckedAt": "2026-12-15T04:53:07.301Z",
+      "tgCheckedAt": "2026-12-15T06:36:58.463Z",
       "url": "https://www.sahi.com/",
-      "verifiedAt": "2026-12-15T04:51:39Z",
+      "verifiedAt": "2026-12-15T06:30:31Z",
       "verifiedBy": "Claude",
       "viable": false,
       "web": {
@@ -1233,7 +1233,7 @@
           "Some user complaints about settlement deductions and customer service."
         ]
       },
-      "ytCheckedAt": "2026-12-15T04:53:06.908Z"
+      "ytCheckedAt": "2026-12-15T06:36:58.068Z"
     },
     {
       "_id": "cryptoarth.in",
@@ -1271,9 +1271,9 @@
         ],
         "supports_algo": "yes"
       },
-      "tgCheckedAt": "2026-12-15T04:53:08.090Z",
+      "tgCheckedAt": "2026-12-15T06:36:59.219Z",
       "url": "https://cryptoarth.in/",
-      "verifiedAt": "2026-12-14T17:56:55Z",
+      "verifiedAt": "2026-12-15T06:30:31Z",
       "verifiedBy": "Claude",
       "viable": true,
       "web": {
@@ -1288,7 +1288,174 @@
           "Marketing language emphasizes free service and high uptime."
         ]
       },
-      "ytCheckedAt": "2026-12-15T04:53:07.697Z"
+      "ytCheckedAt": "2026-12-15T06:36:58.827Z"
+    },
+    {
+      "_id": "algorooms.com",
+      "date": "2026-12-15",
+      "evaluatedAt": "2026-12-15T05:24:21.691Z",
+      "igSure": false,
+      "platform": "AlgoRooms",
+      "priority": "low",
+      "score": 4,
+      "social": {
+        "dau_mau": [
+          "Not published"
+        ],
+        "instagram_followers": "392 followers (@algorooms.official, read from the public profile, checked by Claude, 15 Dec)",
+        "telegram_members": "108,688 subscribers (t.me/thetagainers, auto-checked 15 Dec)",
+        "youtube_subs": "25.4K subscribers (@AlgoRooms, auto-checked 15 Dec)"
+      },
+      "source": "auto",
+      "tech": {
+        "delta_fit": [
+          "Focuses on equity, futures and options, not crypto derivatives.",
+          "No native support for INR‑settled crypto futures/options.",
+          "Live execution requires integration with brokers, not exchange APIs.",
+          "Potential data partnership only if Delta offers equity‑style instruments."
+        ],
+        "features_tested": [
+          "Homepage and product description pages reviewed.",
+          "No signup or login performed; broker integration pages not accessed."
+        ],
+        "summary": [
+          "No‑code visual builder for creating rule‑based strategies.",
+          "Backtesting on historical market data for stocks, futures and options.",
+          "Paper‑trading and live automated execution via supported brokers.",
+          "Single dashboard for strategy management and performance tracking."
+        ],
+        "supports_algo": "yes"
+      },
+      "tgCheckedAt": "2026-12-15T06:36:59.993Z",
+      "url": "https://algorooms.com/",
+      "verifiedAt": "2026-12-15T06:30:31Z",
+      "verifiedBy": "Claude",
+      "viable": false,
+      "web": {
+        "google_rating": "Not found",
+        "notes": [
+          "Company profile from Tracxn shows unfunded Gurugram startup founded 2019.",
+          "No‑code platform compared to AlgoTest in external blog and YouTube video.",
+          "LinkedIn page lists 4,961 followers.",
+          "Search results include similarly named companies; those were ignored."
+        ],
+        "reviews_count": null,
+        "sentiment": []
+      },
+      "ytCheckedAt": "2026-12-15T06:36:59.591Z"
+    },
+    {
+      "_id": "algobulls.com",
+      "date": "2026-12-15",
+      "evaluatedAt": "2026-12-15T05:26:39.737Z",
+      "igSure": true,
+      "platform": "AlgoBulls",
+      "priority": "high",
+      "score": 7,
+      "social": {
+        "dau_mau": [
+          "Not published"
+        ],
+        "instagram_followers": "Count not verified (@algobulls is the official account, count not readable, checked by Claude, 15 Dec)",
+        "telegram_members": "No channel found (algobulls.com links none; t.me/gocareers is a job-updates channel, not AlgoBulls, checked by Claude, 15 Dec)",
+        "youtube_subs": "2,960 subscribers (@AlgoBulls, auto-checked 15 Dec)"
+      },
+      "source": "auto",
+      "tech": {
+        "delta_fit": [
+          "SEBI‑aligned, exchange‑ready architecture matches Delta India's regulatory needs.",
+          "API and white‑label capabilities enable direct order‑flow routing to Delta.",
+          "Supports retail and institutional users, expanding Delta's Indian client base.",
+          "Provides compliance logs and SLA‑backed stability useful for Delta's risk controls."
+        ],
+        "features_tested": [
+          "Reviewed public home page, pricing page, solutions pages for brokers/fintech and retail.",
+          "Examined community, contact, and about pages for product positioning.",
+          "Did not perform sign‑up or login; no private dashboard or API docs accessed."
+        ],
+        "summary": [
+          "SaaS platform for building, testing, and deploying algo strategies.",
+          "Offers no‑code, low‑code, and full‑code tools plus AI‑assisted builder.",
+          "Provides white‑label infrastructure for brokers, fintechs, and asset managers.",
+          "Includes backtesting, paper, and live trading in a single environment.",
+          "Pricing starts at ₹99 for 7 days trial; enterprise plans available."
+        ],
+        "supports_algo": "yes"
+      },
+      "url": "https://algobulls.com/",
+      "verifiedAt": "2026-12-15T05:33:46Z",
+      "verifiedBy": "Claude",
+      "viable": true,
+      "web": {
+        "google_rating": "Not found",
+        "notes": [
+          "Sources include website pages, pricing page, solution pages, and third‑party reviews.",
+          "Company listed as AlgoBulls Technologies Private Limited, Mumbai.",
+          "LinkedIn shows 3,506 followers.",
+          "No unrelated companies with similar names found in the snippets."
+        ],
+        "reviews_count": null,
+        "sentiment": [
+          "Mixed user feedback on Quora and reviews; some report poor service.",
+          "Marketing material emphasizes compliance and enterprise features."
+        ]
+      },
+      "ytCheckedAt": "2026-12-15T06:37:00.388Z"
+    },
+    {
+      "_id": "unfluke.in",
+      "date": "2026-12-15",
+      "evaluatedAt": "2026-12-15T06:43:36.052Z",
+      "igSure": false,
+      "platform": "Unfluke",
+      "priority": "medium",
+      "score": 5,
+      "social": {
+        "dau_mau": [
+          "Not published"
+        ],
+        "instagram_followers": "No channel found (checked website, 3 web searches)",
+        "telegram_members": "221 subscribers (t.me/unflukeAI, 15 Dec)",
+        "youtube_subs": "10.1K subscribers (@aseemsinghal, 15 Dec)"
+      },
+      "source": "auto",
+      "tech": {
+        "delta_fit": [
+          "Provides crypto backtesting, matching Delta's crypto futures focus.",
+          "Uses TradingView charting library, easy for Delta users.",
+          "No execution layer, so Delta could supply order routing via API.",
+          "Audience of Indian traders interested in algo testing aligns with Delta's market."
+        ],
+        "features_tested": [
+          "Home page overview and feature list.",
+          "Pricing page for plan details.",
+          "About page for company background.",
+          "Community and solutions pages for use‑case descriptions.",
+          "No signup or login was performed; execution features not tested."
+        ],
+        "summary": [
+          "AI‑powered research and backtesting for NSE, F&O and crypto.",
+          "No‑code strategy builder with option‑chain and indicator rules.",
+          "Minute‑level data backtesting with trading‑cost simulation.",
+          "Scanner and AI chat for idea generation.",
+          "Free tier with 3‑month data; paid plans add history and limits."
+        ],
+        "supports_algo": "partial"
+      },
+      "url": "https://unfluke.in/",
+      "viable": true,
+      "web": {
+        "google_rating": "Not found",
+        "notes": [
+          "Information gathered from website pages and public snippets.",
+          "No other companies with similar name found in the search results."
+        ],
+        "reviews_count": null,
+        "sentiment": [
+          "Google Play rating 4.4★ with 50,000+ downloads indicates positive user reception.",
+          "User testimonials highlight usefulness for strategy validation."
+        ]
+      }
     }
   ]
 }
