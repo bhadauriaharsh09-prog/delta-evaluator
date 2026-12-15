@@ -35,9 +35,9 @@
     "igCheckedAt": "2026-12-15T04:44:57Z"
   },
   "tradzy.in": {
-    "checkedAt": "2026-12-14T16:32:37Z",
+    "checkedAt": "2026-12-15T16:41:30Z",
     "telegram_members": "No public channel found (tradzy.in links none; searched by website and brand name, checked by Claude, 14 Dec)",
-    "instagram_followers": "744 followers (@tradzy.in, read from the public profile, checked by Claude, 14 Dec)",
+    "instagram_followers": "744 followers (@tradzy.in, read from the public profile, checked by Claude, 15 Dec)",
     "youtube_subs": "Count not verified (@Tradzy_in is the official channel; count comes from the app's YouTube API, checked by Claude, 14 Dec)",
     "links": {
       "telegram": null,
@@ -54,7 +54,7 @@
       "instagram": "Rung 3a: @tradzy.in bio links www.tradzy.in (\"Tradzy - Your trading, simplified.\"), read from the public profile 14 Dec"
     },
     "note": "14 Dec: YouTube @Tradzy_in confirmed (earlier 7 Dec verdict wrong).",
-    "igCheckedAt": "2026-12-14T16:32:37Z",
+    "igCheckedAt": "2026-12-15T16:41:30Z",
     "lastTriedAt": "2026-12-15T14:23:00Z"
   },
   "tradetron.tech": {
@@ -130,7 +130,7 @@
     "igCheckedAt": "2026-12-15T04:44:57Z"
   },
   "coinswitch.co": {
-    "checkedAt": "2026-12-15T14:23:00Z",
+    "checkedAt": "2026-12-15T16:41:30Z",
     "telegram_members": "28,771 subscribers (t.me/coinswitch_updates, checked by Claude, 15 Dec)",
     "note": "YouTube and Instagram counts could not be read (no browser; search snippets had no count) 14 Dec: coinswitch.co links youtube.com/c/coinswitchkuber = @coinswitch (channel UCcut1207KRCj6McKa9AHA2g).",
     "links": {
@@ -146,7 +146,7 @@
     "ladderAt": "2026-12-14T15:40:00Z",
     "lastTriedAt": "2026-12-15T14:23:00Z",
     "instagram_followers": "160K followers (@coinswitch_co, read from the public profile, checked by Claude, 15 Dec)",
-    "igCheckedAt": "2026-12-15T04:51:39Z"
+    "igCheckedAt": "2026-12-15T16:41:30Z"
   },
   "sharphaven.in": {
     "checkedAt": "2026-12-15T04:44:57Z",
@@ -263,7 +263,7 @@
     "lastTriedAt": "2026-12-15T14:23:00Z"
   },
   "algoverve.com": {
-    "checkedAt": "2026-12-15T04:51:39Z",
+    "checkedAt": "2026-12-15T16:41:30Z",
     "note": "Instagram @algo_verve and YouTube @Algo_verve confirmed official via website links, counts not readable; no Telegram link on site",
     "links": {
       "telegram": null,
@@ -281,8 +281,8 @@
     "ladderAt": "2026-12-14T15:40:00Z",
     "telegram_members": "No public channel found (algoverve.com links none; searched by website and brand name, checked by Claude, 14 Dec)",
     "lastTriedAt": "2026-12-15T14:23:00Z",
-    "instagram_followers": "3,356 followers (@algo_verve, read from the public profile, checked by Claude, 15 Dec)",
-    "igCheckedAt": "2026-12-15T04:51:39Z"
+    "instagram_followers": "3,379 followers (@algo_verve, read from the public profile, checked by Claude, 15 Dec)",
+    "igCheckedAt": "2026-12-15T16:41:30Z"
   },
   "tradecanify.com": {
     "checkedAt": "2026-12-14T15:47:04Z",
@@ -434,7 +434,7 @@
     "lastTriedAt": "2026-12-15T12:23:06Z"
   },
   "algopulse.in": {
-    "checkedAt": "2026-12-15T04:44:57Z",
+    "checkedAt": "2026-12-15T16:41:30Z",
     "telegram_members": "No public channel found (algopulse.in links none; t.me/AlgoPulseFXChannel is a different business (gold bot), checked by Claude, 14 Dec)",
     "youtube_subs": "Count not verified (@algopulsetrade is the official channel, its description links algopulse.in; count not readable, checked by Claude, 14 Dec)",
     "instagram_followers": "27 followers (@algopulse.in, read from the public profile, checked by Claude, 15 Dec)",
@@ -454,7 +454,7 @@
     ],
     "ladderAt": "2026-12-14T15:40:00Z",
     "lastTriedAt": "2026-12-15T12:23:06Z",
-    "igCheckedAt": "2026-12-15T04:44:57Z"
+    "igCheckedAt": "2026-12-15T16:41:30Z"
   },
   "xalgos.in": {
     "checkedAt": "2026-12-15T14:23:00Z",
