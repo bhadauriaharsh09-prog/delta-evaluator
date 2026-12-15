@@ -130,7 +130,7 @@
     "igCheckedAt": "2026-12-15T04:44:57Z"
   },
   "coinswitch.co": {
-    "checkedAt": "2026-11-30T10:48:04Z",
+    "checkedAt": "2026-12-15T04:51:39Z",
     "telegram_members": "28,743 (t.me/coinswitch_updates, verified channel linked from coinswitch.co, checked by Claude, 30 Nov)",
     "note": "YouTube and Instagram counts could not be read (no browser; search snippets had no count) 14 Dec: coinswitch.co links youtube.com/c/coinswitchkuber = @coinswitch (channel UCcut1207KRCj6McKa9AHA2g).",
     "links": {
@@ -144,7 +144,9 @@
       "instagram": "Rung 1: linked from coinswitch.co (checked 14 Dec)"
     },
     "ladderAt": "2026-12-14T15:40:00Z",
-    "lastTriedAt": "2026-12-15T04:27:12Z"
+    "lastTriedAt": "2026-12-15T04:27:12Z",
+    "instagram_followers": "160K followers (@coinswitch_co, read from the public profile, checked by Claude, 15 Dec)",
+    "igCheckedAt": "2026-12-15T04:51:39Z"
   },
   "sharphaven.in": {
     "checkedAt": "2026-12-15T04:44:57Z",
@@ -261,7 +263,7 @@
     "lastTriedAt": "2026-12-15T04:27:12Z"
   },
   "algoverve.com": {
-    "checkedAt": "2026-12-14T15:47:04Z",
+    "checkedAt": "2026-12-15T04:51:39Z",
     "note": "Instagram @algo_verve and YouTube @Algo_verve confirmed official via website links, counts not readable; no Telegram link on site",
     "links": {
       "telegram": null,
@@ -278,7 +280,9 @@
     ],
     "ladderAt": "2026-12-14T15:40:00Z",
     "telegram_members": "No public channel found (algoverve.com links none; searched by website and brand name, checked by Claude, 14 Dec)",
-    "lastTriedAt": "2026-12-15T04:27:12Z"
+    "lastTriedAt": "2026-12-15T04:27:12Z",
+    "instagram_followers": "3,356 followers (@algo_verve, read from the public profile, checked by Claude, 15 Dec)",
+    "igCheckedAt": "2026-12-15T04:51:39Z"
   },
   "tradecanify.com": {
     "checkedAt": "2026-12-14T15:47:04Z",
@@ -520,7 +524,7 @@
     "igCheckedAt": "2026-12-15T04:44:57Z"
   },
   "sahi.com": {
-    "checkedAt": "2026-12-15T04:27:12Z",
+    "checkedAt": "2026-12-15T04:51:39Z",
     "ladderAt": "2026-12-14T17:56:55Z",
     "links": {
       "telegram": "t.me/sahi_research",
@@ -533,6 +537,8 @@
       "telegram": "Rung 1: linked from sahi.com footer (14 Dec)"
     },
     "lastTriedAt": "2026-12-15T04:27:12Z",
-    "telegram_members": "49,035 subscribers (t.me/sahi_research, checked by Claude, 15 Dec)"
+    "telegram_members": "49,035 subscribers (t.me/sahi_research, checked by Claude, 15 Dec)",
+    "instagram_followers": "18.8K followers (@sahi.app, read from the public profile, checked by Claude, 15 Dec)",
+    "igCheckedAt": "2026-12-15T04:51:39Z"
   }
 }
