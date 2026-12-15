@@ -1,6 +1,6 @@
 {
   "tredye.com": {
-    "checkedAt": "2026-12-15T04:27:12Z",
+    "checkedAt": "2026-12-15T04:47:03Z",
     "telegram_members": "6,589 subscribers (t.me/ABCD_AI_community, checked by Claude, 15 Dec)",
     "note": "YouTube @AI-BasedCreationDiscovery found but subscriber count not readable (no browser); Instagram @_abcd_ai search snippets showed no count, Tavily values kept",
     "links": {
@@ -14,7 +14,9 @@
       "instagram": "Rung 1: linked from tredye.com (checked 14 Dec)"
     },
     "ladderAt": "2026-12-14T15:40:00Z",
-    "lastTriedAt": "2026-12-15T04:27:12Z"
+    "lastTriedAt": "2026-12-15T04:27:12Z",
+    "instagram_followers": "49.8K followers (@_abcd_ai, read from the public profile, checked by Claude, 15 Dec)",
+    "igCheckedAt": "2026-12-15T04:47:03Z"
   },
   "algorooms.com": {
     "checkedAt": "2026-12-15T04:44:57Z",
