@@ -540,5 +540,16 @@
     "telegram_members": "49,035 subscribers (t.me/sahi_research, checked by Claude, 15 Dec)",
     "instagram_followers": "18.8K followers (@sahi.app, read from the public profile, checked by Claude, 15 Dec)",
     "igCheckedAt": "2026-12-15T04:51:39Z"
+  },
+  "algobulls.com": {
+    "checkedAt": "2026-12-15T05:32:11Z",
+    "note": "15 Dec: algobulls.com links no Telegram (only YouTube, X, Instagram, LinkedIn, Facebook, GitHub, Slack). The app's search had picked t.me/gocareers (Go Careers, an intern/job-updates channel, 77,159 subscribers), which is not AlgoBulls; removed at the user's request.",
+    "links": {
+      "telegram": null
+    },
+    "evidence": {
+      "telegram": "Not found: algobulls.com links none; t.me/gocareers checked 15 Dec and is a job-updates channel unrelated to AlgoBulls"
+    },
+    "telegram_members": "No channel found (algobulls.com links none; t.me/gocareers is a job-updates channel, not AlgoBulls, checked by Claude, 15 Dec)"
   }
 }
