@@ -58,7 +58,7 @@
     "lastTriedAt": "2026-12-16T14:23:05Z"
   },
   "tradetron.tech": {
-    "checkedAt": "2026-12-16T14:23:05Z",
+    "checkedAt": "2026-12-16T16:47:53Z",
     "instagram_followers": "13 followers (@tradetron.us, read from the public profile, checked by Claude, 16 Dec)",
     "telegram_members": "748 members (t.me/tradetron_official, checked by Claude, 17 Dec)",
     "links": {
@@ -72,7 +72,7 @@
     },
     "ladderAt": "2026-12-14T15:40:00Z",
     "lastTriedAt": "2026-12-16T14:23:05Z",
-    "igCheckedAt": "2026-12-16T05:02:12Z"
+    "igCheckedAt": "2026-12-16T16:47:53Z"
   },
   "streak.tech": {
     "checkedAt": "2026-12-16T14:23:05Z",
@@ -434,10 +434,10 @@
     "lastTriedAt": "2026-12-16T14:23:05Z"
   },
   "algopulse.in": {
-    "checkedAt": "2026-12-15T16:41:30Z",
+    "checkedAt": "2026-12-16T16:47:53Z",
     "telegram_members": "No public channel found (algopulse.in links none; t.me/AlgoPulseFXChannel is a different business (gold bot), checked by Claude, 14 Dec)",
     "youtube_subs": "Count not verified (@algopulsetrade is the official channel, its description links algopulse.in; count not readable, checked by Claude, 14 Dec)",
-    "instagram_followers": "27 followers (@algopulse.in, read from the public profile, checked by Claude, 15 Dec)",
+    "instagram_followers": "26 followers (@algopulse.in, read from the public profile, checked by Claude, 16 Dec)",
     "note": "14 Dec recheck: YouTube @algopulsetrade description links algopulse.in and describes the same no-code crypto bot, so it is the official channel (11 Dec run wrongly rejected it because the page couldn't be fetched then). t.me/AlgoPulseFXChannel is 'AlgoPulse FX | Gold Bot' (XAUUSD, 3 subscribers), unrelated. Instagram count not readable.",
     "links": {
       "telegram": null,
@@ -454,7 +454,7 @@
     ],
     "ladderAt": "2026-12-14T15:40:00Z",
     "lastTriedAt": "2026-12-16T14:23:05Z",
-    "igCheckedAt": "2026-12-15T16:41:30Z"
+    "igCheckedAt": "2026-12-16T16:47:53Z"
   },
   "xalgos.in": {
     "checkedAt": "2026-12-16T14:23:05Z",
