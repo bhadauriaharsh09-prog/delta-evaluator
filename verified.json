@@ -91,8 +91,8 @@
     "igCheckedAt": "2026-12-17T04:42:27Z"
   },
   "coindcx.com": {
-    "checkedAt": "2026-12-19T04:23:02Z",
-    "instagram_followers": "133K followers (@coindcxofficial, read from the public profile, checked by Claude, 18 Dec)",
+    "checkedAt": "2026-12-19T04:41:34Z",
+    "instagram_followers": "133K followers (@coindcxofficial, read from the public profile, checked by Claude, 19 Dec)",
     "telegram_members": "18,636 members (t.me/CoinDCX, checked by Claude, 19 Dec)",
     "note": "YouTube @CoinDCX confirmed as official (linked from coindcx.com) but subscriber count could not be read; Instagram search snippets showed no fresh count, earlier check kept",
     "links": {
@@ -107,7 +107,7 @@
     },
     "ladderAt": "2026-12-14T15:40:00Z",
     "lastTriedAt": "2026-12-19T04:23:02Z",
-    "igCheckedAt": "2026-12-18T17:05:30Z"
+    "igCheckedAt": "2026-12-19T04:41:34Z"
   },
   "delta.exchange": {
     "checkedAt": "2026-12-19T04:23:02Z",
@@ -498,12 +498,12 @@
     "igCheckedAt": "2026-12-18T17:05:30Z"
   },
   "cryptoarth.in": {
-    "checkedAt": "2026-12-19T04:23:02Z",
+    "checkedAt": "2026-12-19T04:41:34Z",
     "lastTriedAt": "2026-12-19T04:23:02Z",
     "ladderAt": "2026-12-14T17:42:58Z",
     "telegram_members": "554 subscribers (t.me/cryptoarth, checked by Claude, 19 Dec)",
     "youtube_subs": "5,050 subscribers (@CryptoArth, About links cryptoarth.in, checked by Claude, 14 Dec)",
-    "instagram_followers": "39 followers (@cryptoarth, read from the public profile, checked by Claude, 18 Dec)",
+    "instagram_followers": "39 followers (@cryptoarth, read from the public profile, checked by Claude, 19 Dec)",
     "links": {
       "telegram": "t.me/cryptoarth",
       "youtube": "@CryptoArth",
@@ -518,10 +518,10 @@
       "instagram"
     ],
     "note": "14 Dec: CryptoArth (Dematade Algo Technology Solutions). Instagram 642K came from the app evaluation and is unconfirmed; please check instagram.com/cryptoarth.",
-    "igCheckedAt": "2026-12-18T17:05:30Z"
+    "igCheckedAt": "2026-12-19T04:41:34Z"
   },
   "groww.in": {
-    "checkedAt": "2026-12-19T04:23:02Z",
+    "checkedAt": "2026-12-19T04:41:34Z",
     "ladderAt": "2026-12-14T17:56:55Z",
     "links": {
       "telegram": "t.me/GrowwHQ",
@@ -534,8 +534,8 @@
       "telegram": "Rung 3a: t.me/GrowwHQ description says 'The official Telegram channel for Groww' and lists the Groww website (checked 15 Dec)"
     },
     "lastTriedAt": "2026-12-19T04:23:02Z",
-    "instagram_followers": "1.6M followers (@groww_official, read from the public profile, checked by Claude, 17 Dec)",
-    "igCheckedAt": "2026-12-17T04:42:27Z",
+    "instagram_followers": "1.6M followers (@groww_official, read from the public profile, checked by Claude, 19 Dec)",
+    "igCheckedAt": "2026-12-19T04:41:34Z",
     "telegram_members": "114,249 subscribers (t.me/GrowwHQ, checked by Claude, 19 Dec)"
   },
   "sahi.com": {
