@@ -40,7 +40,7 @@
         ],
         "supports_algo": "yes"
       },
-      "tgCheckedAt": "2026-12-20T10:28:47.199Z",
+      "tgCheckedAt": "2026-12-20T10:51:16.819Z",
       "url": "https://delta.exchange/",
       "verifiedAt": "2026-12-20T10:23:07Z",
       "verifiedBy": "Claude",
@@ -58,7 +58,7 @@
           "Overall sentiment is negative despite strong product features."
         ]
       },
-      "ytCheckedAt": "2026-12-20T10:28:46.637Z"
+      "ytCheckedAt": "2026-12-20T10:51:16.198Z"
     },
     {
       "_id": "coindcx.com",
@@ -98,7 +98,7 @@
         ],
         "supports_algo": "partial"
       },
-      "tgCheckedAt": "2026-12-20T10:28:47.992Z",
+      "tgCheckedAt": "2026-12-20T10:51:17.640Z",
       "url": "https://coindcx.com/",
       "verifiedAt": "2026-12-20T10:23:07Z",
       "verifiedBy": "Claude",
@@ -117,7 +117,7 @@
           "Common complaints about withdrawals and account restrictions."
         ]
       },
-      "ytCheckedAt": "2026-12-20T10:28:47.598Z"
+      "ytCheckedAt": "2026-12-20T10:51:17.235Z"
     },
     {
       "_id": "myalgomate.com",
@@ -155,7 +155,7 @@
         ],
         "supports_algo": "yes"
       },
-      "tgCheckedAt": "2026-12-20T10:28:48.750Z",
+      "tgCheckedAt": "2026-12-20T10:51:18.391Z",
       "url": "https://www.myalgomate.com/",
       "verifiedAt": "2026-12-20T10:23:07Z",
       "verifiedBy": "Claude",
@@ -173,7 +173,7 @@
           "Some feedback mentions limited free trial (7‑day) and need for technical setup."
         ]
       },
-      "ytCheckedAt": "2026-12-20T10:28:48.343Z"
+      "ytCheckedAt": "2026-12-20T10:51:17.993Z"
     },
     {
       "_id": "traderizz.com",
@@ -336,7 +336,7 @@
           "Trustpilot results refer to similarly named companies, not Algoverve."
         ]
       },
-      "ytCheckedAt": "2026-12-20T10:28:49.118Z"
+      "ytCheckedAt": "2026-12-20T10:51:18.765Z"
     },
     {
       "_id": "coinswitch.co",
@@ -374,7 +374,7 @@
         ],
         "supports_algo": "partial"
       },
-      "tgCheckedAt": "2026-12-20T10:28:49.897Z",
+      "tgCheckedAt": "2026-12-20T10:51:19.582Z",
       "url": "https://coinswitch.co/",
       "verifiedAt": "2026-12-20T10:23:07Z",
       "verifiedBy": "Claude",
@@ -391,7 +391,7 @@
           "Reviews highlight high fees and customer‑service issues."
         ]
       },
-      "ytCheckedAt": "2026-12-20T10:28:49.490Z"
+      "ytCheckedAt": "2026-12-20T10:51:19.138Z"
     },
     {
       "_id": "sharphaven.in",
@@ -594,7 +594,7 @@
         ],
         "supports_algo": "yes"
       },
-      "tgCheckedAt": "2026-12-20T10:28:50.319Z",
+      "tgCheckedAt": "2026-12-20T10:51:19.978Z",
       "url": "https://tradetron.tech/",
       "verifiedAt": "2026-12-20T10:23:07Z",
       "verifiedBy": "Claude",
@@ -653,7 +653,7 @@
         ],
         "supports_algo": "partial"
       },
-      "tgCheckedAt": "2026-12-20T10:28:51.083Z",
+      "tgCheckedAt": "2026-12-20T10:51:20.809Z",
       "url": "https://tredye.com/",
       "verifiedAt": "2026-12-20T10:23:07Z",
       "verifiedBy": "Claude",
@@ -671,7 +671,7 @@
           "Overall perception is cautious due to limited visitor base."
         ]
       },
-      "ytCheckedAt": "2026-12-20T10:28:50.682Z"
+      "ytCheckedAt": "2026-12-20T10:51:20.368Z"
     },
     {
       "_id": "xaulab.in",
@@ -711,7 +711,7 @@
         ],
         "supports_algo": "yes"
       },
-      "tgCheckedAt": "2026-12-20T10:28:51.848Z",
+      "tgCheckedAt": "2026-12-20T10:51:21.577Z",
       "url": "https://xaulab.in/",
       "verifiedAt": "2026-12-20T10:23:07Z",
       "verifiedBy": "Claude",
@@ -726,7 +726,7 @@
         "reviews_count": null,
         "sentiment": []
       },
-      "ytCheckedAt": "2026-12-20T10:28:51.451Z"
+      "ytCheckedAt": "2026-12-20T10:51:21.183Z"
     },
     {
       "_id": "tradzy.in",
@@ -782,7 +782,7 @@
           "User testimonials highlight improved win rates."
         ]
       },
-      "ytCheckedAt": "2026-12-20T10:28:52.219Z"
+      "ytCheckedAt": "2026-12-20T10:51:21.974Z"
     },
     {
       "_id": "zerodha.com",
@@ -796,7 +796,7 @@
           "Not published"
         ],
         "instagram_followers": "333K followers (@zerodhaonline, read from the public profile, checked by Claude, 17 Dec)",
-        "telegram_members": "53,022 subscribers (t.me/zerodhain, auto-checked 20 Dec)",
+        "telegram_members": "53,021 subscribers (t.me/zerodhain, auto-checked 20 Dec)",
         "youtube_subs": "776K subscribers (@zerodhaonline, auto-checked 20 Dec)"
       },
       "source": "auto",
@@ -821,7 +821,7 @@
         ],
         "supports_algo": "yes"
       },
-      "tgCheckedAt": "2026-12-20T10:28:53.000Z",
+      "tgCheckedAt": "2026-12-20T10:51:22.784Z",
       "url": "https://zerodha.com/",
       "verifiedAt": "2026-12-20T10:23:07Z",
       "verifiedBy": "Claude",
@@ -839,7 +839,7 @@
           "Mixed sentiment on other sites (3.1/5 on PissedConsumer)."
         ]
       },
-      "ytCheckedAt": "2026-12-20T10:28:52.598Z"
+      "ytCheckedAt": "2026-12-20T10:51:22.347Z"
     },
     {
       "_id": "greenalgo.in",
@@ -880,7 +880,7 @@
         ],
         "supports_algo": "yes"
       },
-      "tgCheckedAt": "2026-12-20T10:28:53.773Z",
+      "tgCheckedAt": "2026-12-20T10:51:23.553Z",
       "url": "https://www.greenalgo.in/",
       "verifiedAt": "2026-12-20T10:23:07Z",
       "verifiedBy": "Claude",
@@ -895,7 +895,7 @@
         "reviews_count": null,
         "sentiment": []
       },
-      "ytCheckedAt": "2026-12-20T10:28:53.374Z"
+      "ytCheckedAt": "2026-12-20T10:51:23.151Z"
     },
     {
       "_id": "deltabot.algoflows.in",
@@ -934,7 +934,7 @@
         ],
         "supports_algo": "yes"
       },
-      "tgCheckedAt": "2026-12-20T10:28:54.179Z",
+      "tgCheckedAt": "2026-12-20T10:51:23.957Z",
       "url": "https://deltabot.algoflows.in/",
       "verifiedAt": "2026-12-20T10:23:07Z",
       "verifiedBy": "Claude",
@@ -1006,7 +1006,7 @@
           "No negative reviews found in the provided snippets."
         ]
       },
-      "ytCheckedAt": "2026-12-20T10:28:54.545Z"
+      "ytCheckedAt": "2026-12-20T10:51:24.331Z"
     },
     {
       "_id": "f9trader.com",
@@ -1063,7 +1063,7 @@
           "Trustpilot references unrelated to F9Trader."
         ]
       },
-      "ytCheckedAt": "2026-12-20T10:28:54.889Z"
+      "ytCheckedAt": "2026-12-20T10:51:24.670Z"
     },
     {
       "_id": "xalgos.in",
@@ -1102,7 +1102,7 @@
         ],
         "supports_algo": "yes"
       },
-      "tgCheckedAt": "2026-12-20T10:28:55.653Z",
+      "tgCheckedAt": "2026-12-20T10:51:25.434Z",
       "url": "https://xalgos.in/",
       "verifiedAt": "2026-12-20T10:23:07Z",
       "verifiedBy": "Claude",
@@ -1120,7 +1120,7 @@
           "Site presents trader testimonials but no third‑party ratings."
         ]
       },
-      "ytCheckedAt": "2026-12-20T10:28:55.257Z"
+      "ytCheckedAt": "2026-12-20T10:51:25.036Z"
     },
     {
       "_id": "groww.in",
@@ -1161,7 +1161,7 @@
         ],
         "supports_algo": "yes"
       },
-      "tgCheckedAt": "2026-12-20T10:28:56.416Z",
+      "tgCheckedAt": "2026-12-20T10:51:26.198Z",
       "url": "https://groww.in/",
       "verifiedAt": "2026-12-20T08:23:08Z",
       "verifiedBy": "Claude",
@@ -1178,7 +1178,7 @@
           "Reddit and consumer sites cite poor support and app reliability."
         ]
       },
-      "ytCheckedAt": "2026-12-20T10:28:56.020Z"
+      "ytCheckedAt": "2026-12-20T10:51:25.799Z"
     },
     {
       "_id": "sahi.com",
@@ -1215,7 +1215,7 @@
         ],
         "supports_algo": "no"
       },
-      "tgCheckedAt": "2026-12-20T10:28:57.169Z",
+      "tgCheckedAt": "2026-12-20T10:51:26.969Z",
       "url": "https://www.sahi.com/",
       "verifiedAt": "2026-12-20T08:23:08Z",
       "verifiedBy": "Claude",
@@ -1233,7 +1233,7 @@
           "Some user complaints about settlement deductions and customer service."
         ]
       },
-      "ytCheckedAt": "2026-12-20T10:28:56.772Z"
+      "ytCheckedAt": "2026-12-20T10:51:26.575Z"
     },
     {
       "_id": "cryptoarth.in",
@@ -1271,7 +1271,7 @@
         ],
         "supports_algo": "yes"
       },
-      "tgCheckedAt": "2026-12-20T10:28:57.929Z",
+      "tgCheckedAt": "2026-12-20T10:51:27.734Z",
       "url": "https://cryptoarth.in/",
       "verifiedAt": "2026-12-20T08:23:08Z",
       "verifiedBy": "Claude",
@@ -1288,7 +1288,7 @@
           "Marketing language emphasizes free service and high uptime."
         ]
       },
-      "ytCheckedAt": "2026-12-20T10:28:57.532Z"
+      "ytCheckedAt": "2026-12-20T10:51:27.339Z"
     },
     {
       "_id": "algorooms.com",
@@ -1326,7 +1326,7 @@
         ],
         "supports_algo": "yes"
       },
-      "tgCheckedAt": "2026-12-20T10:28:58.739Z",
+      "tgCheckedAt": "2026-12-20T10:51:28.521Z",
       "url": "https://algorooms.com/",
       "verifiedAt": "2026-12-20T08:23:08Z",
       "verifiedBy": "Claude",
@@ -1342,7 +1342,7 @@
         "reviews_count": null,
         "sentiment": []
       },
-      "ytCheckedAt": "2026-12-20T10:28:58.273Z"
+      "ytCheckedAt": "2026-12-20T10:51:28.122Z"
     },
     {
       "_id": "algobulls.com",
@@ -1400,7 +1400,7 @@
           "Marketing material emphasizes compliance and enterprise features."
         ]
       },
-      "ytCheckedAt": "2026-12-20T10:28:59.116Z"
+      "ytCheckedAt": "2026-12-20T10:51:28.882Z"
     },
     {
       "_id": "unfluke.in",
@@ -1442,7 +1442,7 @@
         ],
         "supports_algo": "partial"
       },
-      "tgCheckedAt": "2026-12-20T10:28:59.534Z",
+      "tgCheckedAt": "2026-12-20T10:51:29.942Z",
       "url": "https://unfluke.in/",
       "viable": true,
       "web": {
