@@ -13,7 +13,7 @@
           "Not published"
         ],
         "instagram_followers": "189K followers (@deltaexchangein, read from the public profile, checked by Claude, 22 Dec)",
-        "telegram_members": "25,851 members (t.me/DeltaExchangeIndia, auto-checked 22 Dec)",
+        "telegram_members": "25,848 members (t.me/DeltaExchangeIndia, auto-checked 22 Dec)",
         "youtube_subs": "224K subscribers (@deltaexchange, auto-checked 22 Dec)"
       },
       "source": "auto",
@@ -40,9 +40,9 @@
         ],
         "supports_algo": "yes"
       },
-      "tgCheckedAt": "2026-12-22T11:01:41.259Z",
+      "tgCheckedAt": "2026-12-22T12:29:00.686Z",
       "url": "https://delta.exchange/",
-      "verifiedAt": "2026-12-22T10:28:21Z",
+      "verifiedAt": "2026-12-22T12:23:20Z",
       "verifiedBy": "Claude",
       "viable": true,
       "web": {
@@ -58,7 +58,7 @@
           "Overall sentiment is negative despite strong product features."
         ]
       },
-      "ytCheckedAt": "2026-12-22T11:01:40.680Z"
+      "ytCheckedAt": "2026-12-22T12:29:00.110Z"
     },
     {
       "_id": "coindcx.com",
@@ -98,9 +98,9 @@
         ],
         "supports_algo": "partial"
       },
-      "tgCheckedAt": "2026-12-22T11:01:42.092Z",
+      "tgCheckedAt": "2026-12-22T12:29:01.465Z",
       "url": "https://coindcx.com/",
-      "verifiedAt": "2026-12-22T10:28:21Z",
+      "verifiedAt": "2026-12-22T12:23:20Z",
       "verifiedBy": "Claude",
       "viable": false,
       "web": {
@@ -117,7 +117,7 @@
           "Common complaints about withdrawals and account restrictions."
         ]
       },
-      "ytCheckedAt": "2026-12-22T11:01:41.619Z"
+      "ytCheckedAt": "2026-12-22T12:29:01.064Z"
     },
     {
       "_id": "myalgomate.com",
@@ -155,9 +155,9 @@
         ],
         "supports_algo": "yes"
       },
-      "tgCheckedAt": "2026-12-22T11:01:42.857Z",
+      "tgCheckedAt": "2026-12-22T12:29:02.268Z",
       "url": "https://www.myalgomate.com/",
-      "verifiedAt": "2026-12-22T10:28:21Z",
+      "verifiedAt": "2026-12-22T12:23:20Z",
       "verifiedBy": "Claude",
       "viable": true,
       "web": {
@@ -173,7 +173,7 @@
           "Some feedback mentions limited free trial (7‑day) and need for technical setup."
         ]
       },
-      "ytCheckedAt": "2026-12-22T11:01:42.457Z"
+      "ytCheckedAt": "2026-12-22T12:29:01.855Z"
     },
     {
       "_id": "traderizz.com",
@@ -336,7 +336,7 @@
           "Trustpilot results refer to similarly named companies, not Algoverve."
         ]
       },
-      "ytCheckedAt": "2026-12-22T11:01:43.274Z"
+      "ytCheckedAt": "2026-12-22T12:29:02.646Z"
     },
     {
       "_id": "coinswitch.co",
@@ -350,7 +350,7 @@
           "Not published"
         ],
         "instagram_followers": "159K followers (@coinswitch_co, read from the public profile, checked by Claude, 17 Dec)",
-        "telegram_members": "28,708 subscribers (t.me/coinswitch_updates, auto-checked 22 Dec)",
+        "telegram_members": "28,700 subscribers (t.me/coinswitch_updates, auto-checked 22 Dec)",
         "youtube_subs": "243K subscribers (@coinswitch, auto-checked 22 Dec)"
       },
       "source": "auto",
@@ -374,9 +374,9 @@
         ],
         "supports_algo": "partial"
       },
-      "tgCheckedAt": "2026-12-22T11:01:44.057Z",
+      "tgCheckedAt": "2026-12-22T12:29:03.449Z",
       "url": "https://coinswitch.co/",
-      "verifiedAt": "2026-12-22T10:28:21Z",
+      "verifiedAt": "2026-12-22T12:23:20Z",
       "verifiedBy": "Claude",
       "viable": true,
       "web": {
@@ -391,7 +391,7 @@
           "Reviews highlight high fees and customer‑service issues."
         ]
       },
-      "ytCheckedAt": "2026-12-22T11:01:43.632Z"
+      "ytCheckedAt": "2026-12-22T12:29:03.047Z"
     },
     {
       "_id": "sharphaven.in",
@@ -594,9 +594,9 @@
         ],
         "supports_algo": "yes"
       },
-      "tgCheckedAt": "2026-12-22T11:01:44.458Z",
+      "tgCheckedAt": "2026-12-22T12:29:03.849Z",
       "url": "https://tradetron.tech/",
-      "verifiedAt": "2026-12-22T10:28:21Z",
+      "verifiedAt": "2026-12-22T12:23:20Z",
       "verifiedBy": "Claude",
       "viable": false,
       "web": {
@@ -625,7 +625,7 @@
           "Not published"
         ],
         "instagram_followers": "50.6K followers (@_abcd_ai, read from the public profile, checked by Claude, 20 Dec)",
-        "telegram_members": "6,637 subscribers (t.me/ABCD_AI_community, auto-checked 22 Dec)",
+        "telegram_members": "6,638 subscribers (t.me/ABCD_AI_community, auto-checked 22 Dec)",
         "youtube_subs": "2,510 subscribers (@ai-basedcreationdiscovery, auto-checked 22 Dec)"
       },
       "source": "auto",
@@ -653,9 +653,9 @@
         ],
         "supports_algo": "partial"
       },
-      "tgCheckedAt": "2026-12-22T11:01:45.208Z",
+      "tgCheckedAt": "2026-12-22T12:29:04.656Z",
       "url": "https://tredye.com/",
-      "verifiedAt": "2026-12-22T10:28:21Z",
+      "verifiedAt": "2026-12-22T12:23:20Z",
       "verifiedBy": "Claude",
       "viable": true,
       "web": {
@@ -671,7 +671,7 @@
           "Trustpilot results refer to a similarly named fashion site, not this platform."
         ]
       },
-      "ytCheckedAt": "2026-12-22T11:01:44.809Z"
+      "ytCheckedAt": "2026-12-22T12:29:04.255Z"
     },
     {
       "_id": "xaulab.in",
@@ -685,7 +685,7 @@
           "Not published"
         ],
         "instagram_followers": "Dormant (Instagram inactive, per user, 14 Dec)",
-        "telegram_members": "145,275 subscribers (t.me/growonspot, auto-checked 22 Dec)",
+        "telegram_members": "145,271 subscribers (t.me/growonspot, auto-checked 22 Dec)",
         "youtube_subs": "44.7K subscribers (@grow.onspot, auto-checked 22 Dec)"
       },
       "source": "auto",
@@ -711,9 +711,9 @@
         ],
         "supports_algo": "yes"
       },
-      "tgCheckedAt": "2026-12-22T11:01:45.962Z",
+      "tgCheckedAt": "2026-12-22T12:29:05.432Z",
       "url": "https://xaulab.in/",
-      "verifiedAt": "2026-12-22T10:28:21Z",
+      "verifiedAt": "2026-12-22T12:23:20Z",
       "verifiedBy": "Claude",
       "viable": false,
       "web": {
@@ -726,7 +726,7 @@
         "reviews_count": null,
         "sentiment": []
       },
-      "ytCheckedAt": "2026-12-22T11:01:45.564Z"
+      "ytCheckedAt": "2026-12-22T12:29:05.023Z"
     },
     {
       "_id": "tradzy.in",
@@ -782,7 +782,7 @@
           "User testimonials highlight improved win rates."
         ]
       },
-      "ytCheckedAt": "2026-12-22T11:01:46.317Z"
+      "ytCheckedAt": "2026-12-22T12:29:05.810Z"
     },
     {
       "_id": "zerodha.com",
@@ -796,7 +796,7 @@
           "Not published"
         ],
         "instagram_followers": "333K followers (@zerodhaonline, read from the public profile, checked by Claude, 17 Dec)",
-        "telegram_members": "52,999 subscribers (t.me/zerodhain, auto-checked 22 Dec)",
+        "telegram_members": "52,997 subscribers (t.me/zerodhain, auto-checked 22 Dec)",
         "youtube_subs": "776K subscribers (@zerodhaonline, auto-checked 22 Dec)"
       },
       "source": "auto",
@@ -821,9 +821,9 @@
         ],
         "supports_algo": "yes"
       },
-      "tgCheckedAt": "2026-12-22T11:01:47.082Z",
+      "tgCheckedAt": "2026-12-22T12:29:06.592Z",
       "url": "https://zerodha.com/",
-      "verifiedAt": "2026-12-22T10:28:21Z",
+      "verifiedAt": "2026-12-22T12:23:20Z",
       "verifiedBy": "Claude",
       "viable": false,
       "web": {
@@ -839,7 +839,7 @@
           "Mixed sentiment on other sites (3.1/5 on PissedConsumer)."
         ]
       },
-      "ytCheckedAt": "2026-12-22T11:01:46.671Z"
+      "ytCheckedAt": "2026-12-22T12:29:06.195Z"
     },
     {
       "_id": "greenalgo.in",
@@ -880,9 +880,9 @@
         ],
         "supports_algo": "yes"
       },
-      "tgCheckedAt": "2026-12-22T11:01:47.934Z",
+      "tgCheckedAt": "2026-12-22T12:29:07.340Z",
       "url": "https://www.greenalgo.in/",
-      "verifiedAt": "2026-12-22T10:28:21Z",
+      "verifiedAt": "2026-12-22T12:23:20Z",
       "verifiedBy": "Claude",
       "viable": true,
       "web": {
@@ -895,7 +895,7 @@
         "reviews_count": null,
         "sentiment": []
       },
-      "ytCheckedAt": "2026-12-22T11:01:47.511Z"
+      "ytCheckedAt": "2026-12-22T12:29:06.945Z"
     },
     {
       "_id": "deltabot.algoflows.in",
@@ -934,9 +934,9 @@
         ],
         "supports_algo": "yes"
       },
-      "tgCheckedAt": "2026-12-22T11:01:48.385Z",
+      "tgCheckedAt": "2026-12-22T12:29:07.752Z",
       "url": "https://deltabot.algoflows.in/",
-      "verifiedAt": "2026-12-22T10:28:21Z",
+      "verifiedAt": "2026-12-22T12:23:20Z",
       "verifiedBy": "Claude",
       "viable": true,
       "web": {
@@ -952,8 +952,9 @@
     },
     {
       "_id": "algopulse.in",
-      "date": "2026-12-11",
-      "evaluatedAt": "2026-12-11T09:02:26.774Z",
+      "date": "2026-12-22",
+      "evaluatedAt": "2026-12-22T12:10:12.346Z",
+      "igSure": true,
       "platform": "AlgoPulse",
       "priority": "medium",
       "score": 6,
@@ -961,52 +962,49 @@
         "dau_mau": [
           "Not published"
         ],
-        "instagram_followers": "26 followers (@algopulse.in, read from the public profile, checked by Claude, 17 Dec)",
-        "telegram_members": "No public channel found (algopulse.in links none; t.me/AlgoPulseFXChannel is a different business (gold bot), checked by Claude, 14 Dec)",
+        "instagram_followers": "28 followers (@algopulse.in, 22 Dec)",
+        "telegram_members": "200,000 members (t.me/algopulseindia, 22 Dec)",
         "youtube_subs": "13 subscribers (@algopulsetrade, auto-checked 22 Dec)"
       },
       "source": "auto",
       "tech": {
         "delta_fit": [
-          "Delta Exchange India is listed as a supported exchange for API key connection.",
-          "No‑code workflow matches Delta's goal of lowering entry barriers for algo traders.",
-          "Free model can drive volume to Delta without revenue sharing complexities.",
-          "24/7 automated execution aligns with Delta's futures and options products."
+          "Direct integration with Delta Exchange India via API keys.",
+          "Offers pre‑built perpetual futures strategies that match Delta’s product set.",
+          "Zero‑cost platform aligns with Delta’s goal to lower entry barriers for algo traders.",
+          "Potential for co‑marketing as Delta is listed as a supported exchange."
         ],
         "features_tested": [
-          "Home page (https://algopulse.in/)",
-          "How‑it‑works flow description",
-          "Pricing page (https://algopulse.in/pricing)",
-          "About page (https://algopulse.in/about)",
-          "Contact page (https://algopulse.in/contact)",
-          "Exchange support pages"
+          "Home page overview of product and supported exchanges.",
+          "Pricing page confirming free tier and no subscription.",
+          "About page describing team, data depth and strategy library.",
+          "Contact page showing support channels.",
+          "Did not test sign‑up/login or live order routing."
         ],
         "summary": [
-          "Free no‑code crypto algo platform for Indian traders.",
-          "Connect trade‑only API keys from Delta India and other Indian exchanges.",
-          "Pick from pre‑built strategies with 3‑year backtests and run them 24/7 on AlgoPulse servers.",
-          "Live trade execution, alerts, and full trade logs without subscription fees.",
-          "Pricing is $0; users only pay exchange fees."
+          "Free, no‑code platform that runs pre‑built crypto futures strategies.",
+          "Connects to Delta Exchange India and five other Indian exchanges via trade‑only API keys.",
+          "Runs strategies 24/7 on AlgoPulse servers; users keep funds on their exchange.",
+          "Provides backtest data (3 years, 1‑minute candles) and live trade logs with win‑rate, drawdown and Sharpe.",
+          "No subscription, no card required; only exchange fees apply."
         ],
         "supports_algo": "yes"
       },
       "url": "https://algopulse.in/",
-      "verifiedAt": "2026-12-17T04:42:27Z",
-      "verifiedBy": "Claude",
       "viable": true,
       "web": {
         "google_rating": "Not found",
         "notes": [
-          "Trustpilot links refer to unrelated companies (Agorapulse, mypulse.io).",
-          "No independent third‑party reviews for AlgoPulse were located."
+          "All information sourced from AlgoPulse website pages.",
+          "Search results include Agorapulse (different company); noted as unrelated."
         ],
         "reviews_count": null,
         "sentiment": [
-          "Instagram post highlights 73.2% win rate and 1.84 Sharpe, positive tone.",
-          "No negative reviews found in the provided snippets."
+          "Site emphasizes transparency of backtest metrics.",
+          "No external review platform data found; trust signals limited to internal stats."
         ]
       },
-      "ytCheckedAt": "2026-12-22T11:01:48.749Z"
+      "ytCheckedAt": "2026-12-22T12:29:08.130Z"
     },
     {
       "_id": "f9trader.com",
@@ -1063,7 +1061,7 @@
           "Trustpilot references unrelated to F9Trader."
         ]
       },
-      "ytCheckedAt": "2026-12-22T11:01:49.111Z"
+      "ytCheckedAt": "2026-12-22T12:29:08.530Z"
     },
     {
       "_id": "xalgos.in",
@@ -1078,7 +1076,7 @@
         ],
         "instagram_followers": "1,164 followers (@xalgos.in, read from the public profile, checked by Claude, 19 Dec)",
         "telegram_members": "154 subscribers (t.me/XALGOGlobal, auto-checked 22 Dec)",
-        "youtube_subs": "249 subscribers (@XalgoGlobal, auto-checked 22 Dec)"
+        "youtube_subs": "250 subscribers (@XalgoGlobal, auto-checked 22 Dec)"
       },
       "source": "auto",
       "tech": {
@@ -1102,9 +1100,9 @@
         ],
         "supports_algo": "yes"
       },
-      "tgCheckedAt": "2026-12-22T11:01:49.850Z",
+      "tgCheckedAt": "2026-12-22T12:29:09.300Z",
       "url": "https://xalgos.in/",
-      "verifiedAt": "2026-12-22T10:28:21Z",
+      "verifiedAt": "2026-12-22T12:23:20Z",
       "verifiedBy": "Claude",
       "viable": true,
       "web": {
@@ -1120,7 +1118,7 @@
           "Site presents trader testimonials but no third‑party ratings."
         ]
       },
-      "ytCheckedAt": "2026-12-22T11:01:49.453Z"
+      "ytCheckedAt": "2026-12-22T12:29:08.882Z"
     },
     {
       "_id": "groww.in",
@@ -1161,9 +1159,9 @@
         ],
         "supports_algo": "yes"
       },
-      "tgCheckedAt": "2026-12-22T11:01:50.592Z",
+      "tgCheckedAt": "2026-12-22T12:29:10.058Z",
       "url": "https://groww.in/",
-      "verifiedAt": "2026-12-22T08:28:35Z",
+      "verifiedAt": "2026-12-22T12:23:20Z",
       "verifiedBy": "Claude",
       "viable": false,
       "web": {
@@ -1178,7 +1176,7 @@
           "Reddit and consumer sites cite poor support and app reliability."
         ]
       },
-      "ytCheckedAt": "2026-12-22T11:01:50.192Z"
+      "ytCheckedAt": "2026-12-22T12:29:09.655Z"
     },
     {
       "_id": "sahi.com",
@@ -1192,7 +1190,7 @@
           "Not published"
         ],
         "instagram_followers": "18.9K followers (@sahi.app, read from the public profile, checked by Claude, 19 Dec)",
-        "telegram_members": "49,856 subscribers (t.me/sahi_research, auto-checked 22 Dec)",
+        "telegram_members": "49,878 subscribers (t.me/sahi_research, auto-checked 22 Dec)",
         "youtube_subs": "97.3K subscribers (@Sahi_HQ, auto-checked 22 Dec)"
       },
       "source": "auto",
@@ -1215,9 +1213,9 @@
         ],
         "supports_algo": "no"
       },
-      "tgCheckedAt": "2026-12-22T11:01:51.358Z",
+      "tgCheckedAt": "2026-12-22T12:29:10.865Z",
       "url": "https://www.sahi.com/",
-      "verifiedAt": "2026-12-22T08:28:35Z",
+      "verifiedAt": "2026-12-22T12:23:20Z",
       "verifiedBy": "Claude",
       "viable": false,
       "web": {
@@ -1233,7 +1231,7 @@
           "Some user complaints about settlement deductions and customer service."
         ]
       },
-      "ytCheckedAt": "2026-12-22T11:01:50.962Z"
+      "ytCheckedAt": "2026-12-22T12:29:10.460Z"
     },
     {
       "_id": "cryptoarth.in",
@@ -1271,9 +1269,9 @@
         ],
         "supports_algo": "yes"
       },
-      "tgCheckedAt": "2026-12-22T11:01:52.166Z",
+      "tgCheckedAt": "2026-12-22T12:29:11.621Z",
       "url": "https://cryptoarth.in/",
-      "verifiedAt": "2026-12-22T08:28:35Z",
+      "verifiedAt": "2026-12-22T12:23:20Z",
       "verifiedBy": "Claude",
       "viable": true,
       "web": {
@@ -1288,7 +1286,7 @@
           "Marketing language emphasizes free service and high uptime."
         ]
       },
-      "ytCheckedAt": "2026-12-22T11:01:51.714Z"
+      "ytCheckedAt": "2026-12-22T12:29:11.218Z"
     },
     {
       "_id": "algorooms.com",
@@ -1326,9 +1324,9 @@
         ],
         "supports_algo": "yes"
       },
-      "tgCheckedAt": "2026-12-22T11:01:52.565Z",
+      "tgCheckedAt": "2026-12-22T12:29:12.017Z",
       "url": "https://algorooms.com/",
-      "verifiedAt": "2026-12-22T08:28:35Z",
+      "verifiedAt": "2026-12-22T12:23:20Z",
       "verifiedBy": "Claude",
       "viable": false,
       "web": {
@@ -1400,7 +1398,7 @@
           "Marketing material emphasizes compliance and enterprise features."
         ]
       },
-      "ytCheckedAt": "2026-12-22T11:01:52.924Z"
+      "ytCheckedAt": "2026-12-22T12:29:12.395Z"
     },
     {
       "_id": "unfluke.in",
@@ -1415,7 +1413,7 @@
           "Not published"
         ],
         "instagram_followers": "No channel found (checked website, 3 web searches)",
-        "telegram_members": "216 subscribers (t.me/unflukeAI, auto-checked 22 Dec)",
+        "telegram_members": "215 subscribers (t.me/unflukeAI, auto-checked 22 Dec)",
         "youtube_subs": "10.1K subscribers (@aseemsinghal, auto-checked 15 Dec)"
       },
       "source": "auto",
@@ -1442,7 +1440,7 @@
         ],
         "supports_algo": "partial"
       },
-      "tgCheckedAt": "2026-12-22T11:01:53.320Z",
+      "tgCheckedAt": "2026-12-22T12:29:12.796Z",
       "url": "https://unfluke.in/",
       "viable": true,
       "web": {
