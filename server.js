@@ -85,6 +85,8 @@ function withVerified(r, id) {
     const want = v.links && v.links[NET[f]];
     const own = (f === 'youtube_subs' && r.ytCheckedAt) || (f === 'telegram_members' && r.tgCheckedAt);
     if (want && !own && !String(social[f] || '').toLowerCase().includes(bare(want))) { social[f] = String(v[f]).slice(0, 200); used = true; continue; }
+    // Claude proved there is no official account (links.<net> = null): a report's lookalike account and number never show.
+    if (!want && !own && v.links && Object.prototype.hasOwnProperty.call(v.links, NET[f])) { social[f] = String(v[f]).slice(0, 200); used = true; continue; }
     if (own) continue;                                           // the app's own fresh reading (YouTube API / Telegram page) wins
     if (newer || !/\d/.test(String(social[f] || '').split('(')[0])) { social[f] = String(v[f]).slice(0, 200); used = true; }
   }
@@ -92,9 +94,15 @@ function withVerified(r, id) {
 }
 // A brand-new report whose accounts Claude has not checked yet: hide its unconfirmed Instagram number.
 function markUnchecked(r, id) {
-  if (!r || r.igSure || (VERIFIED[id] && VERIFIED[id].links)) return r;   // sure of the account: show the number
+  if (!r) return r;
+  const links = (VERIFIED[id] && VERIFIED[id].links) || null;
+  const hide = [];
+  // Sure of the account (website links it, or its own bio names the exact domain), or Claude has decided: show the number.
+  if (!r.igSure && !links) hide.push('instagram_followers');
+  if (!r.tgSure && !(links && Object.prototype.hasOwnProperty.call(links, 'telegram'))) hide.push('telegram_members');
+  if (!hide.length) return r;
   const social = { ...(r.social || {}) };
-  for (const f of ['instagram_followers']) {                    // Telegram and YouTube are read by the app itself, so they show at once
+  for (const f of hide) {                                        // YouTube comes from the official API for a known handle, so it shows at once
     const s = String(social[f] || '');
     if (/^\s*[\d.,]+\s?[KMB]?\b/.test(s)) { const h = s.match(/\((@[^,)]+|t\.me\/[^,)]+)/); social[f] = 'Awaiting Claude check' + (h ? ` (${h[1]})` : ''); }
   }
@@ -211,6 +219,8 @@ function asProfile(link, kind) {
 }
 function pickProfile(links, kind) { for (const l of links) { const p = asProfile(l, kind); if (p) return p; } return null; }
 const norm = s => String(s || '').toLowerCase().replace(/[^a-z0-9]/g, '');
+// The exact domain (e.g. "algopulse.in") as a whole word: "@algopulseindia" does NOT count as naming algopulse.in.
+const hostIn = (text, host) => { const h = String(host || '').toLowerCase().replace(/^www\./, ''); if (!h) return false; return new RegExp('(^|[^a-z0-9.-])(www\\.)?' + h.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(?![a-z0-9-]|\\.[a-z0-9])', 'i').test(String(text || '')); };
 const display = (kind, p) => kind === 'telegram' ? 't.me/' + p.handle : kind === 'instagram' ? '@' + p.handle : (p.handle.startsWith('@') ? p.handle : (p.name || p.handle));
 
 // Compact numbers the way the original reports wrote them: 26,121 / 185K / 2.7K / 1.2M
@@ -231,10 +241,14 @@ function numFromText(t) { // "26 121" "1,234" "2.7K" "1.2 million" "220 thousand
 async function telegramCount(p) {
   const html = await getPage('https://t.me/' + p.handle);
   const extra = html.match(/class="tgme_page_extra"[^>]*>\s*([^<]+)</i);
+  const hasCount = extra && /\d/.test(extra[1]) && /(subscriber|member)/i.test(extra[1]);
+  // A personal account or bot ("Send Message" / "You can contact @x") is not a channel or group: it has no members at all.
+  if (!hasCount && (/>\s*(Send Message|Start Bot)\s*</i.test(html) || /You can contact @/i.test(html))) return { notChannel: true };
   if (extra) {
     const t = decode(extra[1]).trim(); const kind = /member/i.test(t) ? 'members' : 'subscribers';
     const n = numFromText(t.split(',')[0]); if (n != null) return { count: n.toLocaleString('en-US') + ' ' + kind, name: metaOf(html).title.replace(/^Telegram:\s*(Contact|Join Group Chat)\s*/i, '') };
   }
+  if (!/class="tgme_page_extra"/i.test(html)) return null;   // only trust a number on a real channel/group page
   const t = htmlText(html).match(/(\d[\d\s,]*)\s+(subscribers|members)/i);
   return t ? { count: numFromText(t[1]).toLocaleString('en-US') + ' ' + t[2].toLowerCase() } : null;
 }
@@ -381,9 +395,11 @@ async function findSocials(siteLinks, brand, host, dMon) {
     let best = null;
     for (const p of candidates) {
       let c = null; try { c = await COUNTERS[kind](p); } catch (e) { console.error('[social]', kind, e.message); }
-      if (!c) { try { c = await countFromSearch(kind, p); } catch {} }
+      if (c && c.notChannel) { tried.push(p.url); continue; }      // personal account / bot: never a community count
+      // Telegram pages always show a real channel's count, so a number that is not on the page is never trusted.
+      if (!c && kind !== 'telegram') { try { c = await countFromSearch(kind, p); } catch {} }
       let verified = p.linked, sure = p.linked;
-      if (!verified) { const bio = await profileBio(kind, p); sure = norm(bio).includes(norm(host)); verified = sure || norm(p.snippet || '').includes(norm(host)); }
+      if (!verified) { const bio = await profileBio(kind, p); sure = hostIn(bio, host); verified = sure || hostIn(p.snippet || '', host); }
       tried.push(p.url);
       const r = { p, c, verified, sure };
       if (!best || (r.c && !best.c) || (r.verified && !best.verified && !!r.c === !!best.c)) best = r;
@@ -506,7 +522,8 @@ ${fmt('Reddit search', reddit)}`;
     if (prev) socials[k].value = String(prev) + (/earlier report/.test(prev) ? '' : ' (from earlier report)');
   }
   j.social = { ...(j.social || {}), telegram_members: socials.telegram.value, instagram_followers: socials.instagram.value, youtube_subs: socials.youtube.value };
-  j.igSure = !!socials.instagram.sure;   // true only if the website links the account or its own bio names the website, and the count was read from the profile
+  j.igSure = !!socials.instagram.sure;
+  j.tgSure = !!socials.telegram.sure;    // same rule for Telegram: unconfirmed channel numbers stay hidden until Claude checks   // true only if the website links the account or its own bio names the website, and the count was read from the profile
   const r = normalize(j, url, date);
   // Consistency: a product whose own summary describes algo/automation can't be "no".
   const sum = r.tech.summary.join(' ');
@@ -531,6 +548,7 @@ function normalize(j, url, date) {
            sentiment: arr(w.sentiment), notes: arr(w.notes) },
     social: { telegram_members: strOrNull(s.telegram_members), instagram_followers: strOrNull(s.instagram_followers), youtube_subs: strOrNull(s.youtube_subs), dau_mau: arr(s.dau_mau) },
     igSure: j.igSure === true,
+    tgSure: j.tgSure === true,
     source: 'auto'
   };
 }
