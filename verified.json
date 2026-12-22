@@ -91,8 +91,8 @@
     "igCheckedAt": "2026-12-17T04:42:27Z"
   },
   "coindcx.com": {
-    "checkedAt": "2026-12-22T04:23:53Z",
-    "instagram_followers": "133K followers (@coindcxofficial, read from the public profile, checked by Claude, 19 Dec)",
+    "checkedAt": "2026-12-22T04:41:23Z",
+    "instagram_followers": "133K followers (@coindcxofficial, read from the public profile, checked by Claude, 22 Dec)",
     "telegram_members": "18,612 members (t.me/CoinDCX, checked by Claude, 22 Dec)",
     "note": "YouTube @CoinDCX confirmed as official (linked from coindcx.com) but subscriber count could not be read; Instagram search snippets showed no fresh count, earlier check kept",
     "links": {
@@ -107,13 +107,13 @@
     },
     "ladderAt": "2026-12-14T15:40:00Z",
     "lastTriedAt": "2026-12-22T04:23:53Z",
-    "igCheckedAt": "2026-12-19T04:41:34Z"
+    "igCheckedAt": "2026-12-22T04:41:23Z"
   },
   "delta.exchange": {
-    "checkedAt": "2026-12-22T04:23:53Z",
+    "checkedAt": "2026-12-22T04:41:23Z",
     "telegram_members": "25,854 members (t.me/DeltaExchangeIndia, checked by Claude, 22 Dec)",
     "youtube_subs": "220K (@deltaexchange, verified channel, read from YouTube, checked by Claude, 30 Nov)",
-    "instagram_followers": "188K followers (@deltaexchangein, read from the public profile, checked by Claude, 17 Dec)",
+    "instagram_followers": "189K followers (@deltaexchangein, read from the public profile, checked by Claude, 22 Dec)",
     "links": {
       "telegram": "t.me/DeltaExchangeIndia",
       "youtube": "@deltaexchange",
@@ -127,7 +127,7 @@
     },
     "ladderAt": "2026-12-14T15:40:00Z",
     "lastTriedAt": "2026-12-22T04:23:53Z",
-    "igCheckedAt": "2026-12-17T04:42:27Z"
+    "igCheckedAt": "2026-12-22T04:41:23Z"
   },
   "coinswitch.co": {
     "checkedAt": "2026-12-22T04:23:53Z",
