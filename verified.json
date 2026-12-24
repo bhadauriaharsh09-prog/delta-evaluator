@@ -64,7 +64,7 @@
     "lastTriedAt": "2026-12-24T14:23:11Z"
   },
   "tradetron.tech": {
-    "checkedAt": "2026-12-24T14:23:11Z",
+    "checkedAt": "2026-12-24T16:41:47Z",
     "instagram_followers": "14 followers (@tradetron.us, read from the public profile, checked by Claude, 24 Dec)",
     "telegram_members": "766 members (t.me/tradetron_official, checked by Claude, 24 Dec)",
     "links": {
@@ -78,7 +78,7 @@
     },
     "ladderAt": "2026-12-22T06:34:12Z",
     "lastTriedAt": "2026-12-24T14:23:11Z",
-    "igCheckedAt": "2026-12-24T04:41:32Z",
+    "igCheckedAt": "2026-12-24T16:41:47Z",
     "needs_human": [
       "youtube"
     ]
@@ -162,7 +162,7 @@
     "igCheckedAt": "2026-12-24T04:41:32Z"
   },
   "sharphaven.in": {
-    "checkedAt": "2026-12-23T05:05:55Z",
+    "checkedAt": "2026-12-24T16:41:47Z",
     "youtube_subs": "No public channel found (sharphaven.in links none; searched by website and brand name, checked by Claude, 14 Dec)",
     "note": "Instagram @sharphavenindia confirmed as official (linked from site) but count could not be read",
     "links": {
@@ -182,8 +182,8 @@
     "ladderAt": "2026-12-22T04:23:53Z",
     "telegram_members": "No public channel found (sharphaven.in links none; searched by website and brand name, checked by Claude, 14 Dec)",
     "lastTriedAt": "2026-12-24T14:23:11Z",
-    "instagram_followers": "8,084 followers (@sharphavenindia, read from the public profile, checked by Claude, 23 Dec)",
-    "igCheckedAt": "2026-12-23T05:05:55Z"
+    "instagram_followers": "8,275 followers (@sharphavenindia, read from the public profile, checked by Claude, 24 Dec)",
+    "igCheckedAt": "2026-12-24T16:41:47Z"
   },
   "algoraider.online": {
     "checkedAt": "2026-12-14T15:47:04Z",
@@ -447,10 +447,10 @@
     "lastTriedAt": "2026-12-24T14:23:11Z"
   },
   "algopulse.in": {
-    "checkedAt": "2026-12-23T05:05:55Z",
+    "checkedAt": "2026-12-24T16:41:47Z",
     "telegram_members": "No public channel found (algopulse.in links none; t.me/algopulseindia is a personal contact account with no member count, not a channel, checked by Claude, 22 Dec)",
     "youtube_subs": "Count not verified (@algopulsetrade is the official channel, its description links algopulse.in; count not readable, checked by Claude, 14 Dec)",
-    "instagram_followers": "26 followers (@algopulse.in, read from the public profile, checked by Claude, 23 Dec)",
+    "instagram_followers": "26 followers (@algopulse.in, read from the public profile, checked by Claude, 24 Dec)",
     "note": "14 Dec recheck: YouTube @algopulsetrade description links algopulse.in and describes the same no-code crypto bot, so it is the official channel (11 Dec run wrongly rejected it because the page couldn't be fetched then). t.me/AlgoPulseFXChannel is 'AlgoPulse FX | Gold Bot' (XAUUSD, 3 subscribers), unrelated. Instagram count not readable. 22 Dec: new auto report claimed '200,000 members (t.me/algopulseindia)'; that handle is a personal Telegram account (no channel, no member count), so the number is unsupported and was overridden.",
     "links": {
       "telegram": null,
@@ -467,7 +467,7 @@
     ],
     "ladderAt": "2026-12-22T04:23:53Z",
     "lastTriedAt": "2026-12-24T14:23:11Z",
-    "igCheckedAt": "2026-12-23T05:05:55Z"
+    "igCheckedAt": "2026-12-24T16:41:47Z"
   },
   "xalgos.in": {
     "checkedAt": "2026-12-24T14:23:11Z",
@@ -511,12 +511,12 @@
     "igCheckedAt": "2026-12-22T16:41:37Z"
   },
   "cryptoarth.in": {
-    "checkedAt": "2026-12-24T14:23:11Z",
+    "checkedAt": "2026-12-24T16:41:47Z",
     "lastTriedAt": "2026-12-24T14:23:11Z",
     "ladderAt": "2026-12-14T17:42:58Z",
     "telegram_members": "552 subscribers (t.me/cryptoarth, checked by Claude, 24 Dec)",
     "youtube_subs": "5,050 subscribers (@CryptoArth, About links cryptoarth.in, checked by Claude, 14 Dec)",
-    "instagram_followers": "39 followers (@cryptoarth, read from the public profile, checked by Claude, 23 Dec)",
+    "instagram_followers": "39 followers (@cryptoarth, read from the public profile, checked by Claude, 24 Dec)",
     "links": {
       "telegram": "t.me/cryptoarth",
       "youtube": "@CryptoArth",
@@ -531,7 +531,7 @@
       "instagram"
     ],
     "note": "14 Dec: CryptoArth (Dematade Algo Technology Solutions). Instagram 642K came from the app evaluation and is unconfirmed; please check instagram.com/cryptoarth.",
-    "igCheckedAt": "2026-12-23T05:05:55Z"
+    "igCheckedAt": "2026-12-24T16:41:47Z"
   },
   "groww.in": {
     "checkedAt": "2026-12-24T12:24:39Z",
