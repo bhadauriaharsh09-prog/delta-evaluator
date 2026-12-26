@@ -1,6 +1,6 @@
 {
   "tredye.com": {
-    "checkedAt": "2026-12-26T04:23:08Z",
+    "checkedAt": "2026-12-26T04:41:50Z",
     "telegram_members": "6,751 subscribers (t.me/ABCD_AI_community, checked by Claude, 26 Dec)",
     "note": "YouTube @AI-BasedCreationDiscovery found but subscriber count not readable (no browser); Instagram @_abcd_ai search snippets showed no count, Tavily values kept",
     "links": {
@@ -15,12 +15,12 @@
     },
     "ladderAt": "2026-12-14T15:40:00Z",
     "lastTriedAt": "2026-12-26T04:23:08Z",
-    "instagram_followers": "50.6K followers (@_abcd_ai, read from the public profile, checked by Claude, 20 Dec)",
-    "igCheckedAt": "2026-12-20T04:41:20Z"
+    "instagram_followers": "50.7K followers (@_abcd_ai, read from the public profile, checked by Claude, 26 Dec)",
+    "igCheckedAt": "2026-12-26T04:41:50Z"
   },
   "algorooms.com": {
-    "checkedAt": "2026-12-26T04:23:08Z",
-    "instagram_followers": "398 followers (@algorooms.official, read from the public profile, checked by Claude, 19 Dec)",
+    "checkedAt": "2026-12-26T04:41:50Z",
+    "instagram_followers": "401 followers (@algorooms.official, read from the public profile, checked by Claude, 26 Dec)",
     "telegram_members": "108,383 subscribers (t.me/thetagainers, checked by Claude, 26 Dec)",
     "links": {
       "telegram": "t.me/thetagainers",
@@ -34,16 +34,16 @@
     },
     "ladderAt": "2026-12-22T08:28:35Z",
     "lastTriedAt": "2026-12-26T04:23:08Z",
-    "igCheckedAt": "2026-12-19T17:06:16Z",
+    "igCheckedAt": "2026-12-26T04:41:50Z",
     "youtube_subs": "No public channel found (algorooms.com not readable; domain and brand searches found no channel, checked by Claude, 22 Dec)",
     "needs_human": [
       "youtube"
     ]
   },
   "tradzy.in": {
-    "checkedAt": "2026-12-23T05:05:55Z",
+    "checkedAt": "2026-12-26T04:41:50Z",
     "telegram_members": "No public channel found (tradzy.in links none; searched by website and brand name, checked by Claude, 14 Dec)",
-    "instagram_followers": "747 followers (@tradzy.in, read from the public profile, checked by Claude, 23 Dec)",
+    "instagram_followers": "748 followers (@tradzy.in, read from the public profile, checked by Claude, 26 Dec)",
     "youtube_subs": "Count not verified (@Tradzy_in is the official channel; count comes from the app's YouTube API, checked by Claude, 14 Dec)",
     "links": {
       "telegram": null,
@@ -60,12 +60,12 @@
       "instagram": "Rung 3a: @tradzy.in bio links www.tradzy.in (\"Tradzy - Your trading, simplified.\"), read from the public profile 14 Dec"
     },
     "note": "14 Dec: YouTube @Tradzy_in confirmed (earlier 7 Dec verdict wrong).",
-    "igCheckedAt": "2026-12-23T05:05:55Z",
+    "igCheckedAt": "2026-12-26T04:41:50Z",
     "lastTriedAt": "2026-12-26T04:23:08Z"
   },
   "tradetron.tech": {
-    "checkedAt": "2026-12-26T04:23:08Z",
-    "instagram_followers": "14 followers (@tradetron.us, read from the public profile, checked by Claude, 24 Dec)",
+    "checkedAt": "2026-12-26T04:41:50Z",
+    "instagram_followers": "14 followers (@tradetron.us, read from the public profile, checked by Claude, 26 Dec)",
     "telegram_members": "770 members (t.me/tradetron_official, checked by Claude, 26 Dec)",
     "links": {
       "telegram": "t.me/tradetron_official",
@@ -78,7 +78,7 @@
     },
     "ladderAt": "2026-12-22T06:34:12Z",
     "lastTriedAt": "2026-12-26T04:23:08Z",
-    "igCheckedAt": "2026-12-24T16:41:47Z",
+    "igCheckedAt": "2026-12-26T04:41:50Z",
     "needs_human": [
       "youtube"
     ]
@@ -228,7 +228,7 @@
     "igCheckedAt": "2026-12-23T05:05:55Z"
   },
   "traderizz.com": {
-    "checkedAt": "2026-12-17T04:42:27Z",
+    "checkedAt": "2026-12-26T04:41:50Z",
     "note": "15 Dec: Instagram @traderizzz linked from traderizz.com/contact. Homepage could not be fetched by Claude; no Telegram/YouTube found.",
     "lastTriedAt": "2026-12-26T04:23:08Z",
     "links": {
@@ -248,8 +248,8 @@
     "ladderAt": "2026-12-22T04:23:53Z",
     "telegram_members": "No public channel found (traderizz.com/contact links only Instagram; searched by website and brand name, checked by Claude, 15 Dec)",
     "youtube_subs": "No public channel found (traderizz.com/contact links only Instagram; searched by website and brand name, checked by Claude, 15 Dec)",
-    "instagram_followers": "1 follower (@traderizzz, read from the public profile, checked by Claude, 17 Dec)",
-    "igCheckedAt": "2026-12-17T04:42:27Z"
+    "instagram_followers": "1 follower (@traderizzz, read from the public profile, checked by Claude, 26 Dec)",
+    "igCheckedAt": "2026-12-26T04:41:50Z"
   },
   "apexlive.in": {
     "checkedAt": "2026-12-14T15:47:04Z",
@@ -276,7 +276,7 @@
     "lastTriedAt": "2026-12-26T04:23:08Z"
   },
   "algoverve.com": {
-    "checkedAt": "2026-12-23T16:41:41Z",
+    "checkedAt": "2026-12-26T04:41:50Z",
     "note": "Instagram @algo_verve and YouTube @Algo_verve confirmed official via website links, counts not readable; no Telegram link on site",
     "links": {
       "telegram": null,
@@ -294,8 +294,8 @@
     "ladderAt": "2026-12-22T04:23:53Z",
     "telegram_members": "No public channel found (algoverve.com links none; searched by website and brand name, checked by Claude, 14 Dec)",
     "lastTriedAt": "2026-12-26T04:23:08Z",
-    "instagram_followers": "3,813 followers (@algo_verve, read from the public profile, checked by Claude, 23 Dec)",
-    "igCheckedAt": "2026-12-23T16:41:41Z"
+    "instagram_followers": "3,848 followers (@algo_verve, read from the public profile, checked by Claude, 26 Dec)",
+    "igCheckedAt": "2026-12-26T04:41:50Z"
   },
   "tradecanify.com": {
     "checkedAt": "2026-12-14T15:47:04Z",
@@ -495,7 +495,7 @@
       "youtube": "@f9trader",
       "instagram": "@f9trader"
     },
-    "checkedAt": "2026-12-22T16:41:37Z",
+    "checkedAt": "2026-12-26T04:41:50Z",
     "evidence": {
       "youtube": "Rung 1: linked from f9trader.com (checked 14 Dec)",
       "instagram": "Rung 1: linked from f9trader.com (checked 14 Dec)",
@@ -507,8 +507,8 @@
     "ladderAt": "2026-12-22T04:23:53Z",
     "telegram_members": "No public channel found (f9trader.com links none; searched by website and brand name, checked by Claude, 14 Dec)",
     "lastTriedAt": "2026-12-26T04:23:08Z",
-    "instagram_followers": "1 follower (@f9trader, read from the public profile, checked by Claude, 22 Dec)",
-    "igCheckedAt": "2026-12-22T16:41:37Z"
+    "instagram_followers": "1 follower (@f9trader, read from the public profile, checked by Claude, 26 Dec)",
+    "igCheckedAt": "2026-12-26T04:41:50Z"
   },
   "cryptoarth.in": {
     "checkedAt": "2026-12-26T04:23:08Z",
