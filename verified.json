@@ -84,8 +84,8 @@
     ]
   },
   "streak.tech": {
-    "checkedAt": "2026-12-30T12:23:30Z",
-    "instagram_followers": "5,238 followers (@streak.tech, read from the public profile, checked by Claude, 24 Dec)",
+    "checkedAt": "2026-12-30T16:45:37.000Z",
+    "instagram_followers": "5,233 followers (@streak.tech, read from the public profile, checked by Claude, 30 Dec)",
     "telegram_members": "6,541 subscribers (t.me/Streaktech, checked by Claude, 30 Dec)",
     "links": {
       "telegram": "t.me/Streaktech",
@@ -97,7 +97,7 @@
     },
     "ladderAt": "2026-12-29T10:29:05Z",
     "lastTriedAt": "2026-12-30T12:23:30Z",
-    "igCheckedAt": "2026-12-24T04:41:32Z",
+    "igCheckedAt": "2026-12-30T16:45:37.000Z",
     "needs_human": [
       "youtube"
     ],
@@ -276,7 +276,7 @@
     "lastTriedAt": "2026-12-30T14:23:26Z"
   },
   "algoverve.com": {
-    "checkedAt": "2026-12-29T05:01:36Z",
+    "checkedAt": "2026-12-30T16:45:37.000Z",
     "note": "Instagram @algo_verve and YouTube @Algo_verve confirmed official via website links, counts not readable; no Telegram link on site",
     "links": {
       "telegram": null,
@@ -294,8 +294,8 @@
     "ladderAt": "2026-12-29T06:22:51Z",
     "telegram_members": "No public channel found (algoverve.com links none; searched by website and brand name, checked by Claude, 14 Dec)",
     "lastTriedAt": "2026-12-30T14:23:26Z",
-    "instagram_followers": "3,885 followers (@algo_verve, read from the public profile, checked by Claude, 29 Dec)",
-    "igCheckedAt": "2026-12-29T05:01:36Z"
+    "instagram_followers": "3,907 followers (@algo_verve, read from the public profile, checked by Claude, 30 Dec)",
+    "igCheckedAt": "2026-12-30T16:45:37.000Z"
   },
   "tradecanify.com": {
     "checkedAt": "2026-12-14T15:47:04Z",
